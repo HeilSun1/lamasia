@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-11-28 10:11:29 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-11-28 21:02:16 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-11-28 10:11:29",
+    "updated":  "2026-11-28 21:02:16",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004255108/adn-azulgrana-derrotar-barca.html", "title":  "ADN azulgrana para derrotar al Barça",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261128/1004255108/adn-azulgrana-derrotar-barca.html", "time":  "2026-11-28 16:19",
+            "tag":  "Duelo Azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/24/6b060728a49bf.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004256314/alex-campos-continuare-trabajando-mi-etapa-no-acabe.html", "title":  "Àlex Campos: \"Continuaré trabajando para que mi etapa no acabe aquí\"",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004256314/alex-campos-continuare-trabajando-mi-etapa-no-acabe.html", "time":  "2026-11-28 00:24",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261023/1004242220/kounde-sigue-margen-flick-llama-goren-tunkara-dos-dias-clasico.html", "title":  "Koundé sigue al margen y Flick llama a Goren y Tunkara a dos días del Clásico",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261023/1004242220/kounde-sigue-margen-flick-llama-goren-tunkara-dos-dias-clasico.html", "time":  "2026-10-23 18:12",
-            "tag":  "Preparativos finales", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/23/6adb636c8ea06.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261022/1004241520/espart-ano-gol-psg-youth-champions.html", "title":  "Espart, de un año a otro: gol al PSG en la Youth y en la Champions",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261022/1004241520/espart-ano-gol-psg-youth-champions.html", "time":  "2026-10-22 12:45",
-            "tag":  "Joven promesa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2025/10/01/68dd5cdaaace8.jpeg" }
+            "tag":  "Preparativos finales", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/23/6adb636c8ea06.jpeg" }
     ]
 };

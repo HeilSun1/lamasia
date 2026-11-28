@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-28 10:11:24 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-28 21:01:56 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-11-28 10:11:24",
+    "updated":  "2026-11-28 21:01:56",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -179,6 +179,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4615103", "title":  "Three familiar faces at the Riazor stadium",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615103/three-familiar-faces-at-the-riazor-stadium", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/56c17690-dbba-4eb9-981d-fa90367f8a70/_M1A6699.jpg" },
+            {
                 "id":  "4615398", "title":  "Àlex Campos: 'My childhood dream has come true'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615398/alex-campos-my-childhood-dream-has-come-true", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/27/99bcf717-d5cd-4367-ae4d-af8c938f667e/image00005.jpeg" },
@@ -267,10 +271,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612344/last-session-before-villarreal", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/21/27db87c9-a490-4aa0-a8ff-5a2cda346094/WhatsApp-Image-2026-11-21-at-12.54.46.jpeg" },
             {
-                "id":  "4611957", "title":  "Andreas Christensen doubtful",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611957/andreas-christensen-doubtful", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/20/45360742-79d1-4435-88a4-dac0d4670888/_MGA8577.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -278,6 +278,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4611957", "title":  "Andreas Christensen doubtful",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611957/andreas-christensen-doubtful", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/20/45360742-79d1-4435-88a4-dac0d4670888/_MGA8577.jpg" },
             {
                 "id":  "4611903", "title":  "Preparations continue",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611903/villarreal-match-now-the-focus", "time":  "",
@@ -373,11 +377,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4606030", "title":  "The squad for Atlético v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606030/the-squad-for-atletico-madrid-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/07/6df6d430-9c8e-40ae-b186-6bbcc36feabf/_MGA4451.jpg" },
-            {
-                "id":  "4605936", "title":  "PREVIEW | Atlético v Barça",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4605936/preview-atletico-madrid-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/07/6df6d430-9c8e-40ae-b186-6bbcc36feabf/_MGA4451.jpg" }
         ]
     }
 };

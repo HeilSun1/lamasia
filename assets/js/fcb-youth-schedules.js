@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-11-28 10:11；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-11-28 21:01；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-11-28 10:11:22",
+    "updated":  "2026-11-28 21:01:53",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -1380,7 +1380,7 @@ window.LAMASIA_SCHEDULES = {
                                          "comp":  "加泰优选联赛 Cadete G1",
                                          "compEn":  "Preferente Catalana Cadete G.1",
                                          "round":  "11",
-                                         "start":  "1797073200",
+                                         "start":  "1797079500",
                                          "date":  "2026-12-12",
                                          "tbd":  false,
                                          "home":  "Gimnastic Manresa A",
