@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-11-21 21:43 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-11-28 22:31 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC_DETAILS_CACHE = {
-    "updated":  "2026-11-21 21:43:01",
+    "updated":  "2026-11-28 22:31:22",
     "54500651":  {
                      "meta":  {
                                   "home":  "巴塞罗那竞技",
@@ -7344,6 +7344,293 @@ window.DQD_BARCA_ATLETIC_DETAILS_CACHE = {
                                                                         "name":  "西协乙"
                                                                     },
                                                      "startTimestamp":  1108166400
+                                                 }
+                                             ]
+                             }
+                 },
+    "54500732":  {
+                     "meta":  {
+                                  "home":  "巴塞罗那竞技",
+                                  "away":  "特拉萨",
+                                  "homeId":  "50001839",
+                                  "awayId":  "50001783",
+                                  "start":  1795883400,
+                                  "comp":  "西协乙",
+                                  "round":  "",
+                                  "hs":  "2",
+                                  "as":  "1"
+                              },
+                     "lineups":  null,
+                     "incidents":  {
+                                       "incidents":  [
+                                                         {
+                                                             "incidentType":  "goal",
+                                                             "incidentClass":  "",
+                                                             "reason":  "",
+                                                             "player":  {
+                                                                            "id":  "",
+                                                                            "name":  ""
+                                                                        },
+                                                             "homeScore":  1,
+                                                             "awayScore":  0,
+                                                             "time":  "55",
+                                                             "addedTime":  "",
+                                                             "isHome":  true
+                                                         }
+                                                     ]
+                                   },
+                     "statistics":  {
+                                        "statistics":  [
+                                                           {
+                                                               "groups":  [
+                                                                              {
+                                                                                  "groupName":  "全场数据",
+                                                                                  "statisticsItems":  [
+                                                                                                          {
+                                                                                                              "name":  "控球率",
+                                                                                                              "home":  "35",
+                                                                                                              "away":  "65"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "角球",
+                                                                                                              "home":  "1",
+                                                                                                              "away":  "4"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "射门",
+                                                                                                              "home":  "8",
+                                                                                                              "away":  "16"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "射正",
+                                                                                                              "home":  "5",
+                                                                                                              "away":  "5"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "进攻",
+                                                                                                              "home":  "141",
+                                                                                                              "away":  "105"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "危险进攻",
+                                                                                                              "home":  "55",
+                                                                                                              "away":  "48"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "黄牌",
+                                                                                                              "home":  "1",
+                                                                                                              "away":  "2"
+                                                                                                          },
+                                                                                                          {
+                                                                                                              "name":  "红牌",
+                                                                                                              "home":  "0",
+                                                                                                              "away":  "0"
+                                                                                                          }
+                                                                                                      ]
+                                                                              }
+                                                                          ]
+                                                           }
+                                                       ]
+                                    },
+                     "h2h":  {
+                                 "matches":  [
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  2
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1769965200
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1763834400
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  2
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "加泰罗尼亚杯"
+                                                                    },
+                                                     "startTimestamp":  1501957800
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1272214800
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  4
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1260639000
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  3
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1238000400
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1226143800
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1175990400
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  2
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1163289600
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  3
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  0
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1147564800
+                                                 },
+                                                 {
+                                                     "homeTeam":  {
+                                                                      "name":  "巴塞罗那竞技"
+                                                                  },
+                                                     "awayTeam":  {
+                                                                      "name":  "特拉萨"
+                                                                  },
+                                                     "homeScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "awayScore":  {
+                                                                       "current":  1
+                                                                   },
+                                                     "tournament":  {
+                                                                        "name":  "西协乙"
+                                                                    },
+                                                     "startTimestamp":  1134777600
                                                  }
                                              ]
                              }

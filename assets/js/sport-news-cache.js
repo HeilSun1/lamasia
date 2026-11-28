@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-11-28 21:02:13 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-11-28 22:31:50 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-11-28 21:02:13",
+    "updated":  "2026-11-28 22:31:50",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "136963995", "title":  "Aziz y Gistau cocinan el triunfo de un Barça Atlètic que sigue líder y se reivindica pese a las bajas",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aziz-gistau-cocinan-triunfo-barca-136963995", "time":  "2026-11-28 19:30",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/47fcdca8-f340-4d1a-832e-2a1ea44cc44f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
+            "id":  "136961619", "title":  "Barça Atlètic - Terrassa, en directo: partido de la Segunda RFEF, en vivo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-terrassa-directo-partido-136961619", "time":  "2026-11-28 16:18",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/51fbeacc-4f63-4bcd-8cae-a867f7f5c4d2_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136850108", "title":  "La elección de Ahmed Abarkane, el lateral izquierdo más moderno de La Masia",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/eleccion-ahmed-abarkane-lateral-izquierdo-136850108", "time":  "2026-11-27 19:12",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "135983393", "title":  "Un pequeño genio anda suelto en La Masia: Artem Rybak pide paso con otro recital",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pequeno-genio-anda-suelto-masia-135983393", "time":  "2026-11-02 08:51",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/66ce2726-8fbd-478e-8528-5b74173605f2_16-9-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "135981125", "title":  "Sergi Mayans, el central zurdo más poderoso de La Masia, encandila a Belletti y apunta a Flick",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sergi-mayans-central-zurdo-poderoso-135981125", "time":  "2026-11-01 19:14",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/aa49c550-503f-4a92-8c2a-50919f56259b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "135957854", "title":  "El Barça Atlètic se agarra a Àlex González y a Iker Rodríguez para ganar al colista y seguir líder",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-agarra-alex-gonzalez-135957854", "time":  "2026-10-31 20:24",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5a6c5f3f-53d5-4788-9837-a27b54d795c2_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/66ce2726-8fbd-478e-8528-5b74173605f2_16-9-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

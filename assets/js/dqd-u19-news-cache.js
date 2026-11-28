@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-11-28 21:01:01 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-11-28 22:31:44 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-11-28 21:01:01",
+    "updated":  "2026-11-28 22:31:44",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6707641", "title":  "弗里克：贝尔纳尔和巴尔德明天上不了，罗德里和亚马尔能上",
+            "url":  "https://www.dongqiudi.com/articles/6707641.html", "time":  "2026-11-28 22:07",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/14/AF/280x210/crop/-/rBXRn2sK3bKAeS-2AAFn47yZF9k329.jpg" },
         {
             "id":  "6697817", "title":  "巴萨U19客场7-0大胜沙巴巴库",
             "url":  "https://www.dongqiudi.com/articles/6697817.html", "time":  "2026-11-26 08:49",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6095346", "title":  "官方：希洪体育签下前巴萨小将奥里奥尔-帕利亚斯",
             "url":  "https://www.dongqiudi.com/articles/6095346.html", "time":  "2026-07-29 18:29",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/CF/2A/280x210/crop/-/rBXRn2pp1XOAaInjAALaaT5cFAg944.jpg" },
-        {
-            "id":  "6086990", "title":  "巴萨英格兰集训大名单：特狮、德容、费尔明、阿德耶米在列",
-            "url":  "https://www.dongqiudi.com/articles/6086990.html", "time":  "2026-07-27 18:24",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/C8/79/280x210/crop/-/rBXRn2pnMEKAeA61AAt0oZ2R7SI973.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/CF/2A/280x210/crop/-/rBXRn2pp1XOAaInjAALaaT5cFAg944.jpg" }
     ]
 };

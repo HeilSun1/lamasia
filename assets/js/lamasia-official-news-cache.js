@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-28 21:01:56 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-28 22:31:49 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-11-28 21:01:56",
+    "updated":  "2026-11-28 22:31:49",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
+            {
+                "id":  "4615895", "title":  "Barça Atlètic 2-1 Terrassa: Important home win",
+                "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4615895/barca-atletic-2-1-terrassa-important-home-win", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/3d9f9ebf-2656-4de9-bd33-763396ad55f9/BARC-A-ATLE-TIC_TERRASSA-106.jpg" },
             {
                 "id":  "4613292", "title":  "Mirza Catovic injury news",
                 "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4613292/mirza-catovic-injury-news", "time":  "",
@@ -179,6 +183,18 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4615822", "title":  "New faces in squad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/607813d8-27e4-4a99-9a74-a11f87eb255c/JC019454.jpg" },
+            {
+                "id":  "4615834", "title":  "Christensen back with the group",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615834/christensen-back-with-group-ahead-of-depor-trip", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/872bca78-55d6-4618-9f95-bb7174b1ff8e/WhatsApp-Image-2026-11-28-at-13.52.54.jpeg" },
+            {
+                "id":  "4615837", "title":  "Hansi Flick: 'We have a quality team'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615837/hansi-flick-we-have-a-quality-team", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/3fc163ad-6c5c-4e17-bbe5-574a18388558/_MGA0315.jpg" },
+            {
                 "id":  "4615103", "title":  "Three familiar faces at the Riazor stadium",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615103/three-familiar-faces-at-the-riazor-stadium", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/56c17690-dbba-4eb9-981d-fa90367f8a70/_M1A6699.jpg" },
@@ -259,6 +275,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612696/barca-3-2-villarreal-heroic-response", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/22/426bcc6a-50ac-45ed-8e59-ad3009bf37c7/DAG-084-_M1A5453.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4611861", "title":  "PREVIEW | Barça v Villarreal",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611861/preview-fc-barcelona-v-villarreal-cf", "time":  "",
                 "tag":  "", "img":  "" },
@@ -270,14 +294,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4612344", "title":  "Last session before Villarreal",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612344/last-session-before-villarreal", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/21/27db87c9-a490-4aa0-a8ff-5a2cda346094/WhatsApp-Image-2026-11-21-at-12.54.46.jpeg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4611957", "title":  "Andreas Christensen doubtful",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611957/andreas-christensen-doubtful", "time":  "",
@@ -365,19 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4606581", "title":  "100 league games and a brace for Fermín",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606581/100-league-games-and-a-brace-for-fermin", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/419cb440-82a9-4947-b108-14f8b774ebe2/_MGA8632.jpg" },
-            {
-                "id":  "4606439", "title":  "Atlético 1-2 Barça: Comeback to stay top",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606439/atletico-madrid-1-2-fc-barcelona-comeback-to-stay-top", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/d606760f-3bf4-4f76-acad-eca4f28e8259/_MGA8636.jpg" },
-            {
-                "id":  "4606427", "title":  "Day marked by tributes to Jesús de Miguel",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606427/day-marked-by-tributes-to-jesus-de-miguel", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/850fb19b-e1b9-4faa-a461-b17641871caa/_MGA5055.jpg" },
-            {
-                "id":  "4606030", "title":  "The squad for Atlético v Barça",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606030/the-squad-for-atletico-madrid-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/07/6df6d430-9c8e-40ae-b186-6bbcc36feabf/_MGA4451.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/419cb440-82a9-4947-b108-14f8b774ebe2/_MGA8632.jpg" }
         ]
     }
 };

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-11-28 21:00:41 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-11-28 22:31:25 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-11-28 21:00:41",
+    "updated":  "2026-11-28 22:31:25",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6709320", "title":  "巴萨战拉科大名单：亚马尔、罗德里、克里斯腾森回归",
+            "url":  "https://www.dongqiudi.com/articles/6709320.html", "time":  "2026-11-29 02:38",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/15/20/280x210/crop/-/rBXRDGsLH6uAP1-dABEFYMSGNH8884.png" },
         {
             "id":  "6705732", "title":  "每体：巴萨客战拉科克里斯滕森预计缺席，库巴西将复出",
             "url":  "https://www.dongqiudi.com/articles/6705732.html", "time":  "2026-11-28 08:34",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6655339", "title":  "每体：巴萨竞技延期申请被驳回，同法官曾批准皇马卡斯蒂亚延期",
             "url":  "https://www.dongqiudi.com/articles/6655339.html", "time":  "2026-11-15 06:45",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F9/0C/280x210/crop/-/rBXRn2r4sbeAVbRzAAFam8zYy5U387.jpg" },
-        {
-            "id":  "6655320", "title":  "博扬：在培养阶段不应限制球员；必须观察他们如何适应变化",
-            "url":  "https://www.dongqiudi.com/articles/6655320.html", "time":  "2026-11-15 06:37",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F8/E2/280x210/crop/-/rBXRDGr4jo2AZps-AABxbt5ewcU670.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F9/0C/280x210/crop/-/rBXRn2r4sbeAVbRzAAFam8zYy5U387.jpg" }
     ]
 };
