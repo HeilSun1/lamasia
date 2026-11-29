@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-29 09:55 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-29 21:00 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-11-29 09:55:18",
+    "updated":  "2026-11-29 21:00:47",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -122,6 +122,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "左脚",
                         "height":  "178",
                         "value":  "5万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Nil Vicens Ponsati",
+                        "id":  "2014710",
+                        "pos":  "F",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2014710/image",
+                        "age":  "18岁",
+                        "birthday":  "2008-07-29",
+                        "foot":  "左脚",
+                        "height":  "176",
+                        "value":  "",
                         "injury":  null
                     },
                     {

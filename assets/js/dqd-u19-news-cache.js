@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-11-29 09:55:36 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-11-29 21:01:11 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-11-29 09:55:36",
+    "updated":  "2026-11-29 21:01:11",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6711433", "title":  "外媒评U17世界杯小组赛最佳阵容：赵松源中锋，通卡拉当选MVP",
+            "url":  "https://www.dongqiudi.com/articles/6711433.html", "time":  "2026-11-29 16:34",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/16/16/280x210/crop/-/rBXRn2sL5MuAbO-MAAOMrNydQKk965.jpg" },
+        {
+            "id":  "6709328", "title":  "巴萨竞技战报 20261129",
+            "url":  "https://www.dongqiudi.com/articles/6709328.html", "time":  "2026-11-29 02:37",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/53/EB/280x210/crop/-/rBUBsmsLHwmAL9b-AAG_oRBloHo829.jpg" },
         {
             "id":  "6707641", "title":  "弗里克：贝尔纳尔和巴尔德明天上不了，罗德里和亚马尔能上",
             "url":  "https://www.dongqiudi.com/articles/6707641.html", "time":  "2026-11-28 22:07",
@@ -195,14 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6097183", "title":  "官方：巴萨与18岁前锋努胡-福法纳续约至2030年",
             "url":  "https://www.dongqiudi.com/articles/6097183.html", "time":  "2026-07-30 02:51",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/D0/46/280x210/crop/-/rBXRDGpqSzaAEl8LAAGY1sd4WZ4676.jpg" },
-        {
-            "id":  "6096986", "title":  "官方：巴萨与青训小将努胡-福法纳续约至2030年",
-            "url":  "https://www.dongqiudi.com/articles/6096986.html", "time":  "2026-07-30 01:33",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/D0/04/280x210/crop/-/rBXRn2pqOA2AfMWuAABiAjyGaNc458.jpg" },
-        {
-            "id":  "6095346", "title":  "官方：希洪体育签下前巴萨小将奥里奥尔-帕利亚斯",
-            "url":  "https://www.dongqiudi.com/articles/6095346.html", "time":  "2026-07-29 18:29",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/CF/2A/280x210/crop/-/rBXRn2pp1XOAaInjAALaaT5cFAg944.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/D0/46/280x210/crop/-/rBXRDGpqSzaAEl8LAAGY1sd4WZ4676.jpg" }
     ]
 };

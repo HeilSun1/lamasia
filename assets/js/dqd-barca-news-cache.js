@@ -1,13 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-11-29 09:55:18 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-11-29 21:00:47 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-11-29 09:55:18",
+    "updated":  "2026-11-29 21:00:47",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
         {
+            "id":  "6711433", "title":  "外媒评U17世界杯小组赛最佳阵容：赵松源中锋，通卡拉当选MVP",
+            "url":  "https://www.dongqiudi.com/articles/6711433.html", "time":  "2026-11-29 16:34",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/16/16/280x210/crop/-/rBXRn2sL5MuAbO-MAAOMrNydQKk965.jpg" },
+        {
+            "id":  "6710809", "title":  "FIFA评选U17世界杯小组赛十佳球员：赵松源入围，通卡拉在列",
+            "url":  "https://www.dongqiudi.com/articles/6710809.html", "time":  "2026-11-29 12:24",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/15/D9/280x210/crop/-/rBXRn2sLqRCAN49BABQBNBJMSeg820.png" },
+        {
             "id":  "6709320", "title":  "巴萨战拉科大名单：亚马尔、罗德里、克里斯腾森回归",
             "url":  "https://www.dongqiudi.com/articles/6709320.html", "time":  "2026-11-29 02:38",
             "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/15/20/280x210/crop/-/rBXRDGsLH6uAP1-dABEFYMSGNH8884.png" },
+        {
+            "id":  "6709328", "title":  "巴萨竞技战报 20261129",
+            "url":  "https://www.dongqiudi.com/articles/6709328.html", "time":  "2026-11-29 02:37",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/53/EB/280x210/crop/-/rBUBsmsLHwmAL9b-AAG_oRBloHo829.jpg" },
         {
             "id":  "6705732", "title":  "每体：巴萨客战拉科克里斯滕森预计缺席，库巴西将复出",
             "url":  "https://www.dongqiudi.com/articles/6705732.html", "time":  "2026-11-28 08:34",
@@ -191,18 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6659469", "title":  "昂斯坦vs赫罗纳B队个人集锦。此前一直因伤病未能...",
             "url":  "https://www.dongqiudi.com/articles/6659469.html", "time":  "2026-11-16 16:07",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/16/2e885d1d2a184c6e93cf24103e40174ecP89Me_smart.mp4?vframe/jpg/offset/1/w/400/h/300" },
-        {
-            "id":  "6659461", "title":  "世体：巴萨竞技前锋诺莫科恢复有球训练，球队预计他1月复出",
-            "url":  "https://www.dongqiudi.com/articles/6659461.html", "time":  "2026-11-16 16:06",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/39/280x210/crop/-/rBXRDGr6rMSAKAw0AABZg2kSZ_U961.jpg" },
-        {
-            "id":  "6657222", "title":  "贝莱蒂：我们出战时有二十多名球员缺阵，按理说应该比赛延期",
-            "url":  "https://www.dongqiudi.com/articles/6657222.html", "time":  "2026-11-15 21:53",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F8/CD/280x210/crop/-/rBXRn2r4jz2ATM6KAAC7J2M6-_4591.jpg" },
-        {
-            "id":  "6655339", "title":  "每体：巴萨竞技延期申请被驳回，同法官曾批准皇马卡斯蒂亚延期",
-            "url":  "https://www.dongqiudi.com/articles/6655339.html", "time":  "2026-11-15 06:45",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F9/0C/280x210/crop/-/rBXRn2r4sbeAVbRzAAFam8zYy5U387.jpg" }
+            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/16/2e885d1d2a184c6e93cf24103e40174ecP89Me_smart.mp4?vframe/jpg/offset/1/w/400/h/300" }
     ]
 };

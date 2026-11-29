@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-29 09:55 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-29 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-11-29 09:55:35",
+    "updated":  "2026-11-29 21:01:11",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -45,21 +45,6 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Adrián Guerrero",
-                        "id":  "2048405",
-                        "pos":  "F",
-                        "shirt":  "",
-                        "team":  "Barcelona U19",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2048405/image",
-                        "age":  "18岁",
-                        "birthday":  "2008-05-13",
-                        "foot":  "右脚",
-                        "height":  "178",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Ïu Martínez",
                         "id":  "2405472",
                         "pos":  "F",
@@ -75,17 +60,17 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Nil Vicens Ponsati",
-                        "id":  "2014710",
+                        "name":  "Adrián Guerrero",
+                        "id":  "2048405",
                         "pos":  "F",
                         "shirt":  "",
                         "team":  "Barcelona U19",
                         "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2014710/image",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2048405/image",
                         "age":  "18岁",
-                        "birthday":  "2008-07-29",
-                        "foot":  "左脚",
-                        "height":  "176",
+                        "birthday":  "2008-05-13",
+                        "foot":  "右脚",
+                        "height":  "178",
                         "value":  "",
                         "injury":  null
                     },
@@ -150,21 +135,6 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Michał Żuk",
-                        "id":  "2128103",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "FC Barcelona U18",
-                        "nation":  "Poland",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2128103/image",
-                        "age":  "17岁",
-                        "birthday":  "2009-01-01",
-                        "foot":  "双脚",
-                        "height":  "180",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Roberto Tomás",
                         "id":  "2607839",
                         "pos":  "M",
@@ -176,6 +146,21 @@ window.DQD_U19_CACHE = {
                         "birthday":  "2009-02-20",
                         "foot":  "右脚",
                         "height":  "176",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Michał Żuk",
+                        "id":  "2128103",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "FC Barcelona U18",
+                        "nation":  "Poland",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2128103/image",
+                        "age":  "17岁",
+                        "birthday":  "2009-01-01",
+                        "foot":  "双脚",
+                        "height":  "180",
                         "value":  "",
                         "injury":  null
                     },
@@ -330,21 +315,6 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Joan Inglés",
-                        "id":  "2229086",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona U19",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2229086/image",
-                        "age":  "17岁",
-                        "birthday":  "2009-04-09",
-                        "foot":  "右脚",
-                        "height":  "182",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Raúl Expósito",
                         "id":  "2607840",
                         "pos":  "D",
@@ -356,6 +326,21 @@ window.DQD_U19_CACHE = {
                         "birthday":  "2009-04-26",
                         "foot":  "右脚",
                         "height":  "174",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Joan Inglés",
+                        "id":  "2229086",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona U19",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2229086/image",
+                        "age":  "17岁",
+                        "birthday":  "2009-04-09",
+                        "foot":  "右脚",
+                        "height":  "182",
                         "value":  "",
                         "injury":  null
                     },
@@ -760,10 +745,10 @@ window.DQD_U19_CACHE = {
                         "away":  "Barcelona U19",
                         "homeId":  "1116511",
                         "awayId":  "90128",
-                        "hs":  "",
-                        "as":  "",
-                        "status":  "Not started",
-                        "code":  "0",
+                        "hs":  "2",
+                        "as":  "3",
+                        "status":  "Ended",
+                        "code":  "100",
                         "isHome":  false
                     },
                     {

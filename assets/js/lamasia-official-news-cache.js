@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-29 09:56:22 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-29 21:02:06 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-11-29 09:56:22",
+    "updated":  "2026-11-29 21:02:06",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -182,6 +182,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "tag":  "", "img":  "" }
         ],
         "first":  [
+            {
+                "id":  "4615414", "title":  "PREVIEW | Barça v Depor",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615414/preview-fc-barcelona-v-deportivo", "time":  "",
+                "tag":  "", "img":  "" },
             {
                 "id":  "4615822", "title":  "New faces in squad",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona", "time":  "",
@@ -377,11 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4606585", "title":  "Hansi Flick: 'I believe in this team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606585/hansi-flick-i-believe-in-this-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/b812ed4f-c1d5-48b7-9cf1-b4da53eea9b8/_MGA5042.jpg" },
-            {
-                "id":  "4606581", "title":  "100 league games and a brace for Fermín",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606581/100-league-games-and-a-brace-for-fermin", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/419cb440-82a9-4947-b108-14f8b774ebe2/_MGA8632.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/b812ed4f-c1d5-48b7-9cf1-b4da53eea9b8/_MGA5042.jpg" }
         ]
     }
 };
