@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-11-29 21:02:22 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-11-29 22:45:26 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-11-29 21:02:22",
+    "updated":  "2026-11-29 22:45:26",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "136988050", "title":  "Ajay Tavares vuelve a sobresalir en una remontada épica del Juvenil A",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ajay-tavares-vuelve-sobresalir-remontada-136988050", "time":  "2026-11-29 18:00",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccb7f9d6-11fa-4049-8794-c35141a512ca_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "136963995", "title":  "Aziz y Gistau cocinan el triunfo de un Barça Atlètic que sigue líder y se reivindica pese a las bajas",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aziz-gistau-cocinan-triunfo-barca-136963995", "time":  "2026-11-28 19:30",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "135993961", "title":  "Seis refuerzos de lujo para vencer al Aston Villa en la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pesquer-gistau-bonfill-joni-refuerzos-135993961", "time":  "2026-11-02 20:37",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6bcad5bb-e607-4f3c-a4a1-ea88e97d5b53_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "135983393", "title":  "Un pequeño genio anda suelto en La Masia: Artem Rybak pide paso con otro recital",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pequeno-genio-anda-suelto-masia-135983393", "time":  "2026-11-02 08:51",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/66ce2726-8fbd-478e-8528-5b74173605f2_16-9-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6bcad5bb-e607-4f3c-a4a1-ea88e97d5b53_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
