@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-29 21:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-30 09:47 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-11-29 21:01:49",
+    "updated":  "2026-11-30 09:47:51",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
@@ -367,7 +367,7 @@ window.DQD_U16_CACHE = {
                         "team":  "Barcelona U16",
                         "nation":  "Spain",
                         "photo":  "https://img.sofascore.com/api/v1/player/2864208/image",
-                        "age":  "14岁",
+                        "age":  "15岁",
                         "birthday":  "2011-11-30",
                         "foot":  "",
                         "height":  "",
@@ -850,11 +850,26 @@ window.DQD_U16_CACHE = {
                         "away":  "Vic Riuprimer Refo FC U16",
                         "homeId":  "933329",
                         "awayId":  "1213760",
-                        "hs":  "",
-                        "as":  "",
-                        "status":  "Not started",
-                        "code":  "0",
+                        "hs":  "8",
+                        "as":  "1",
+                        "status":  "Ended",
+                        "code":  "100",
                         "isHome":  true
+                    },
+                    {
+                        "id":  "17660244",
+                        "comp":  "U16 Divisió d\u0027Honor Catalana Cadet ",
+                        "round":  "11",
+                        "start":  "1795864764",
+                        "home":  "FF Badalona U16",
+                        "away":  "Barcelona U16",
+                        "homeId":  "1266404",
+                        "awayId":  "933329",
+                        "hs":  "1",
+                        "as":  "4",
+                        "status":  "Ended",
+                        "code":  "100",
+                        "isHome":  false
                     }
                 ]
 };
