@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-30 09:48:02 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-30 21:01:59 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-11-30 09:48:02",
+    "updated":  "2026-11-30 21:01:59",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4616660", "title":  "Raphinha closing in on 100",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616660/raphinha-on-the-verge-of-100-goals-for-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/df3db8d3-4581-4e3d-a1a3-6c71862d465d/_MGA1009.jpg" },
+            {
                 "id":  "4616231", "title":  "Depor 1-5 Barça: Five goals and five points clear",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-1-5-fc-barcelona-five-goals-and-five-points-clear", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/29/24c1050c-015e-46eb-91fa-f628733fd1b9/_MGA1007.jpg" },
@@ -275,10 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613043/lamine-yamal-availability-news", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/7809b6bb-1de7-428d-bd37-4892311257de/_MGA7812.jpg" },
             {
-                "id":  "4612760", "title":  "Flick: 'An incredible reaction'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612760/hansi-flick-an-incredible-reaction", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/22/833247ff-159d-409f-8e77-47babd170645/_MGA7662.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4612760", "title":  "Flick: 'An incredible reaction'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612760/hansi-flick-an-incredible-reaction", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/22/833247ff-159d-409f-8e77-47babd170645/_MGA7662.jpg" },
             {
                 "id":  "4612769", "title":  "An almost unheard of comeback",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612769/an-almost-unheard-of-comeback", "time":  "",
@@ -377,11 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4606338", "title":  "Lamine Yamal wins Goal of the Month",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606338/lamine-yamal-wins-liga-goal-of-the-month-for-october", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/21a9baac-c7b9-410e-94e6-82a6700f5a8d/_MGA7721.jpg" },
-            {
-                "id":  "4606860", "title":  "Training session without the international players",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606860/training-session-without-the-international-players", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/09/bc6b066e-a8fa-4051-ab8e-0d0e40710ba0/WhatsApp-Image-2026-11-09-at-13.34.57-1-.jpeg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/21a9baac-c7b9-410e-94e6-82a6700f5a8d/_MGA7721.jpg" }
         ]
     }
 };

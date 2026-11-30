@@ -242,6 +242,7 @@ window.NEWS_ZH = {
   "Puede ser el primer número 1 del draft de la NBA del Barça y predicando los valores de La Masia: Es algo que no oyes": "他可能是巴萨年NBA选秀的状元，并宣扬拉玛西亚的价值观：这是您从未听过的消息。",
   "Quer joins Barça Atlètic": "您想加入预备队吗？",
   "Rajada monumental de Belletti": "贝莱蒂的惊天失误",
+  "Raphinha closing in on 100": "拉菲尼亚即将达成 100 球里程碑",
   "Raphinha rises in three rankings": "拉菲尼亚在三项排名中均有上升",
   "Raphinha staying until 2030": "拉菲尼亚将留队至 2030 年",
   "Raphinha to renew this Thursday": "拉菲尼亚将于本周四续约",
