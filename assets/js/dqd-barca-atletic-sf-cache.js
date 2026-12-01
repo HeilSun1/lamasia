@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-11-30 21:00 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-01 09:51 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-11-30 21:00:43",
+    "updated":  "2026-12-01 09:51:10",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -63,21 +63,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                                        "status":  "out",
                                        "expected":  "2026年12月"
                                    }
-                    },
-                    {
-                        "name":  "Álex González",
-                        "id":  "2268815",
-                        "pos":  "F",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2268815/image",
-                        "age":  "19岁",
-                        "birthday":  "2007-02-02",
-                        "foot":  "右脚",
-                        "height":  "178",
-                        "value":  "5万",
-                        "injury":  null
                     },
                     {
                         "name":  "Òscar Gistau",
@@ -197,6 +182,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "右脚",
                         "height":  "178",
                         "value":  "54万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Álex González",
+                        "id":  "2268815",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2268815/image",
+                        "age":  "19岁",
+                        "birthday":  "2007-02-02",
+                        "foot":  "右脚",
+                        "height":  "178",
+                        "value":  "5万",
                         "injury":  null
                     },
                     {

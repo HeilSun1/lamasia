@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-11-30 21:01:59 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-01 09:52:15 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-11-30 21:01:59",
+    "updated":  "2026-12-01 09:52:15",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4616677", "title":  "When and where to watch Barça v Atlético",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616677/when-and-where-to-watch-fc-barcelona-v-atletico-madrid", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4616697", "title":  "Recovery and focus on Atlético",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/e85a8571-1813-4a40-bc39-2f67236ad2e8/WhatsApp-Image-2026-11-30-at-12.37.35-4-.jpeg" },
+            {
                 "id":  "4616660", "title":  "Raphinha closing in on 100",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616660/raphinha-on-the-verge-of-100-goals-for-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/df3db8d3-4581-4e3d-a1a3-6c71862d465d/_MGA1009.jpg" },
@@ -271,14 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613109/squad-for-the-trip-to-baku", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/4df354b3-2062-4b2d-9e93-5e50f4f690bd/_MGA6722.jpg" },
             {
-                "id":  "4610386", "title":  "Longest-ever European trip",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610386/baku-fc-barcelonas-longest-ever-trip-in-european-competition", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/e2a5a0a9-8b31-4a7c-9ed6-ec27b945b8dd/_MGA8172.jpg" },
-            {
-                "id":  "4613043", "title":  "Lamine Yamal availability news",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613043/lamine-yamal-availability-news", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/7809b6bb-1de7-428d-bd37-4892311257de/_MGA7812.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4610386", "title":  "Longest-ever European trip",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610386/baku-fc-barcelonas-longest-ever-trip-in-european-competition", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/e2a5a0a9-8b31-4a7c-9ed6-ec27b945b8dd/_MGA8172.jpg" },
+            {
+                "id":  "4613043", "title":  "Lamine Yamal availability news",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613043/lamine-yamal-availability-news", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/7809b6bb-1de7-428d-bd37-4892311257de/_MGA7812.jpg" },
             {
                 "id":  "4612760", "title":  "Flick: 'An incredible reaction'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612760/hansi-flick-an-incredible-reaction", "time":  "",
@@ -373,15 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4607323", "title":  "Work continues at the Ciutat Esportiva",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4607323/work-continues-at-the-ciutat-esportiva", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/10/1d4a5667-fc13-417a-a122-f6dc26299b28/image00007.jpeg" },
-            {
-                "id":  "4606953", "title":  "Lamine , Cubarsí and Rodri in FIFPRO World XI",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606953/lamine-yamal-cubarsi-and-rodri-named-in-the-2026-fifpro-world-xi", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/09/8a530304-f301-41e8-8ce4-e35258e859f9/MAS_FIFPRO-2-.jpg" },
-            {
-                "id":  "4606338", "title":  "Lamine Yamal wins Goal of the Month",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4606338/lamine-yamal-wins-liga-goal-of-the-month-for-october", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/08/21a9baac-c7b9-410e-94e6-82a6700f5a8d/_MGA7721.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/10/1d4a5667-fc13-417a-a122-f6dc26299b28/image00007.jpeg" }
         ]
     }
 };

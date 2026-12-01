@@ -1,112 +1,120 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-11-30 21:02:06 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-01 09:52:18 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-11-30 21:02:06",
+    "updated":  "2026-12-01 09:52:18",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137026945", "title":  "Pau Sarrià, el fino estilista de La Masia que se fija en Neymar y Fermín",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-sarria-fino-estilista-masia-137026945", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/37dd962b-db54-4bfa-884c-58f99989ddee_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "136990702", "title":  "El gran '9' de La Masia vuelve a rugir",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/semana-magica-oscar-gistau-gran-136990702", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/23f20f43-4a57-4501-92ca-ac00db3df60d_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "136988050", "title":  "Ajay Tavares vuelve a sobresalir en una remontada épica del Juvenil A",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ajay-tavares-vuelve-sobresalir-remontada-136988050", "time":  "2026-11-29 18:00",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccb7f9d6-11fa-4049-8794-c35141a512ca_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ajay-tavares-vuelve-sobresalir-remontada-136988050", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccb7f9d6-11fa-4049-8794-c35141a512ca_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136963995", "title":  "Aziz y Gistau cocinan el triunfo de un Barça Atlètic que sigue líder y se reivindica pese a las bajas",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aziz-gistau-cocinan-triunfo-barca-136963995", "time":  "2026-11-28 19:30",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aziz-gistau-cocinan-triunfo-barca-136963995", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/47fcdca8-f340-4d1a-832e-2a1ea44cc44f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136961619", "title":  "Barça Atlètic - Terrassa, en directo: partido de la Segunda RFEF, en vivo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-terrassa-directo-partido-136961619", "time":  "2026-11-28 16:18",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-terrassa-directo-partido-136961619", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/51fbeacc-4f63-4bcd-8cae-a867f7f5c4d2_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136850108", "title":  "La elección de Ahmed Abarkane, el lateral izquierdo más moderno de La Masia",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/eleccion-ahmed-abarkane-lateral-izquierdo-136850108", "time":  "2026-11-27 19:12",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/eleccion-ahmed-abarkane-lateral-izquierdo-136850108", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48a8c254-ae5b-437b-89b7-6d447d3556d5_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136727278", "title":  "¿Quién es Àlex Campos? El doble rol de un central que encandila a Belletti y convence a Flick",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/alex-campos-doble-rol-central-136727278", "time":  "2026-11-25 19:17",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/alex-campos-doble-rol-central-136727278", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f4c90a69-33c8-4298-a528-6f2a1fa8c0fb_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136839319", "title":  "El Barça pasa del atasco al festival",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-pasa-atasco-festival-baku-136839319", "time":  "2026-11-25 18:14",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-pasa-atasco-festival-baku-136839319", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4114ec36-73f4-400c-9bcc-2c431f4db69d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136828254", "title":  "Así ha sido el Sabah - FC Barcelona de la jornada 5 de la fase de liga de la Youth League",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-directo-youth-136828254", "time":  "2026-11-25 13:02",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-directo-youth-136828254", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/7f47f7b3-c45e-45d6-b0bb-d3689c19ee77_16-9-discover-aspect-ratio_640w_0_x715y171.webp" },
         {
             "id":  "136825963", "title":  "Dónde ver el Sabah - FC Barcelona de la Youth League por TV y en directo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ver-sabah-fc-barcelona-youth-136825963", "time":  "2026-11-25 10:43",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ver-sabah-fc-barcelona-youth-136825963", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4dc53a0c-3284-42c8-ab1c-210832c00cc8_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136804486", "title":  "Pedro, Gistau y Joni, las armas del Barça en el estreno de Albert Peris en Youth League",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-horario-ver-136804486", "time":  "2026-11-24 20:50",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-horario-ver-136804486", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3638dbb6-3a91-43ac-9e52-13449924c753_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136597934", "title":  "Marc Pedraza, exjugador de La Masia: \"Messi era una locura, y Take Kubo es lo más parecido a él que he visto\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/marc-pedraza-exjugador-masia-messi-136597934", "time":  "2026-11-24 10:31",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/marc-pedraza-exjugador-masia-messi-136597934", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8d00ee4a-55e9-4414-ad2f-15498837ad32_16-9-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136726521", "title":  "Enzo Pérez desata la locura. Tres goles del '6' más prometedor de La Masia contra su exequipo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/enzo-perez-desata-locura-tres-136726521", "time":  "2026-11-23 16:26",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/enzo-perez-desata-locura-tres-136726521", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/7214ea6d-a388-42aa-b0f2-4f9f03a480ce_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136699803", "title":  "El libro que cambió a Luis Enrique... y del que renegó cuando le tocó ser resultadista",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/libro-cambio-luis-enrique-renego-136699803", "time":  "2026-11-22 07:00",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/libro-cambio-luis-enrique-renego-136699803", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8fd138d2-4a13-4abb-8fe7-f26f238fbc31_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136702143", "title":  "Un Orian Goren imperial no basta en un miniderbi accidentado e imprevisible",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/orian-goren-imperial-basta-miniderbi-136702143", "time":  "2026-11-21 20:01",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/orian-goren-imperial-basta-miniderbi-136702143", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e0ecc22d-3994-47de-ba32-ab63cf974341_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136701333", "title":  "El Barça Atlètic deja escapar una oportunidad de oro ante un Espanyol B con nueve",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-barca-atletic-directo-partido-136701333", "time":  "2026-11-21 18:55",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-barca-atletic-directo-partido-136701333", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6dad66ac-7a94-4a43-9a3f-cf7ace57f2ec_16-9-discover-aspect-ratio_640w_0_x640y284.webp" },
         {
             "id":  "136698377", "title":  "Un eléctrico Ajay Tavares endulza el debut de Albert Peris en el Juvenil A del Barça",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/electrico-ajay-tavares-endulza-debut-136698377", "time":  "2026-11-21 14:41",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/electrico-ajay-tavares-endulza-debut-136698377", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4a49ce89-2940-4bfb-9340-9d36451c687e_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136696117", "title":  "Hafiz Gariba y Caicedo se caen en el Barça Atlètic",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hafiz-gariba-caicedo-caen-barca-136696117", "time":  "2026-11-21 13:31",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hafiz-gariba-caicedo-caen-barca-136696117", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48e368cf-a54f-4921-864e-7d9ec390f333_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" },
         {
             "id":  "136695544", "title":  "Noticias tranquilizadoras sobre Rodri",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/noticias-tranquilizadoras-rodri-136695544", "time":  "2026-11-21 12:53",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/noticias-tranquilizadoras-rodri-136695544", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/52412df4-d4af-4a0d-9c32-39a31240271a_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" },
         {
             "id":  "136684214", "title":  "Hamza Abdelkarim se apunta a un derbi de filiales de altos vuelos",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-b-barca-atletic-hamza-abdelkarim-derbi-filiales-segunda-rfef-136684214", "time":  "2026-11-21 07:01",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-b-barca-atletic-hamza-abdelkarim-derbi-filiales-segunda-rfef-136684214", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/2a193341-61c7-442c-b8f9-88622fd209f5_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136593390", "title":  "Un combinado experimental del Barça cae en la Copa Catalunya contra el Can Vidalet",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/combinado-experimental-barca-cae-copa-136593390", "time":  "2026-11-18 21:26",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/combinado-experimental-barca-cae-copa-136593390", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/246b69bc-63a2-4b1a-829b-56afd2260b2b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136590746", "title":  "Can Vidalet-Barça Atlètic: Directo Copa Catalunya",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/can-vidalet-barca-atletic-directo-136590746", "time":  "2026-11-18 20:17",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/can-vidalet-barca-atletic-directo-136590746", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/db8c6b0a-cc43-4696-9c4f-603a5b92a512_16-9-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136549178", "title":  "El Barça se mueve para renovar al extremo más diferencial de La Masia: \"Es un animal y técnicamente muy bueno\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-mueve-renovar-extremo-diferencial-136549178", "time":  "2026-11-17 18:15",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-mueve-renovar-extremo-diferencial-136549178", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/14c9b7d9-448b-4e54-b20c-ac17a8c2d410_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136535420", "title":  "Triple comunicado médico del Barça Atlètic: Ávila, Diarra y Onstein, baja hasta 2027",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/lesiones-dani-avila-ibrahim-diarra-136535420", "time":  "2026-11-17 12:22",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/lesiones-dani-avila-ibrahim-diarra-136535420", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9c3127da-544b-4067-9732-9cbf341252a0_16-9-discover-aspect-ratio_640w_1532281.webp" },
         {
             "id":  "136503899", "title":  "Impacto Destiny: el gran proyecto de '9' de La Masia marca un hat-trick al Espanyol y ya suma 16 goles en Liga",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/impacto-destiny-gran-proyecto-9-136503899", "time":  "2026-11-17 22:46",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/impacto-destiny-gran-proyecto-9-136503899", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6614c604-765b-4af1-8bfe-e27f533296d1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136448657", "title":  "Rajada monumental de Belletti",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/belletti-estalla-derrota-barca-atletic-136448657", "time":  "2026-11-14 19:59",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/belletti-estalla-derrota-barca-atletic-136448657", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0fb2a8c9-4f51-407e-bf2f-1af9e873d884_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "136446586", "title":  "El Barça Atlètic se viene abajo: ¡le obligan a jugar y pierde a tres futbolistas!",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-viene-abajo-le-136446586", "time":  "2026-11-14 19:07",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-viene-abajo-le-136446586", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b8a08f33-bf24-483c-b12c-68317f26fc0d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136447078", "title":  "La explicación del Juez Único que obligó al Barça Atlètic a jugar ante el Girona B",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/explicacion-juez-unico-obligo-barca-136447078", "time":  "2026-11-14 18:58",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/explicacion-juez-unico-obligo-barca-136447078", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5e8f021e-4457-422e-81b2-5a42f77b0c53_16-9-discover-aspect-ratio_640w_0_x640y284.webp" },
         {
             "id":  "136390874", "title":  "\"La Masia no se hizo en dos días\"",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136039255", "title":  "Barcelona - Aston Villa, en directo hoy: partido de la Youth League, en vivo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-aston-villa-directo-hoy-youth-league-136039255", "time":  "2026-11-03 14:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d949d321-b21f-4200-a398-955770c16e1e_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" },
-        {
-            "id":  "136028858", "title":  "Frenazo para Nico Marcipar: el central del Juvenil A, internacional con Argentina, pasa por quirófano hoy",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/frenazo-nico-marcipar-central-juvenil-136028858", "time":  "2026-11-03 11:43",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/aa3d9623-7648-41c0-9a3e-3bf389674a66_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "135993961", "title":  "Seis refuerzos de lujo para vencer al Aston Villa en la Youth League",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pesquer-gistau-bonfill-joni-refuerzos-135993961", "time":  "2026-11-02 20:37",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6bcad5bb-e607-4f3c-a4a1-ea88e97d5b53_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d949d321-b21f-4200-a398-955770c16e1e_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" }
     ]
 };
