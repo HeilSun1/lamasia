@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-01 07:02:53 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-01 21:01:07 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-01 07:02:53",
+    "updated":  "2026-12-01 21:01:07",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6718541", "title":  "慢镜头重温通卡拉在对阵摩洛哥U17比赛中的连续过...",
+            "url":  "https://www.dongqiudi.com/articles/6718541.html", "time":  "2026-12-01 16:24",
+            "tag":  "足球", "img":  "https://img.qunliao.info/2026/12/01/6845066f3da078f149111c7492d7f247cLOHNR_smart.mp4?vframe/jpg/offset/1/w/300/h/400" },
+        {
+            "id":  "6718529", "title":  "闪耀全场！通卡拉vs乌兹别克斯坦U17个人集锦。...",
+            "url":  "https://www.dongqiudi.com/articles/6718529.html", "time":  "2026-12-01 16:18",
+            "tag":  "足球", "img":  "https://img.qunliao.info/2026/12/01/2ac5fc7e9201ef4248930dfe541ba0daaiPwxx_smart.mp4?vframe/jpg/offset/1/w/400/h/300" },
         {
             "id":  "6711433", "title":  "外媒评U17世界杯小组赛最佳阵容：赵松源中锋，通卡拉当选MVP",
             "url":  "https://www.dongqiudi.com/articles/6711433.html", "time":  "2026-11-29 16:34",
@@ -195,14 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6139638", "title":  "每体：弗里克下周一将大规模筛选，部分青训球员要回归B队",
             "url":  "https://www.dongqiudi.com/articles/6139638.html", "time":  "2026-08-08 08:37",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F0/2D/280x210/crop/-/rBXRDGp2eH6ABB0qAAGYB_pYm4w101.jpg" },
-        {
-            "id":  "6129962", "title":  "世体：弗里克看好巴萨3小将，埃斯帕特最有望留队",
-            "url":  "https://www.dongqiudi.com/articles/6129962.html", "time":  "2026-08-06 15:01",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/EA/3B/280x210/crop/-/rBXRn2p0L5OASLz5AABZcTq08eQ018.jpg" },
-        {
-            "id":  "6097183", "title":  "官方：巴萨与18岁前锋努胡-福法纳续约至2030年",
-            "url":  "https://www.dongqiudi.com/articles/6097183.html", "time":  "2026-07-30 02:51",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/D0/46/280x210/crop/-/rBXRDGpqSzaAEl8LAAGY1sd4WZ4676.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F0/2D/280x210/crop/-/rBXRDGp2eH6ABB0qAAGYB_pYm4w101.jpg" }
     ]
 };

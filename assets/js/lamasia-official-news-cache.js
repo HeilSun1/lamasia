@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-01 07:02:59 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-01 21:02:07 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-01 07:02:59",
+    "updated":  "2026-12-01 21:02:07",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,18 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4617221", "title":  "Final session before visit of Atlético Madrid",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617221/final-session-before-visit-of-atletico-madrid", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/1f2ddb38-5901-4943-98e8-7cd65db1f132/WhatsApp-Image-2026-12-01-at-12.50.46-7-.jpeg" },
+            {
+                "id":  "4617215", "title":  "Frenkie de Jong injury news",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617215/frenkie-de-jong-injury-news", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/abc41279-387e-4793-a429-b93d5a781bb3/_MGA0748.jpg" },
+            {
+                "id":  "4615401", "title":  "December with three competitions in play",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/27965304-cfbb-426e-8a7d-e669bec2a8f1/3200X2000-Calendar-1equip-DES-CAT.jpg" },
+            {
                 "id":  "4616677", "title":  "When and where to watch Barça v Atlético",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616677/when-and-where-to-watch-fc-barcelona-v-atletico-madrid", "time":  "",
                 "tag":  "", "img":  "" },
@@ -267,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613906/frenkie-de-jong-im-focused-on-giving-my-best", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/c2c01c7b-734c-4bf3-bd88-b52c3e167697/_MGA8428.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4613291", "title":  "Sabah v Barça: Did you know?",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613291/sabah-fc-v-fc-barcelona-did-you-knowx", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/d941856e-85b9-472a-a51f-d56666c23ede/JC019111.jpg" },
@@ -278,14 +298,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4613109", "title":  "Squad for the trip to Baku",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613109/squad-for-the-trip-to-baku", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/4df354b3-2062-4b2d-9e93-5e50f4f690bd/_MGA6722.jpg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4610386", "title":  "Longest-ever European trip",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610386/baku-fc-barcelonas-longest-ever-trip-in-european-competition", "time":  "",
@@ -369,19 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4609338", "title":  "Back at the Metropolitano",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4609338/blaugrana-return-to-the-metropolitano", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/15/c97f77b8-3ea2-4478-a0b4-b1ceed356bbd/_MGA5074.jpg" },
-            {
-                "id":  "4608811", "title":  "Five games at Spotify Camp Nou before the end of the year",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4608811/five-games-at-spotify-camp-nou-before-the-end-of-the-year", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/13/6d4e7c07-964f-4555-9f91-d44b1df6c676/_MGA8572.jpg" },
-            {
-                "id":  "4607335", "title":  "FC Barcelona international schedule",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4607335/fc-barcelona-international-schedule", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/10/017f538e-1458-46a7-9344-615ec93a805d/_MGA0933.jpg" },
-            {
-                "id":  "4607323", "title":  "Work continues at the Ciutat Esportiva",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4607323/work-continues-at-the-ciutat-esportiva", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/10/1d4a5667-fc13-417a-a122-f6dc26299b28/image00007.jpeg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/15/c97f77b8-3ea2-4478-a0b4-b1ceed356bbd/_MGA5074.jpg" }
         ]
     }
 };
