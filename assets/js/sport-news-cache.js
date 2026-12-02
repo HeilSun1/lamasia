@@ -1,17 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-01 21:02:30 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-02 13:40:54 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-01 21:02:30",
+    "updated":  "2026-12-02 13:40:54",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137036288", "title":  "El lateral izquierdo revelación del Barça: \"Es un portento técnico\"",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-bernabeu-lateral-izquierdo-revelacion-137036288", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ef9a75fe-21c6-4152-99b7-46095dd762b2_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137026945", "title":  "Pau Sarrià, el fino estilista de La Masia que se fija en Neymar y Fermín",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-sarria-fino-estilista-masia-137026945", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/37dd962b-db54-4bfa-884c-58f99989ddee_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/37dd962b-db54-4bfa-884c-58f99989ddee_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136990702", "title":  "El gran '9' de La Masia vuelve a rugir",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/semana-magica-oscar-gistau-gran-136990702", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/23f20f43-4a57-4501-92ca-ac00db3df60d_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/23f20f43-4a57-4501-92ca-ac00db3df60d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "136988050", "title":  "Ajay Tavares vuelve a sobresalir en una remontada épica del Juvenil A",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ajay-tavares-vuelve-sobresalir-remontada-136988050", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136005612", "title":  "Barcelona - Aston Villa: horario y dónde ver hoy el partido de la Youth League por TV y en directo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-aston-villa-horario-ver-youth-league-136005612", "time":  "2026-11-03 16:26",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/73c12a4f-02fd-4868-9b50-148c7c96195c_16-9-discover-aspect-ratio_640w_1526409.webp" },
-        {
-            "id":  "136039255", "title":  "Barcelona - Aston Villa, en directo hoy: partido de la Youth League, en vivo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-aston-villa-directo-hoy-youth-league-136039255", "time":  "2026-11-03 14:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d949d321-b21f-4200-a398-955770c16e1e_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/73c12a4f-02fd-4868-9b50-148c7c96195c_16-9-discover-aspect-ratio_640w_1526409.webp" }
     ]
 };

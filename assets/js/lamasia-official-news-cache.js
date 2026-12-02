@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-01 21:02:07 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-02 13:40:52 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-01 21:02:07",
+    "updated":  "2026-12-02 13:40:52",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4617344", "title":  "Fermín, best LaLiga U-23 player of the month",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617344/fermin-best-laliga-u-23-player-in-november", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/359d6132-82ff-4e79-829a-3226bf37cd1f/_MGA8636.jpg" },
+            {
+                "id":  "4617272", "title":  "'We're focused on winning games'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617272/hansi-flick-were-focused-on-winning-games", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/7e2c373a-778c-48de-a807-292a197bd324/_MGA2128.jpg" },
+            {
                 "id":  "4617221", "title":  "Final session before visit of Atlético Madrid",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617221/final-session-before-visit-of-atletico-madrid", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/1f2ddb38-5901-4943-98e8-7cd65db1f132/WhatsApp-Image-2026-12-01-at-12.50.46-7-.jpeg" },
@@ -271,14 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613944/training-at-baku-olympic-stadium", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/ab5ceb86-e04e-439d-8749-dbf74df3448c/WhatsApp-Image-2026-11-24-at-18.24.16.jpeg" },
             {
-                "id":  "4613908", "title":  "'We have to go out with the right attitude'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613908/hansi-flick-we-have-to-go-out-with-the-right-attitude", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/008cdbb9-5cff-4733-a515-c1816bc6d653/_MGA8472.jpg" },
-            {
-                "id":  "4613906", "title":  "'I'm focused on giving my best'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613906/frenkie-de-jong-im-focused-on-giving-my-best", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/c2c01c7b-734c-4bf3-bd88-b52c3e167697/_MGA8428.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4613908", "title":  "'We have to go out with the right attitude'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613908/hansi-flick-we-have-to-go-out-with-the-right-attitude", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/008cdbb9-5cff-4733-a515-c1816bc6d653/_MGA8472.jpg" },
+            {
+                "id":  "4613906", "title":  "'I'm focused on giving my best'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613906/frenkie-de-jong-im-focused-on-giving-my-best", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/c2c01c7b-734c-4bf3-bd88-b52c3e167697/_MGA8428.jpg" },
             {
                 "id":  "4613291", "title":  "Sabah v Barça: Did you know?",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613291/sabah-fc-v-fc-barcelona-did-you-knowx", "time":  "",
@@ -373,15 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4609902", "title":  "Cubarsí and De Jong injury news",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4609902/cubarsi-and-de-jong-injury-news", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/16/06311fe7-cf8a-47d2-b650-50196b24f427/2026-10-31_FCBvsALAVES_064.jpg" },
-            {
-                "id":  "4609818", "title":  "Olmo, part of session with squad",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4609818/dani-olmo-completes-part-of-the-session-with-the-squad", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/16/93dbaf99-beaa-4466-b34a-822f6fc1a2c5/WhatsApp-Image-2026-11-16-at-12.56.56-3-.jpeg" },
-            {
-                "id":  "4609338", "title":  "Back at the Metropolitano",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4609338/blaugrana-return-to-the-metropolitano", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/15/c97f77b8-3ea2-4478-a0b4-b1ceed356bbd/_MGA5074.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/16/06311fe7-cf8a-47d2-b650-50196b24f427/2026-10-31_FCBvsALAVES_064.jpg" }
         ]
     }
 };

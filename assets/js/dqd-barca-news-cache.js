@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-01 21:00:43 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-02 13:39:45 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-01 21:00:43",
+    "updated":  "2026-12-02 13:39:45",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6720114", "title":  "佩德里：伊涅斯塔始终是我的偶像；我希望通过控球来控制比赛",
+            "url":  "https://www.dongqiudi.com/articles/6720114.html", "time":  "2026-12-02 00:51",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/1A/44/280x210/crop/-/rBXRDGsO-fuARkAhAAHeFKYQnVo872.jpg" },
         {
             "id":  "6711433", "title":  "外媒评U17世界杯小组赛最佳阵容：赵松源中锋，通卡拉当选MVP",
             "url":  "https://www.dongqiudi.com/articles/6711433.html", "time":  "2026-11-29 16:34",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6659596", "title":  "每体：巴萨竞技后卫加里巴在周末联赛中受伤，他在赛...",
             "url":  "https://www.dongqiudi.com/articles/6659596.html", "time":  "2026-11-16 17:00",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/5D/280x210/crop/-/rBXRDGr6xhSAD4MIAAEEe1xAMZ4758.jpg" },
-        {
-            "id":  "6659469", "title":  "昂斯坦vs赫罗纳B队个人集锦。此前一直因伤病未能...",
-            "url":  "https://www.dongqiudi.com/articles/6659469.html", "time":  "2026-11-16 16:07",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/16/2e885d1d2a184c6e93cf24103e40174ecP89Me_smart.mp4?vframe/jpg/offset/1/w/400/h/300" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/5D/280x210/crop/-/rBXRDGr6xhSAD4MIAAEEe1xAMZ4758.jpg" }
     ]
 };
