@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-02 21:00:44 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-02 13:59:00 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-02 21:00:44",
+    "updated":  "2026-12-02 13:59:00",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6722457", "title":  "巴萨战马竞大名单：亚马尔领衔，拉菲尼亚、罗德里在列",
+            "url":  "https://www.dongqiudi.com/articles/6722457.html", "time":  "2026-12-02 21:06",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/55/51/280x210/crop/-/rBUBsmsQFUSALajkAAM9eq0OYQ0399.jpg" },
         {
             "id":  "6720114", "title":  "佩德里：伊涅斯塔始终是我的偶像；我希望通过控球来控制比赛",
             "url":  "https://www.dongqiudi.com/articles/6720114.html", "time":  "2026-12-02 00:51",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6659954", "title":  "巴萨官方：一线队休整5天后恢复训练，奥尔莫随队开练",
             "url":  "https://www.dongqiudi.com/articles/6659954.html", "time":  "2026-11-16 20:59",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/92/280x210/crop/-/rBXRn2r69LCARMDpAAC9_35oBVM210.jpg" },
-        {
-            "id":  "6659596", "title":  "每体：巴萨竞技后卫加里巴在周末联赛中受伤，他在赛...",
-            "url":  "https://www.dongqiudi.com/articles/6659596.html", "time":  "2026-11-16 17:00",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/5D/280x210/crop/-/rBXRDGr6xhSAD4MIAAEEe1xAMZ4758.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/92/280x210/crop/-/rBXRn2r69LCARMDpAAC9_35oBVM210.jpg" }
     ]
 };

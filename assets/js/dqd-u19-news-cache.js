@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-02 21:01:06 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-02 13:59:24 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-02 21:01:06",
+    "updated":  "2026-12-02 13:59:24",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6722469", "title":  "通卡拉：只想着U17世界杯决赛，想赢下冠军",
+            "url":  "https://www.dongqiudi.com/articles/6722469.html", "time":  "2026-12-02 21:07",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/E8/8C/280x210/crop/-/rBUC6GsQES6AEpojAALrpFU2h7M853.jpg" },
         {
             "id":  "6721834", "title":  "世体：通卡拉U17世界杯2获MVP，拉玛西亚其余六将也有表现",
             "url":  "https://www.dongqiudi.com/articles/6721834.html", "time":  "2026-12-02 16:04",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6157536", "title":  "世体：雅各比什维利将离开巴萨，其经纪人已与拉波尔塔会面",
             "url":  "https://www.dongqiudi.com/articles/6157536.html", "time":  "2026-08-11 19:48",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/14/280x210/crop/-/rBXRDGp7C9KAEzo0AADgLMDBXk8104.jpg" },
-        {
-            "id":  "6154423", "title":  "每体：拉波尔塔会面经纪人扎哈维，消息人士否认与转会有关",
-            "url":  "https://www.dongqiudi.com/articles/6154423.html", "time":  "2026-08-11 04:13",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F9/EC/280x210/crop/-/rBXRn2p6LeOAZN2gAAF3HTjAwYE440.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/14/280x210/crop/-/rBXRDGp7C9KAEzo0AADgLMDBXk8104.jpg" }
     ]
 };
