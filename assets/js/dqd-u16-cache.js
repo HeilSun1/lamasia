@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-02 13:40 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-02 21:01 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-12-02 13:40:39",
+    "updated":  "2026-12-02 21:01:52",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
@@ -330,21 +330,6 @@ window.DQD_U16_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Iker  García",
-                        "id":  "2768921",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "Barcelona U16",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2768921/image",
-                        "age":  "15岁",
-                        "birthday":  "2011-05-01",
-                        "foot":  "右脚",
-                        "height":  "",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Jan Giral",
                         "id":  "2826563",
                         "pos":  "M",
@@ -355,6 +340,21 @@ window.DQD_U16_CACHE = {
                         "age":  "15岁",
                         "birthday":  "2011-09-25",
                         "foot":  "",
+                        "height":  "",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Iker  García",
+                        "id":  "2768921",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "Barcelona U16",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2768921/image",
+                        "age":  "15岁",
+                        "birthday":  "2011-05-01",
+                        "foot":  "右脚",
                         "height":  "",
                         "value":  "",
                         "injury":  null

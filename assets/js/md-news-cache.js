@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-02 13:40:57 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-02 21:02:19 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-02 13:40:57",
+    "updated":  "2026-12-02 21:02:19",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/atletico-madrid/20261202/1004258068/mejor-grimaldo-examen-complicado-escenario-sono.html", "title":  "El mejor Grimaldo, ante su examen más complicado, en el escenario con el que soñó",
+            "url":  "https://www.mundodeportivo.com/futbol/atletico-madrid/20261202/1004258068/mejor-grimaldo-examen-complicado-escenario-sono.html", "time":  "2026-12-02 16:00",
+            "tag":  "Regreso esperado", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0b3610f2df1.r_d.1500-1000-0.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258018/ebrima.html", "title":  "Más allá de Ebrima Tunkara",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258018/ebrima.html", "time":  "2026-12-02 13:25",
+            "tag":  "Fútbol juvenil", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/01/6b0efd77687ca.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257811/barca-sobreponerse-baja-jong-balance.html", "title":  "El Barça ya sabe lo que es sobreponerse a la baja de De Jong: este es el balance sin él",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261201/1004257811/barca-sobreponerse-baja-jong-balance.html", "time":  "2026-12-01 21:34",
@@ -195,14 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261027/1004243565/hay.html", "title":  "\"Es lo que hay\"",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261027/1004243565/hay.html", "time":  "2026-10-27 13:05",
-            "tag":  "Necesidad urgente", "img":  "" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261027/1004243394/barca-masia-reyes-aun-balon-oro.html", "title":  "El Barça y La Masia, más reyes aún en el Balón de Oro",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261027/1004243394/barca-masia-reyes-aun-balon-oro.html", "time":  "2026-10-27 07:42",
-            "tag":  "La Masia triunfa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/26/6adfda7fd2a18.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261026/1004241161/palmares-trofeo-kopa-mejor-sub-21-copado-barca-masculino-femenino.html", "title":  "El palmarés del Mejor Joven Talento, copado por el Barça masculino y femenino",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261026/1004241161/palmares-trofeo-kopa-mejor-sub-21-copado-barca-masculino-femenino.html", "time":  "2026-10-27 05:03",
-            "tag":  "Premios en evolución", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/09/22/68d1a600189c4.r_d.802-586-0.jpeg" }
+            "tag":  "Necesidad urgente", "img":  "" }
     ]
 };

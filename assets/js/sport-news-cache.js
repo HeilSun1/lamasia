@@ -1,13 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-02 13:40:54 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-02 21:02:16 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-02 13:40:54",
+    "updated":  "2026-12-02 21:02:16",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
             "id":  "137036288", "title":  "El lateral izquierdo revelación del Barça: \"Es un portento técnico\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-bernabeu-lateral-izquierdo-revelacion-137036288", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ef9a75fe-21c6-4152-99b7-46095dd762b2_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ef9a75fe-21c6-4152-99b7-46095dd762b2_16-9-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137026945", "title":  "Pau Sarrià, el fino estilista de La Masia que se fija en Neymar y Fermín",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-sarria-fino-estilista-masia-137026945", "time":  "",

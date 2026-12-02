@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-02 13:40:03 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-02 21:01:06 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-02 13:40:03",
+    "updated":  "2026-12-02 21:01:06",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6721834", "title":  "世体：通卡拉U17世界杯2获MVP，拉玛西亚其余六将也有表现",
+            "url":  "https://www.dongqiudi.com/articles/6721834.html", "time":  "2026-12-02 16:04",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/55/3B/280x210/crop/-/rBUBsmsPz7yAXaCZAAEEt20fOPk777.jpg" },
         {
             "id":  "6718541", "title":  "慢镜头重温通卡拉在对阵摩洛哥U17比赛中的连续过...",
             "url":  "https://www.dongqiudi.com/articles/6718541.html", "time":  "2026-12-01 16:24",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6154423", "title":  "每体：拉波尔塔会面经纪人扎哈维，消息人士否认与转会有关",
             "url":  "https://www.dongqiudi.com/articles/6154423.html", "time":  "2026-08-11 04:13",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F9/EC/280x210/crop/-/rBXRn2p6LeOAZN2gAAF3HTjAwYE440.jpg" },
-        {
-            "id":  "6139638", "title":  "每体：弗里克下周一将大规模筛选，部分青训球员要回归B队",
-            "url":  "https://www.dongqiudi.com/articles/6139638.html", "time":  "2026-08-08 08:37",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F0/2D/280x210/crop/-/rBXRDGp2eH6ABB0qAAGYB_pYm4w101.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/F9/EC/280x210/crop/-/rBXRn2p6LeOAZN2gAAF3HTjAwYE440.jpg" }
     ]
 };

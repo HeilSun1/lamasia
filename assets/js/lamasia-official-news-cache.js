@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-02 13:40:52 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-02 21:02:09 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-02 13:40:52",
+    "updated":  "2026-12-02 21:02:09",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,22 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4617336", "title":  "The squad for the Atlético Madrid match",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/b27d17b5-8010-463d-bc51-b3d0d14d116b/WhatsApp-Image-2026-12-01-at-12.50.46-2-.jpeg" },
+            {
+                "id":  "4617145", "title":  "The win in the Metropolitano, best moment from November",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617145/the-win-in-the-metropolitano-best-moment-from-november", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/d993a39c-b05a-4506-b870-4b7707bbc859/_MGA8644.jpg" },
+            {
+                "id":  "4616648", "title":  "PREVIEW | Barça v Atlético",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616648/preview-fc-barcelona-v-atletico-madrid", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4616765", "title":  "Same game, one year later",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616765/same-game-with-atletico-madrid-one-year-later", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4617344", "title":  "Fermín, best LaLiga U-23 player of the month",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617344/fermin-best-laliga-u-23-player-in-november", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/359d6132-82ff-4e79-829a-3226bf37cd1f/_MGA8636.jpg" },
@@ -263,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614985/gordon-rules-in-baku", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/cad9e5aa-dba6-4931-bcf1-2ca98382b644/_MGA9625.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4614680", "title":  "Àlex Campos makes his Barça first team debut",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614680/alex-campos-makes-his-fc-barcelona-first-team-debut", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/25/f31b60ff-bc97-4c2c-81b7-ec5245747af5/_MGA9635.jpg" },
@@ -278,14 +302,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4613944", "title":  "Training at Baku Olympic Stadium",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613944/training-at-baku-olympic-stadium", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/ab5ceb86-e04e-439d-8749-dbf74df3448c/WhatsApp-Image-2026-11-24-at-18.24.16.jpeg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4613908", "title":  "'We have to go out with the right attitude'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613908/hansi-flick-we-have-to-go-out-with-the-right-attitude", "time":  "",
@@ -365,23 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4610002", "title":  "When and where to watch Barça v Villarreal",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610002/when-and-where-to-watch-fc-barcelona-v-villarreal-cf", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4609868", "title":  "Nine games in a month",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4609868/nine-games-in-a-month-to-round-off-2026", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/16/3d749a48-a915-4b5b-8036-15af396a70fd/_MGA4000.jpg" },
-            {
-                "id":  "4607914", "title":  "Victory and 90 minutes for Cancelo",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4607914/fc-barcelona-international-diary", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/17/e595ca72-4531-495a-8358-03c8240b2862/DAG-230-_M1A7951.jpg" },
-            {
-                "id":  "4610334", "title":  "Second session of the week",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610334/second-session-of-the-week", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/17/26e2aa42-6e9e-4a24-98de-273a64f642e7/image00010.jpeg" },
-            {
-                "id":  "4609902", "title":  "Cubarsí and De Jong injury news",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4609902/cubarsi-and-de-jong-injury-news", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/16/06311fe7-cf8a-47d2-b650-50196b24f427/2026-10-31_FCBvsALAVES_064.jpg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };
