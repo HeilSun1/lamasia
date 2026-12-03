@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-02 13:59:27 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-03 09:48:26 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-02 13:59:27",
+    "updated":  "2026-12-03 09:48:26",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,18 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4617962", "title":  "Hansi Flick: 'What the team is doing is incredible'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617962/hansi-flick-what-the-team-is-doing-is-incredible", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/ce179927-0cf3-47ec-a161-02b5e46ba269/_MGA2316.jpg" },
+            {
+                "id":  "4617833", "title":  "Barça 2-1 Atlético Madrid: Lead extended!",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617833/fc-barcelona-2-1-atletico-madrid-lead-extended", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/06a9f75a-d7fb-4f33-b22f-851968093e20/_MGA8829.jpg" },
+            {
+                "id":  "4617686", "title":  "Jules Kounde, 200 games for Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617686/jules-kounde-200-games-for-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/2f3ff6d7-b121-4e9c-8099-bcba26fe38aa/_MGA2642.jpg" },
+            {
                 "id":  "4617336", "title":  "The squad for the Atlético Madrid match",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/b27d17b5-8010-463d-bc51-b3d0d14d116b/WhatsApp-Image-2026-12-01-at-12.50.46-2-.jpeg" },
@@ -267,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615039/when-and-where-to-watch-deportivo-de-a-coruna-v-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4615404", "title":  "Back to work as Rodri returns",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615404/rodri-back-with-the-group-as-barca-return-to-work", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/27/a40855ec-35a1-4fd0-a072-2cce3df95017/WhatsApp-Image-2026-11-27-at-13.23.16-1-.jpeg" },
@@ -278,14 +298,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4614985", "title":  "Gordon rules in Baku",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614985/gordon-rules-in-baku", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/cad9e5aa-dba6-4931-bcf1-2ca98382b644/_MGA9625.jpg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4614680", "title":  "Àlex Campos makes his Barça first team debut",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614680/alex-campos-makes-his-fc-barcelona-first-team-debut", "time":  "",
@@ -369,19 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4611882", "title":  "Blaugrana battles in Nations League",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611882/double-blaugrana-clash-in-the-nations-league-quarter-finals", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/20/02d690c7-a73b-4e0a-ad40-8c0d148e6955/_MGA4356.jpg" },
-            {
-                "id":  "4611329", "title":  "New faces at training",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611329/new-faces-at-training", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/19/bee435ee-da8c-48bb-bb43-a0eb4acfd63b/WhatsApp-Image-2026-11-19-at-13.09.22-4-.jpeg" },
-            {
-                "id":  "4610816", "title":  "A traditionally difficult fixture",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610816/villarreal-a-traditionally-difficult-opponent", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/19/ce1a33ee-5bbe-4c54-9463-db4055fe7534/JUCA0397.jpg" },
-            {
-                "id":  "4610002", "title":  "When and where to watch Barça v Villarreal",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610002/when-and-where-to-watch-fc-barcelona-v-villarreal-cf", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/20/02d690c7-a73b-4e0a-ad40-8c0d148e6955/_MGA4356.jpg" }
         ]
     }
 };
