@@ -1,13 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-03 18:18:48 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-04 09:29:38 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-03 18:18:48",
+    "updated":  "2026-12-04 09:29:38",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137158023", "title":  "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4e805052-43b0-43d4-a38f-4b1a2b4f5da1_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137036288", "title":  "El lateral izquierdo revelación del Barça: \"Es un portento técnico\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-bernabeu-lateral-izquierdo-revelacion-137036288", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ef9a75fe-21c6-4152-99b7-46095dd762b2_16-9-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ef9a75fe-21c6-4152-99b7-46095dd762b2_16-9-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137026945", "title":  "Pau Sarrià, el fino estilista de La Masia que se fija en Neymar y Fermín",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-sarria-fino-estilista-masia-137026945", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136044182", "title":  "Un colosal Iu Martínez salva un punto para un Barça superior y lastrado por el arbitraje",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/colosal-iu-martinez-salva-punto-136044182", "time":  "2026-11-03 17:51",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5877ff70-ca32-475c-bd77-6fe427ae1d78_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136005612", "title":  "Barcelona - Aston Villa: horario y dónde ver hoy el partido de la Youth League por TV y en directo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-aston-villa-horario-ver-youth-league-136005612", "time":  "2026-11-03 16:26",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/73c12a4f-02fd-4868-9b50-148c7c96195c_16-9-discover-aspect-ratio_640w_1526409.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5877ff70-ca32-475c-bd77-6fe427ae1d78_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

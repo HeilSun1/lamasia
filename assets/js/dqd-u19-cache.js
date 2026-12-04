@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-03 21:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-04 09:28 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-03 21:01:06",
+    "updated":  "2026-12-04 09:28:50",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -28,10 +28,10 @@ window.DQD_U19_CACHE = {
                         "height":  "182",
                         "value":  "820万",
                         "injury":  {
-                                       "reason":  "肌肉损伤",
-                                       "reasonEn":  "Muscle Injury",
-                                       "status":  "dayToDay",
-                                       "expected":  ""
+                                       "reason":  "大腿伤势",
+                                       "reasonEn":  "Thigh Injury",
+                                       "status":  "out",
+                                       "expected":  "2027年1月"
                                    }
                     },
                     {

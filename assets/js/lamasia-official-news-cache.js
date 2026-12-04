@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-03 18:18:45 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-04 09:29:36 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-03 18:18:45",
+    "updated":  "2026-12-04 09:29:36",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,6 +183,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4618531", "title":  "Possible opponents in the cup",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618531/fc-barcelonas-possible-opponents-in-the-last-32-of-the-cup", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4618367", "title":  "Lamine Yamal medical update",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618367/lamine-yamal-medical-update", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/434502ef-2864-450f-ac06-88452c44dd0a/_MGA2421.jpg" },
@@ -275,10 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/607813d8-27e4-4a99-9a74-a11f87eb255c/JC019454.jpg" },
             {
-                "id":  "4615834", "title":  "Christensen back with the group",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615834/christensen-back-with-group-ahead-of-depor-trip", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/872bca78-55d6-4618-9f95-bb7174b1ff8e/WhatsApp-Image-2026-11-28-at-13.52.54.jpeg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4615834", "title":  "Christensen back with the group",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615834/christensen-back-with-group-ahead-of-depor-trip", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/872bca78-55d6-4618-9f95-bb7174b1ff8e/WhatsApp-Image-2026-11-28-at-13.52.54.jpeg" },
             {
                 "id":  "4615837", "title":  "Hansi Flick: 'We have a quality team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615837/hansi-flick-we-have-a-quality-team", "time":  "",
@@ -377,11 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4612353", "title":  "'We are in a good moment'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612353/hansi-flick-we-are-in-a-good-moment", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/21/6f04b2dd-8cd6-482d-b213-2671df91fa04/_MGA7449.jpg" },
-            {
-                "id":  "4612344", "title":  "Last session before Villarreal",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612344/last-session-before-villarreal", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/21/27db87c9-a490-4aa0-a8ff-5a2cda346094/WhatsApp-Image-2026-11-21-at-12.54.46.jpeg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/21/6f04b2dd-8cd6-482d-b213-2671df91fa04/_MGA7449.jpg" }
         ]
     }
 };

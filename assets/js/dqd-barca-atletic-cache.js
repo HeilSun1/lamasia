@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-03 18:18 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-04 09:28 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-03 18:18:17",
+    "updated":  "2026-12-04 09:28:14",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
