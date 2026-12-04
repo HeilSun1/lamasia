@@ -1,9 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-04 09:29:40 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-04 21:02:22 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-04 09:29:40",
+    "updated":  "2026-12-04 21:02:22",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259030/tunkara-joya-masia-gran-impacto-mundial-sub-17.html", "title":  "Tunkara, otra joya de La Masia, el gran impacto del Mundial sub-17",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259030/tunkara-joya-masia-gran-impacto-mundial-sub-17.html", "time":  "2026-12-04 16:28",
+            "tag":  "Futuro promesa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/04/6b127db0913a9.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258996/jugador-silencioso.html", "title":  "El jugador silencioso",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004258996/jugador-silencioso.html", "time":  "2026-12-04 14:00",
+            "tag":  "Jugador Clave", "img":  "" },
+        {
+            "id":  "https://www.mundodeportivo.com/baloncesto/nba/20261204/1004259004/barca-hansi-flick-referentes-nba-jordi-fernandez-juventud-nivel-juegan.html", "title":  "El Barça y Hansi Flick, referentes para la NBA y Jordi Fernández: “Es la juventud que tienen y el nivel al que juegan”",
+            "url":  "https://www.mundodeportivo.com/baloncesto/nba/20261204/1004259004/barca-hansi-flick-referentes-nba-jordi-fernandez-juventud-nivel-juegan.html", "time":  "2026-12-04 10:25",
+            "tag":  "En la NBA", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/08/12/6a7c5691426ba.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258480/pregunta-l-equipe-tunkara-nuevo-lamine-yamal.html", "title":  "La pregunta de L'Equipe: ¿Tunkara, el nuevo Lamine Yamal?",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261202/1004258480/pregunta-l-equipe-tunkara-nuevo-lamine-yamal.html", "time":  "2026-12-03 03:58",
@@ -191,18 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261028/1004244328/ebrima-tunkara-llamada-especial-comida-sorpresa.html", "title":  "Ebrima Tunkara: una llamada especial y una comida 'sorpresa'",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261028/1004244328/ebrima-tunkara-llamada-especial-comida-sorpresa.html", "time":  "2026-10-29 00:45",
-            "tag":  "Cantera del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/28/6ae2253c4c476.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261028/1004243911/lamine-vicky-lopez-talento-amistad-forjada-residencia-masia.html", "title":  "La Masia forja talento y amistades",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261028/1004243911/lamine-vicky-lopez-talento-amistad-forjada-residencia-masia.html", "time":  "2026-10-28 22:15",
-            "tag":  "Jóvenes Promesas", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2023/04/30/644ea6d4397a6.r_d.1521-855-4000.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261027/1004243973/cubarsi-recogera-golden-boy-14-diciembre.html", "title":  "Cubarsí recogerá el Golden Boy el 14 de diciembre",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261027/1004243973/cubarsi-recogera-golden-boy-14-diciembre.html", "time":  "2026-10-28 03:38",
-            "tag":  "Decisión estratégica", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/25/6ade75047bf96.r_d.259-916-7105.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/elrecomendador/deportes/20261027/1004240890/pasion-barca-moneda-asi-coleccion-cule-querra-tener-casa-mkt-moci.html", "title":  "La pasión por el Barça cabe en una moneda: así es la colección que todo buen culé querrá tener en casa",
-            "url":  "https://www.mundodeportivo.com/elrecomendador/deportes/20261027/1004240890/pasion-barca-moneda-asi-coleccion-cule-querra-tener-casa-mkt-moci.html", "time":  "2026-10-27 20:58",
-            "tag":  "Monedas del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/26/6adf16c941893.png" }
+            "tag":  "Cantera del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/28/6ae2253c4c476.jpeg" }
     ]
 };

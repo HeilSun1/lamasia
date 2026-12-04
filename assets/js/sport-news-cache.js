@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-04 09:29:38 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-04 21:02:18 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-04 09:29:38",
+    "updated":  "2026-12-04 21:02:18",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137161070", "title":  "Las alternativas del Barça para suplir el desequilibrio de Lamine Yamal",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/flick-barca-atletic-desequilibrio-le-137161070", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/050790de-2358-4991-ab1a-b1abc56bbe65_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137158023", "title":  "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136097325", "title":  "Ebrima Tunkara, en tres frentes: talento de megacrack y humildad por bandera",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ebrima-tunkara-tres-frentes-talento-136097325", "time":  "2026-11-05 05:30",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ec032e17-0895-4051-9a5e-ad35a3006a33_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136044182", "title":  "Un colosal Iu Martínez salva un punto para un Barça superior y lastrado por el arbitraje",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/colosal-iu-martinez-salva-punto-136044182", "time":  "2026-11-03 17:51",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5877ff70-ca32-475c-bd77-6fe427ae1d78_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ec032e17-0895-4051-9a5e-ad35a3006a33_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
