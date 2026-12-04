@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-04 21:02:18 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-04 23:21:19 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-04 21:02:18",
+    "updated":  "2026-12-04 23:21:19",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137194386", "title":  "Así ha evolucionado Orian Goren, el prodigio de La Masia al que los expertos ven preparado para debutar \"Es un jugadorazo con potencial de crack\"",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/evolucionado-orian-goren-prodigio-masia-137194386", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1c55c5db-2717-4a76-bcea-9fc5fe8862c7_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137161070", "title":  "Las alternativas del Barça para suplir el desequilibrio de Lamine Yamal",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/flick-barca-atletic-desequilibrio-le-137161070", "time":  "",
@@ -11,7 +15,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137158023", "title":  "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4e805052-43b0-43d4-a38f-4b1a2b4f5da1_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4e805052-43b0-43d4-a38f-4b1a2b4f5da1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137036288", "title":  "El lateral izquierdo revelación del Barça: \"Es un portento técnico\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-bernabeu-lateral-izquierdo-revelacion-137036288", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136106479", "title":  "El Barça Atlètic pierde a cuatro jugadores importantes por la convocatoria de España Sub-19",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-pierde-cuatro-jugadores-136106479", "time":  "2026-11-05 10:38",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3071a42c-5d21-401a-9aba-6cdf7de9b369_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136097325", "title":  "Ebrima Tunkara, en tres frentes: talento de megacrack y humildad por bandera",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ebrima-tunkara-tres-frentes-talento-136097325", "time":  "2026-11-05 05:30",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ec032e17-0895-4051-9a5e-ad35a3006a33_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3071a42c-5d21-401a-9aba-6cdf7de9b369_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

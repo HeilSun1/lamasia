@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-04 21:00:44 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-04 23:20:52 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-04 21:00:44",
+    "updated":  "2026-12-04 23:20:52",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6729985", "title":  "每体：巴萨对赵松源有真实的兴趣，并已经向球员转达意向",
+            "url":  "https://www.dongqiudi.com/articles/6729985.html", "time":  "2026-12-05 05:45",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/E9/74/280x210/crop/-/rBUC6GsTKm-ASKLxAADbJ7gBW_Y088.jpg" },
         {
             "id":  "6722457", "title":  "巴萨战马竞大名单：亚马尔领衔，拉菲尼亚、罗德里在列",
             "url":  "https://www.dongqiudi.com/articles/6722457.html", "time":  "2026-12-02 21:06",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6660184", "title":  "每体：加里巴经检查后发现仅轻微肌肉负荷过重，伤情无大碍",
             "url":  "https://www.dongqiudi.com/articles/6660184.html", "time":  "2026-11-16 23:17",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/64/280x210/crop/-/rBXRDGr6yeOAT4s0AAEB2Calj6o063.jpg" },
-        {
-            "id":  "6659954", "title":  "巴萨官方：一线队休整5天后恢复训练，奥尔莫随队开练",
-            "url":  "https://www.dongqiudi.com/articles/6659954.html", "time":  "2026-11-16 20:59",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/92/280x210/crop/-/rBXRn2r69LCARMDpAAC9_35oBVM210.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/64/280x210/crop/-/rBXRDGr6yeOAT4s0AAEB2Calj6o063.jpg" }
     ]
 };

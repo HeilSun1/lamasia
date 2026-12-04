@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-04 21:02:03 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-04 23:21:17 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-04 21:02:03",
+    "updated":  "2026-12-04 23:21:17",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -183,8 +183,16 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
-                "id":  "4618769", "title":  "FC Barcelona to face Real Zaragoza in the last 32",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618769/zaragoza-in-copa-del-rey", "time":  "",
+                "id":  "4618790", "title":  "Ready for another test in La Liga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618790/ready-for-another-test-in-la-liga", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/ed997035-bfcc-4cc8-b558-5ffcb9eba7c5/WhatsApp-Image-2026-12-04-at-13.58.04.jpeg" },
+            {
+                "id":  "4618804", "title":  "Flick: 'I trust the team'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/19421d61-94ee-49c0-9153-b204acaa1699/_MGA3243.jpg" },
+            {
+                "id":  "4618769", "title":  "Zaragoza in Copa del Rey",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4618516", "title":  "When and where to watch Barça v Celta",
@@ -271,14 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616660/raphinha-on-the-verge-of-100-goals-for-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/df3db8d3-4581-4e3d-a1a3-6c71862d465d/_MGA1009.jpg" },
             {
-                "id":  "4616231", "title":  "Depor 1-5 Barça: Five goals and five points clear",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-1-5-fc-barcelona-five-goals-and-five-points-clear", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/29/24c1050c-015e-46eb-91fa-f628733fd1b9/_MGA1007.jpg" },
-            {
-                "id":  "4611873", "title":  "Two new records for Lamine",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611873/lamine-yamal-takes-his-place-in-history", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/29/aa72d8bb-f881-48e3-aea4-d4a19b032b69/_MGA8773.jpeg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4616231", "title":  "Depor 1-5 Barça: Five goals and five points clear",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616231/deportivo-1-5-fc-barcelona-five-goals-and-five-points-clear", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/29/24c1050c-015e-46eb-91fa-f628733fd1b9/_MGA1007.jpg" },
+            {
+                "id":  "4611873", "title":  "Two new records for Lamine",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4611873/lamine-yamal-takes-his-place-in-history", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/29/aa72d8bb-f881-48e3-aea4-d4a19b032b69/_MGA8773.jpeg" },
             {
                 "id":  "4615414", "title":  "PREVIEW | Barça v Depor",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615414/preview-fc-barcelona-v-deportivo", "time":  "",
@@ -373,15 +381,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4612760", "title":  "Flick: 'An incredible reaction'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612760/hansi-flick-an-incredible-reaction", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/22/833247ff-159d-409f-8e77-47babd170645/_MGA7662.jpg" },
-            {
-                "id":  "4612769", "title":  "An almost unheard of comeback",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612769/an-almost-unheard-of-comeback", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4612696", "title":  "Barça 3-2 Villarreal: Heroic response",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4612696/barca-3-2-villarreal-heroic-response", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/22/426bcc6a-50ac-45ed-8e59-ad3009bf37c7/DAG-084-_M1A5453.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/22/833247ff-159d-409f-8e77-47babd170645/_MGA7662.jpg" }
         ]
     }
 };
