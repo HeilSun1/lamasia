@@ -1,4 +1,4 @@
-96700 scripts/update_youtube.ps1
+97298 scripts/update_youtube.ps1
 93816 assets/css/style.css
 58229 assets/js/match-detail.js
 56726 assets/js/data.js
@@ -18,4 +18,3 @@
 21780 scripts/update_sofascore.ps1
 22245 assets/js/videos-ui.js
 20860 scripts/update_barca_atletic.ps1
-tools/videos-admin.html 18219
