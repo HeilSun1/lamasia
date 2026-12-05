@@ -41,6 +41,7 @@ window.NEWS_ZH = {
   "Aron Yaakobishvili loaned to Almeria": "亚龙·亚科比什维利（Aron Yaakobishvili）租借至阿尔梅里亚队",
   "Arranca la Iniesta Experience en Barcelona": "伊涅斯塔体验在巴塞罗那启动",
   "Así está la clasificación de la Youth League 2026/27 tras el empate del Barcelona contra el PSG": "这是巴塞罗那与巴黎圣日耳曼战平后的 2026/27 赛季青年欧冠排名情况。",
+  "Así ha evolucionado Orian Goren, el prodigio de La Masia al que los expertos ven preparado para debutar \"Es un jugadorazo con potencial de crack\"": "这就是奥里安-格伦的成长历程，这位拉玛西亚的神童在专家看来已准备好上演首秀。“他是一位潜力巨大的优秀球员。”",
   "Así ha sido el Sabah - FC Barcelona de la jornada 5 de la fase de liga de la Youth League": "以上是青年欧冠西甲阶段第 5 轮沙巴队对巴塞罗那队的赛事回顾。",
   "Atlético 1-2 Barça: Comeback to stay top": "马德里竞技 1-2 巴萨：逆转取胜，稳居榜首",
   "Aziz y Gistau cocinan el triunfo de un Barça Atlètic que sigue líder y se reivindica pese a las bajas": "尽管有球员缺阵，阿齐兹和吉斯陶仍带领预备队取得胜利，球队继续领跑并证明了自己的实力。",
@@ -155,6 +156,7 @@ window.NEWS_ZH = {
   "Flick se frota las manos con Ebrima: \"Tendrá un gran futuro en el Barça\"": "弗里克与埃布里马握手：“他在巴萨将有光明的前途。”",
   "Flick ve a Fariñas de lateral y deja en el aire la presencia de Balde": "弗里克将法里尼亚斯安排在边后卫位置，巴尔德的上场与否仍未可知",
   "Flick: \u0027An incredible reaction\u0027": "弗里克：“令人难以置信的反应”",
+  "Flick: \u0027I trust the team\u0027": "弗里克：“我相信球队”",
   "Four candidates for men\u0027s FIFPRO World XI": "四名入围FIFPRO世界最佳阵容的男球员候选人",
   "Frenazo para Nico Marcipar: el central del Juvenil A, internacional con Argentina, pasa por quirófano hoy": "尼科·马尔西帕尔遭遇挫折：青年A队的中后卫、阿根廷国家队球员今天将接受手术。",
   "Frenkie de Jong injury news": "弗伦基·德容受伤消息",
@@ -270,6 +272,7 @@ window.NEWS_ZH = {
   "Raphinha rises in three rankings": "拉菲尼亚在三项排名中均有上升",
   "Raphinha staying until 2030": "拉菲尼亚将留队至 2030 年",
   "Raphinha to renew this Thursday": "拉菲尼亚将于本周四续约",
+  "Ready for another test in La Liga": "准备好在西甲进行下一次测试",
   "Ready for Villa": "别墅已准备就绪",
   "Record-setting league start": "创纪录的联赛开局",
   "Recovery and focus on Atlético": "恢复并专注于马德里竞技队",
@@ -328,5 +331,6 @@ window.NEWS_ZH = {
   "Xavi Espart y el abuelo orgulloso de aquel cadete que aceptó ser lateral": "哈维·埃斯帕特和那位同意改踢边后卫的青年球员的骄傲的爷爷",
   "Xavi Espart: \"Nací siendo culé, quiero ayudar al Barça a hacer más grande su historia\"": "哈维·埃斯帕特：“我生来就是巴萨球迷，我想帮助巴萨谱写更辉煌的历史。”",
   "Xavi Espart: Nací siendo culé, quiero ayudar al Barça a hacer más grande su historia": "哈维·埃尔南德斯：我生来就是巴萨人，我想帮助巴萨谱写更辉煌的历史。",
-  "Xavi Martín, exdirector de la Masia: \"Es lo que hace diferente al Barça y se debería explotar más. ¿Por qué no tenemos merchandising de La Masia en la botiga?\"": "拉玛西亚前总监哈维·马丁 (Xavi Martín) 表示：“这就是巴萨与众不同的地方，应该更多地加以利用。为什么我们的商店里没有拉玛西亚的周边产品？”"
+  "Xavi Martín, exdirector de la Masia: \"Es lo que hace diferente al Barça y se debería explotar más. ¿Por qué no tenemos merchandising de La Masia en la botiga?\"": "拉玛西亚前总监哈维·马丁 (Xavi Martín) 表示：“这就是巴萨与众不同的地方，应该更多地加以利用。为什么我们的商店里没有拉玛西亚的周边产品？”",
+  "Zaragoza in Copa del Rey": "国王杯的萨拉戈萨"
 };
