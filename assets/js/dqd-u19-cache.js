@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-05 09:33 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-05 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-05 09:33:05",
+    "updated":  "2026-12-05 21:01:11",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -915,10 +915,10 @@ window.DQD_U19_CACHE = {
                         "away":  "CF Damm U19",
                         "homeId":  "90128",
                         "awayId":  "331181",
-                        "hs":  "",
-                        "as":  "",
-                        "status":  "Not started",
-                        "code":  "0",
+                        "hs":  "1",
+                        "as":  "3",
+                        "status":  "Ended",
+                        "code":  "100",
                         "isHome":  true
                     },
                     {

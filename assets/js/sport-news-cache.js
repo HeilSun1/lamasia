@@ -1,17 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-05 09:33:55 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-05 21:02:28 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-05 09:33:55",
+    "updated":  "2026-12-05 21:02:28",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137204658", "title":  "Otra ausencia muy destacada para Belletti",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/complicadisimo-examen-barca-atletic-pedro-rodriguez-ebro-segunda-rfef-137204658", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d8a1bd1b-5729-475e-860f-7f5b298c0a66_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137165085", "title":  "\"El día que me fui de La Masia es de los momentos más duros de mi vida\"",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/verme-videomarcador-camp-nou-goles-137165085", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f926eec9-a5d9-491a-ba85-ef780d061264_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137194386", "title":  "Así ha evolucionado Orian Goren, el prodigio de La Masia al que los expertos ven preparado para debutar \"Es un jugadorazo con potencial de crack\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/evolucionado-orian-goren-prodigio-masia-137194386", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1c55c5db-2717-4a76-bcea-9fc5fe8862c7_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1c55c5db-2717-4a76-bcea-9fc5fe8862c7_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137161070", "title":  "Las alternativas del Barça para suplir el desequilibrio de Lamine Yamal",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/flick-barca-atletic-desequilibrio-le-137161070", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/050790de-2358-4991-ab1a-b1abc56bbe65_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/050790de-2358-4991-ab1a-b1abc56bbe65_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137158023", "title":  "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136171341", "title":  "¿Quién sustituirá a Pol Planas? Los candidatos a entrenar al Juvenil A del Barça",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sustituira-pol-planas-candidatos-entrenar-136171341", "time":  "2026-11-06 17:40",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/66d1e496-a464-4ba0-a817-9c89c2f31fdd_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136149919", "title":  "Pol Planas deja el Juvenil del Barça para entrenar al Dinamo de Zagreb",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-planas-deja-juvenil-barca-136149919", "time":  "2026-11-06 09:37",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d1d08001-1794-42f9-bd0d-d9198f0bea93_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136106479", "title":  "El Barça Atlètic pierde a cuatro jugadores importantes por la convocatoria de España Sub-19",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-pierde-cuatro-jugadores-136106479", "time":  "2026-11-05 10:38",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3071a42c-5d21-401a-9aba-6cdf7de9b369_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/66d1e496-a464-4ba0-a817-9c89c2f31fdd_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

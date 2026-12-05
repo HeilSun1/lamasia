@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-05 09:33:57 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-05 21:02:29 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-05 09:33:57",
+    "updated":  "2026-12-05 21:02:29",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259471/ebrima-tunkara-me-gusta-fermin.html", "title":  "Ebrima Tunkara: \"Me gusta mucho Fermín\"",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259471/ebrima-tunkara-me-gusta-fermin.html", "time":  "2026-12-05 20:06",
+            "tag":  "Mundial Sub-17", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/01/6b0efdb8cf8ab.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259181/suplente-siempre-titula.html", "title":  "El suplente que siempre es titular",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261205/1004259181/suplente-siempre-titula.html", "time":  "2026-12-05 14:00",
+            "tag":  "Liga Española", "img":  "" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259030/tunkara-joya-masia-gran-impacto-mundial-sub-17.html", "title":  "Tunkara, otra joya de La Masia, el gran impacto del Mundial sub-17",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261204/1004259030/tunkara-joya-masia-gran-impacto-mundial-sub-17.html", "time":  "2026-12-04 16:28",
@@ -195,14 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244897/pere-romeu-100-victorias-barca.html", "title":  "Pere Romeu, 100 victorias con el Barça",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004244897/pere-romeu-100-victorias-barca.html", "time":  "2026-10-30 15:50",
-            "tag":  "Éxito en el Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/26/6adf94a482e74.r_d.1609-1100-4000.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/baloncesto/nba/20261030/1004244878/ninos-prodigio-barca-camino-invadir-nba-encima-lebron-james.html", "title":  "Los niños criados por el Barça, camino de conquistar la NBA: ¡uno hasta cobra más que LeBron James!",
-            "url":  "https://www.mundodeportivo.com/baloncesto/nba/20261030/1004244878/ninos-prodigio-barca-camino-invadir-nba-encima-lebron-james.html", "time":  "2026-10-30 11:28",
-            "tag":  "Cantera en fuga", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/30/6ae40c1651de8.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261028/1004244328/ebrima-tunkara-llamada-especial-comida-sorpresa.html", "title":  "Ebrima Tunkara: una llamada especial y una comida 'sorpresa'",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261028/1004244328/ebrima-tunkara-llamada-especial-comida-sorpresa.html", "time":  "2026-10-29 00:45",
-            "tag":  "Cantera del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/28/6ae2253c4c476.jpeg" }
+            "tag":  "Éxito en el Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/26/6adf94a482e74.r_d.1609-1100-4000.jpeg" }
     ]
 };
