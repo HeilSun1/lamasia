@@ -184,9 +184,19 @@
     if (m) {
       var sg = groupSched(pinned, m[1]);
       groups = groups.concat(sg.groups);
-      if (sg.unmatched.length) groups.push({ date: "", label: "其他 / 未匹配到赛程", match: false, videos: sg.unmatched });
-    } else if (pinned.length) {
-      groups.push({ date: "", label: "手动添加", match: false, videos: pinned });
+      pinned = sg.unmatched;   // 没匹配到赛程的手动视频，下面按名字分组
+    }
+    if (pinned.length) {
+      /* 手动加的视频用「分组名」自己成组；没填就按日期生成「MM-DD · 个人集锦」 */
+      var byLabel = {};
+      pinned.forEach(function (v) {
+        var lb = String(v.label || "").trim() ||
+                 ((v.date ? v.date.slice(0, 5) + " · " : "") + "个人集锦");
+        (byLabel[lb] = byLabel[lb] || []).push(v);
+      });
+      Object.keys(byLabel).forEach(function (lb) {
+        groups.push({ date: (byLabel[lb][0] && byLabel[lb][0].date) || "", label: lb, match: false, videos: byLabel[lb] });
+      });
     }
     if (!groups.length) return;
     var rec = (window.PlayerCard && window.PlayerCard.findByKey(k)) || null;

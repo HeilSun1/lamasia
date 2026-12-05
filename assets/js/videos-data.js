@@ -24,9 +24,9 @@ window.VIDEOS_DATA = {
     "sf:u18:2128084": [
       { videoId: "9eOLL88phHU", title: "Ebrima Tunkara vs Udinese | 08/08/2026 | U18 友谊赛" }
     ],
-    // 手动添加（2026-12-05）：兰德里·法雷 vs 特拉帕，B站
+    // 手动添加（2026-12-05）：兰德里·法雷 vs CD Tudelano（10-05），B站 Leo-Sana
     "local:barca-atletic:landryfarre": [
-      { videoId: "BV15DHE6qEXr", title: "", site: "bili" }
+      { videoId: "BV15DHE6qEXr", title: "兰德里法雷对阵CD Tudelano个人集锦", site: "bili", label: "10-05 · 个人集锦", date: "10-05" }
     ]
   },
   blocked: {

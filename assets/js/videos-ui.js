@@ -71,7 +71,9 @@
         durationSec: a.durationSec || "",
         site: (base && base.site) || a.site || "yt",   // "yt" / "bili"
         pic: a.pic || "",
-        matchKey: (base && base.matchKey) || a.matchKey || ""   // 属于哪场比赛（爬虫标注），空 = 非赛程
+        matchKey: (base && base.matchKey) || a.matchKey || "",  // 属于哪场比赛（爬虫标注），空 = 非赛程
+        label: (base && base.label) || "",            // 手动 pin 时给的分组名
+        date: (base && base.date) || ""               // 手动 pin 时给的 MM-DD
       });
     }
     keys.forEach(function (k) {
