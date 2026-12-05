@@ -37,12 +37,26 @@
   }
 
   /* 解析某键的视频列表：人工 pin 在前（优先生效），自动候选随后，拉黑的不显示 */
+  /* 拉黑是「这条视频」，不是「这条视频在某个键下的副本」：
+     任一键下拉黑过的 videoId，在任何页面、任何键下都失效。 */
+  var blockedGlobalCache = null;
+  function blockedGlobal() {
+    if (blockedGlobalCache) return blockedGlobalCache;
+    var s = {};
+    var b = DATA.blocked || {};
+    Object.keys(b).forEach(function (k) {
+      (b[k] || []).forEach(function (id) { if (id) s[id] = true; });
+    });
+    blockedGlobalCache = s;
+    return s;
+  }
+
   function resolve(kind, key) {
     if (!kind || !key) return [];
     var auto = VIDEOS[kind] || {};
     var cur = DATA[kind] || {};
     var keys = keysFor(key);
-    var blockedSet = {};
+    var blockedSet = blockedGlobal();
     keys.forEach(function (k) {
       ((DATA.blocked || {})[k] || []).forEach(function (id) { blockedSet[id] = true; });
     });
@@ -70,7 +84,7 @@
         published: a.published || "",
         durationSec: a.durationSec || "",
         site: (base && base.site) || a.site || "yt",   // "yt" / "bili"
-        pic: a.pic || "",
+        pic: (base && base.pic) || a.pic || "",   // 手动 pin 可以带封面
         matchKey: (base && base.matchKey) || a.matchKey || "",  // 属于哪场比赛（爬虫标注），空 = 非赛程
         label: (base && base.label) || "",            // 手动 pin 时给的分组名
         date: (base && base.date) || ""               // 手动 pin 时给的 MM-DD
@@ -95,7 +109,7 @@
     var feed = [];
     keys.forEach(function (k) { feed = feed.concat(src[k] || []); });
     if (!feed.length) return [];
-    var blockedSet = {};
+    var blockedSet = blockedGlobal();
     keys.forEach(function (k) {
       ((DATA.blocked || {})[k] || []).forEach(function (id) { blockedSet[id] = true; });
     });
