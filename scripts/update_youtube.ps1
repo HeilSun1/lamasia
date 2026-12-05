@@ -256,9 +256,13 @@ function Name-Tokens([string]$name) {
 }
 
 # 中文名分段（按 · 或 - 拆），供中文匹配
+# ⚠ 俱乐部名不是球员名：「米卡埃尔·巴萨」会被拆出「巴萨」，而标题里
+#   满篇都是「巴萨关注目标…」，于是所有转会传闻都挂到他名下（2026-12 踩过）。
+$script:ClubNameParts = @('巴萨', '巴塞罗那', '巴塞', '拉玛西亚', '西甲', '欧冠', '青年队')
 function Get-ZhParts([string]$zh) {
   if (-not $zh) { return @() }
-  return @((Norm $zh) -split '[·-]' | Where-Object { $_.Length -ge 2 })
+  return @((Norm $zh) -split '[·-]' |
+    Where-Object { $_.Length -ge 2 -and ($script:ClubNameParts -notcontains $_) })
 }
 
 # 球员-视频匹配分（唯一性判定：命中的名字部分必须能唯一确定该球员）
@@ -298,6 +302,8 @@ function Chars-Share([string]$x, [string]$y) {
 }
 
 function PlayerScore([string]$titleNorm, $pl, $pool, $partPlayers) {
+  # 转会传闻/关注目标类视频不是本队球员的比赛片段，一律不挂人
+  if ($titleNorm -match '关注目标|转会目标|潜在转会|转会传闻|传闻目标|转会名单') { return 0 }
   $zhP = @($pl.zhParts)
   # 中文：给定名后紧跟汉字（塞尔吉→塞尔吉奥）→ 标题里是另一个更长名字 → 拒绝。
   # 但仅当「段+后续汉字」构成池里已知的更长球员名才拒绝（如塞尔吉奥）；
