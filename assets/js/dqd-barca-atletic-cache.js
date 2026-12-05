@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-05 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-05 22:44 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-05 21:00:25",
+    "updated":  "2026-12-05 22:44:21",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -796,19 +796,19 @@ window.DQD_BARCA_ATLETIC = {
                                       "team_B_name":  "巴塞罗那竞技",
                                       "team_A_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/8A/ChOxM1xC2pyAJb2kAABOusqcNvM234.png",
                                       "team_B_logo":  "https://sd.qunliao.info/fastdfs7/M00/66/E2/rBUBsmYmBYWAHCF1AABF6P632AI376.png",
-                                      "fs_A":  "",
-                                      "fs_B":  "",
+                                      "fs_A":  "2",
+                                      "fs_B":  "1",
                                       "ps_A":  "",
                                       "ps_B":  "",
                                       "start_play":  "2026-12-05 15:00:00",
                                       "suretime":  "1",
-                                      "status":  "Fixture",
-                                      "playing_time":  "",
+                                      "status":  "Played",
+                                      "playing_time":  "90",
                                       "scheme":  "dongqiudi:///game/54500738",
                                       "round_name":  "",
-                                      "minute":  "",
-                                      "minute_extra":  "",
-                                      "score_color":  "",
+                                      "minute":  "90",
+                                      "minute_extra":  "6",
+                                      "score_color":  "#1d9ff9",
                                       "match_title":  "西协乙 2组"
                                   },
                                   {
@@ -1778,7 +1778,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "7",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "9"
+                                                                                        "出场":  "10"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -1811,7 +1811,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "23",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "9"
+                                                                                        "出场":  "10"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -1864,6 +1864,39 @@ window.DQD_BARCA_ATLETIC = {
                                                               {
                                                                   "age":  "19岁",
                                                                   "captain_logo":  "",
+                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
+                                                                  "nationality_name":  "西班牙",
+                                                                  "other_logo":  [
+
+                                                                                 ],
+                                                                  "person_en_name":  "Álex González",
+                                                                  "person_id":  "51210430",
+                                                                  "person_logo":  "assets/img/players/dqd/51210430.png",
+                                                                  "person_name":  "亚历克斯-冈萨雷斯",
+                                                                  "scheme":  "dongqiudi:///player/51210430",
+                                                                  "shirtnumber":  "17",
+                                                                  "statistic":  [
+                                                                                    {
+                                                                                        "出场":  "3"
+                                                                                    },
+                                                                                    {
+                                                                                        "进球":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "助攻":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "身价(欧)":  "5万"
+                                                                                    }
+                                                                                ],
+                                                                  "transfer_data":  null,
+                                                                  "type":  "attacker",
+                                                                  "weekly_salary":  "",
+                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs3/M00/B5/98/ChOxM1xC37CADGDCAAANHjH55fo314.png"
+                                                              },
+                                                              {
+                                                                  "age":  "19岁",
+                                                                  "captain_logo":  "",
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7B/ChOxM1xC2N6AEWYMAAABPByVIVM465.png",
                                                                   "nationality_name":  "荷兰",
                                                                   "other_logo":  [
@@ -1893,39 +1926,6 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "type":  "attacker",
                                                                   "weekly_salary":  "",
                                                                   "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/E4/9E/rBUC6GkuvCGAB2lIAAAcaiEEnas869.jpg"
-                                                              },
-                                                              {
-                                                                  "age":  "19岁",
-                                                                  "captain_logo":  "",
-                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
-                                                                  "nationality_name":  "西班牙",
-                                                                  "other_logo":  [
-
-                                                                                 ],
-                                                                  "person_en_name":  "Álex González",
-                                                                  "person_id":  "51210430",
-                                                                  "person_logo":  "assets/img/players/dqd/51210430.png",
-                                                                  "person_name":  "亚历克斯-冈萨雷斯",
-                                                                  "scheme":  "dongqiudi:///player/51210430",
-                                                                  "shirtnumber":  "17",
-                                                                  "statistic":  [
-                                                                                    {
-                                                                                        "出场":  "2"
-                                                                                    },
-                                                                                    {
-                                                                                        "进球":  "0"
-                                                                                    },
-                                                                                    {
-                                                                                        "助攻":  "0"
-                                                                                    },
-                                                                                    {
-                                                                                        "身价(欧)":  "5万"
-                                                                                    }
-                                                                                ],
-                                                                  "transfer_data":  null,
-                                                                  "type":  "attacker",
-                                                                  "weekly_salary":  "",
-                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs3/M00/B5/98/ChOxM1xC37CADGDCAAANHjH55fo314.png"
                                                               },
                                                               {
                                                                   "age":  "18岁",
@@ -1966,7 +1966,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/75/ChOxM1xC2FSAG-vgAAAEuBDOMI0727.png",
                                                                   "nationality_name":  "埃及",
                                                                   "other_logo":  [
-                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
+
                                                                                  ],
                                                                   "person_en_name":  "Hamza Abdelkarim",
                                                                   "person_id":  "51126194",
@@ -2153,7 +2153,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "8",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "4"
+                                                                                        "出场":  "5"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "1"
@@ -2429,7 +2429,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "2",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "11"
+                                                                                        "出场":  "12"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -2495,7 +2495,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "21",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "9"
+                                                                                        "出场":  "10"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -2581,6 +2581,39 @@ window.DQD_BARCA_ATLETIC = {
                                                               {
                                                                   "age":  "19岁",
                                                                   "captain_logo":  "",
+                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
+                                                                  "nationality_name":  "西班牙",
+                                                                  "other_logo":  [
+
+                                                                                 ],
+                                                                  "person_en_name":  "Javi Castro",
+                                                                  "person_id":  "51246752",
+                                                                  "person_logo":  "assets/img/players/dqd/51246752.png",
+                                                                  "person_name":  "哈维-卡斯特罗",
+                                                                  "scheme":  "dongqiudi:///player/51246752",
+                                                                  "shirtnumber":  "3",
+                                                                  "statistic":  [
+                                                                                    {
+                                                                                        "出场":  "1"
+                                                                                    },
+                                                                                    {
+                                                                                        "进球":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "助攻":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "身价(欧)":  "-"
+                                                                                    }
+                                                                                ],
+                                                                  "transfer_data":  null,
+                                                                  "type":  "defender",
+                                                                  "weekly_salary":  "",
+                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs3/M00/B5/98/ChOxM1xC37CADGDCAAANHjH55fo314.png"
+                                                              },
+                                                              {
+                                                                  "age":  "19岁",
+                                                                  "captain_logo":  "",
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7B/ChOxM1xC2N6AEWYMAAABPByVIVM465.png",
                                                                   "nationality_name":  "荷兰/苏里南",
                                                                   "other_logo":  [
@@ -2643,39 +2676,6 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "type":  "defender",
                                                                   "weekly_salary":  "",
                                                                   "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/E5/2A/rBUC6Gk9RsmAAelmAAAcdNrAGAI222.jpg"
-                                                              },
-                                                              {
-                                                                  "age":  "19岁",
-                                                                  "captain_logo":  "",
-                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
-                                                                  "nationality_name":  "西班牙",
-                                                                  "other_logo":  [
-
-                                                                                 ],
-                                                                  "person_en_name":  "Javi Castro",
-                                                                  "person_id":  "51246752",
-                                                                  "person_logo":  "assets/img/players/dqd/51246752.png",
-                                                                  "person_name":  "哈维-卡斯特罗",
-                                                                  "scheme":  "dongqiudi:///player/51246752",
-                                                                  "shirtnumber":  "3",
-                                                                  "statistic":  [
-                                                                                    {
-                                                                                        "出场":  "-"
-                                                                                    },
-                                                                                    {
-                                                                                        "进球":  "-"
-                                                                                    },
-                                                                                    {
-                                                                                        "助攻":  "-"
-                                                                                    },
-                                                                                    {
-                                                                                        "身价(欧)":  "-"
-                                                                                    }
-                                                                                ],
-                                                                  "transfer_data":  null,
-                                                                  "type":  "defender",
-                                                                  "weekly_salary":  "",
-                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs3/M00/B5/98/ChOxM1xC37CADGDCAAANHjH55fo314.png"
                                                               },
                                                               {
                                                                   "age":  "20岁",
@@ -2771,13 +2771,13 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "25",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "11"
+                                                                                        "出场":  "12"
                                                                                     },
                                                                                     {
-                                                                                        "扑救":  "21"
+                                                                                        "扑救":  "25"
                                                                                     },
                                                                                     {
-                                                                                        "解围":  "15"
+                                                                                        "解围":  "17"
                                                                                     },
                                                                                     {
                                                                                         "身价(欧)":  "10万"

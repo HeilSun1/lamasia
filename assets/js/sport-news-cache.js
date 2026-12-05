@@ -1,17 +1,29 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-05 21:02:28 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-05 22:44:50 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-05 21:02:28",
+    "updated":  "2026-12-05 22:44:50",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137221997", "title":  "Un Barça Atlètic en cuadro tropieza sobre la bocina",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-cuadro-tropieza-bocina-137221997", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/fb42a49e-c291-42d7-b6f8-a500a0a49b31_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137217305", "title":  "CD Ebro - Barça Atlètic, en directo: partido de la Segunda RFEF, en vivo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cd-ebro-barca-atletic-directo-137217305", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/765fb8b1-112a-4292-adf2-a70c347c6462_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
+            "id":  "137216353", "title":  "El Juvenil A se estrella ante una Damm que creció con diez",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/juvenil-estrella-damm-crecio-diez-137216353", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccbad8b2-57f2-46c0-ad12-2a75d2d12c5b_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
+        {
             "id":  "137204658", "title":  "Otra ausencia muy destacada para Belletti",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/complicadisimo-examen-barca-atletic-pedro-rodriguez-ebro-segunda-rfef-137204658", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d8a1bd1b-5729-475e-860f-7f5b298c0a66_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d8a1bd1b-5729-475e-860f-7f5b298c0a66_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137165085", "title":  "\"El día que me fui de La Masia es de los momentos más duros de mi vida\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/verme-videomarcador-camp-nou-goles-137165085", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f926eec9-a5d9-491a-ba85-ef780d061264_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f926eec9-a5d9-491a-ba85-ef780d061264_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137194386", "title":  "Así ha evolucionado Orian Goren, el prodigio de La Masia al que los expertos ven preparado para debutar \"Es un jugadorazo con potencial de crack\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/evolucionado-orian-goren-prodigio-masia-137194386", "time":  "",
@@ -191,18 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136201551", "title":  "El Barça Atlètic, a por el Manresa con Orian Goren y Joni Hernández lanzados",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horario-ver-manresa-barca-atletic-136201551", "time":  "2026-11-08 10:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/13effd48-715e-41c3-83f7-6fa775a82bca_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136179616", "title":  "\"Pol Planas dará mucho que hablar en Europa. Contagia el ADN Barça a los jugadores, sus equipos atacan muy bien y es un gran gestor\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-planas-dara-hablar-europa-136179616", "time":  "2026-11-08 07:00",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/96f5c5e3-aaff-4692-be3f-85818df8524b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136193353", "title":  "El Barça ya tiene entrenador para el Juvenil A",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/albert-peris-sustituto-pol-planas-136193353", "time":  "2026-11-07 10:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/58d8a787-4eae-4015-977b-723f57885278_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136171341", "title":  "¿Quién sustituirá a Pol Planas? Los candidatos a entrenar al Juvenil A del Barça",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sustituira-pol-planas-candidatos-entrenar-136171341", "time":  "2026-11-06 17:40",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/66d1e496-a464-4ba0-a817-9c89c2f31fdd_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/13effd48-715e-41c3-83f7-6fa775a82bca_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

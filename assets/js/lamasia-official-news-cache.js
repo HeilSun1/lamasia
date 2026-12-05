@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-05 21:02:16 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-05 22:44:48 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-05 21:02:16",
+    "updated":  "2026-12-05 22:44:48",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
+            {
+                "id":  "4619357", "title":  "Derrota a Saragossa (2-1)",
+                "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4619357/cd-ebro-2-1-barca-atletic-defeat-in-zaragoza", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/ff110f57-cf96-457e-9c3c-26772d5d2dbc/WhatsApp-Image-2026-12-05-at-17.38.35-1-.jpeg" },
             {
                 "id":  "4615895", "title":  "Barça Atlètic 2-1 Terrassa: Important home win",
                 "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4615895/barca-atletic-2-1-terrassa-important-home-win", "time":  "",
@@ -183,11 +187,19 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4619417", "title":  "Barça 4-1 Celta: Relentless leaders",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619417/fc-barcelona-4-1-celta-vigo-relentless-leaders", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/d65beffe-d13d-481e-92dd-ce8b3ec9d5b0/_MGA3706.jpg" },
+            {
+                "id":  "4619471", "title":  "Raphinha reaches 100 goals",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619471/raphinha-reaches-100-goals-for-barca", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/abc0fbbc-0323-4105-81ca-4449a89b6843/DAG-079-_M1A3597.jpg" },
+            {
                 "id":  "4618794", "title":  "The squad to face Celta",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/cc90787d-3660-48df-8ebd-0ed2438758ee/WhatsApp-Image-2026-12-04-at-13.58.17.jpeg" },
             {
-                "id":  "4618752", "title":  "PREVIEW | FC Barcelona v Celta Vigo",
+                "id":  "4618752", "title":  "PREVIEW | Barça v Celta Vigo",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618752/preview-fc-barcelona-v-celta-vigo", "time":  "",
                 "tag":  "", "img":  "" },
             {
@@ -267,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617221/final-session-before-visit-of-atletico-madrid", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/1f2ddb38-5901-4943-98e8-7cd65db1f132/WhatsApp-Image-2026-12-01-at-12.50.46-7-.jpeg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4617215", "title":  "Frenkie de Jong injury news",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617215/frenkie-de-jong-injury-news", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/abc41279-387e-4793-a429-b93d5a781bb3/_MGA0748.jpg" },
@@ -277,14 +297,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4616677", "title":  "When and where to watch Barça v Atlético",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616677/when-and-where-to-watch-fc-barcelona-v-atletico-madrid", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4616697", "title":  "Recovery and focus on Atlético",
@@ -373,15 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4610008", "title":  "When and where to watch Sabah v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610008/when-and-where-to-watch-sabah-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4613109", "title":  "Squad for the trip to Baku",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613109/squad-for-the-trip-to-baku", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/4df354b3-2062-4b2d-9e93-5e50f4f690bd/_MGA6722.jpg" },
-            {
-                "id":  "4610386", "title":  "Longest-ever European trip",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4610386/baku-fc-barcelonas-longest-ever-trip-in-european-competition", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/23/e2a5a0a9-8b31-4a7c-9ed6-ec27b945b8dd/_MGA8172.jpg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };
