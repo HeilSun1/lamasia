@@ -173,11 +173,20 @@
       var list = cleanVideos(g.videos);
       if (list.length) groups.push({ date: g.date, label: g.label, match: !!g.opp, key: g.matchKey || "", videos: list });
     });
+    /* 人工 pin（videos-data.js 的 players）也要进这个人的分组，
+       否则手动添加的视频只出现在球员卡、集锦页看不到。 */
+    var pinned = cleanVideos(window.VideosUI.resolve("players", k));
+    var inGroups = {};
+    groups.forEach(function (g) { g.videos.forEach(function (v) { inGroups[v.videoId] = 1; }); });
+    pinned = pinned.filter(function (v) { return !inGroups[v.videoId]; });
+
     var m = /^sf:([a-z0-9]+):(\d+)$/.exec(k);
     if (m) {
-      var sg = groupSched(cleanVideos(window.VideosUI.resolve("players", k)), m[1]);
+      var sg = groupSched(pinned, m[1]);
       groups = groups.concat(sg.groups);
       if (sg.unmatched.length) groups.push({ date: "", label: "其他 / 未匹配到赛程", match: false, videos: sg.unmatched });
+    } else if (pinned.length) {
+      groups.push({ date: "", label: "手动添加", match: false, videos: pinned });
     }
     if (!groups.length) return;
     var rec = (window.PlayerCard && window.PlayerCard.findByKey(k)) || null;
@@ -201,6 +210,8 @@
   }
   Object.keys(feed).forEach(addEntry);
   Object.keys(schedPlayers).forEach(addEntry);
+  /* 只在覆盖层里出现的键（缓存里没有这个人的视频）也要有行 */
+  Object.keys((window.VIDEOS_DATA && window.VIDEOS_DATA.players) || {}).forEach(addEntry);
 
   // ② 按规范化英文名合并同一球员（跨梯队去重）
   var byName = {};
