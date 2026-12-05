@@ -26,7 +26,7 @@ window.VIDEOS_DATA = {
     ],
     // 手动添加（2026-12-05）：兰德里·法雷 vs CD Tudelano（10-05），B站 Leo-Sana
     "local:barca-atletic:landryfarre": [
-      { videoId: "BV15DHE6qEXr", title: "兰德里法雷对阵CD Tudelano个人集锦", site: "bili", label: "10-05 · 个人集锦", date: "10-05", pic: "https://i0.hdslb.com/bfs/archive/9e34751e290412f8ddf3ed085c4fe66da9a07012.jpg" }
+      { videoId: "BV15DHE6qEXr", title: "兰德里法雷对阵CD Tudelano个人集锦", site: "bili", label: "10-05 · 个人集锦", date: "10-05", channel: "Leo-Sana", published: "2026-10-04", pic: "https://i0.hdslb.com/bfs/archive/9e34751e290412f8ddf3ed085c4fe66da9a07012.jpg" }
     ]
   },
   blocked: {

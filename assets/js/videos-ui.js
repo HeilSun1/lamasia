@@ -80,8 +80,8 @@
       out.push({
         videoId: id,
         title: (base && base.title) || a.title || "",
-        channel: a.channel || "",
-        published: a.published || "",
+        channel: (base && base.channel) || a.channel || "",
+        published: (base && base.published) || (base && base.date) || a.published || "",
         durationSec: a.durationSec || "",
         site: (base && base.site) || a.site || "yt",   // "yt" / "bili"
         pic: (base && base.pic) || a.pic || "",   // 手动 pin 可以带封面
