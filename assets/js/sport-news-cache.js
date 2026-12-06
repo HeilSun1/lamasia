@@ -1,13 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-06 10:08:30 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-06 21:02:31 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-06 10:08:30",
+    "updated":  "2026-12-06 21:02:31",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137066107", "title":  "La gran promesa del Barça que tiene a su hermano triunfando en el Espanyol",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/gran-promesa-barca-hermano-triunfando-137066107", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/41fd0238-00f1-4ac1-8822-34b189f7ca3f_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137221997", "title":  "Un Barça Atlètic en cuadro tropieza sobre la bocina",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-cuadro-tropieza-bocina-137221997", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/fb42a49e-c291-42d7-b6f8-a500a0a49b31_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/fb42a49e-c291-42d7-b6f8-a500a0a49b31_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137217305", "title":  "CD Ebro - Barça Atlètic, en directo: partido de la Segunda RFEF, en vivo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cd-ebro-barca-atletic-directo-137217305", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136209458", "title":  "Sigue en directo el Manresa-Barça Atlètic del Grupo 2 de Segunda RFEF",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sigue-directo-manresa-barca-atletic-136209458", "time":  "2026-11-08 16:07",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/a37aaa43-1ed1-45f2-ad3c-9cb52d93be49_16-9-discover-aspect-ratio_640w_0_x819y682.webp" },
-        {
-            "id":  "136201551", "title":  "El Barça Atlètic, a por el Manresa con Orian Goren y Joni Hernández lanzados",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horario-ver-manresa-barca-atletic-136201551", "time":  "2026-11-08 10:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/13effd48-715e-41c3-83f7-6fa775a82bca_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/a37aaa43-1ed1-45f2-ad3c-9cb52d93be49_16-9-discover-aspect-ratio_640w_0_x819y682.webp" }
     ]
 };
