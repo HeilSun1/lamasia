@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-06 21:01；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-06 22:52；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-06 21:01:59",
+    "updated":  "2026-12-06 22:52:18",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -1971,9 +1971,9 @@ window.LAMASIA_SCHEDULES = {
                                          "comp":  "加泰荣誉联赛 Infantil",
                                          "compEn":  "División de Honor Catalana Infantil",
                                          "round":  "12",
-                                         "start":  "1797159600",
-                                         "date":  "2026-12-13",
-                                         "tbd":  true,
+                                         "start":  "1797067800",
+                                         "date":  "2026-12-12",
+                                         "tbd":  false,
                                          "home":  "FC Barcelona A",
                                          "away":  "Mercantil A",
                                          "homeId":  "11113",
@@ -2543,9 +2543,9 @@ window.LAMASIA_SCHEDULES = {
                                            "comp":  "加泰优选联赛 Infantil G1",
                                            "compEn":  "Preferente Catalana Infantil G.1",
                                            "round":  "12",
-                                           "start":  "1797159600",
-                                           "date":  "2026-12-13",
-                                           "tbd":  true,
+                                           "start":  "1797090300",
+                                           "date":  "2026-12-12",
+                                           "tbd":  false,
                                            "home":  "Mercantil A",
                                            "away":  "FC Barcelona A",
                                            "homeId":  "15190",
@@ -3115,9 +3115,9 @@ window.LAMASIA_SCHEDULES = {
                                            "comp":  "加泰优选联赛 Alevín G1",
                                            "compEn":  "Preferente Catalana Alevín G.1",
                                            "round":  "12",
-                                           "start":  "1797159600",
+                                           "start":  "1797154200",
                                            "date":  "2026-12-13",
-                                           "tbd":  true,
+                                           "tbd":  false,
                                            "home":  "FC Barcelona A",
                                            "away":  "Espluguenc A",
                                            "homeId":  "11115",

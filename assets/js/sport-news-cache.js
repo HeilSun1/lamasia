@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-06 21:02:31 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-06 22:50:44 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-06 21:02:31",
+    "updated":  "2026-12-06 22:50:44",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137246629", "title":  "Los 'fichajes' del Barça para el duelo crucial ante el City",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/refuerzos-barca-duelo-crucial-city-137246629", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5ce70ce5-164e-4235-9b57-88e2400369f7_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137066107", "title":  "La gran promesa del Barça que tiene a su hermano triunfando en el Espanyol",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/gran-promesa-barca-hermano-triunfando-137066107", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136228877", "title":  "El Barça Atlètic arrolla con Orian Goren y Gariba estelares",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-liquida-manresa-orian-136228877", "time":  "2026-11-08 20:23",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c5da8031-2c78-48b3-bff9-468720c2a23b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136209458", "title":  "Sigue en directo el Manresa-Barça Atlètic del Grupo 2 de Segunda RFEF",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sigue-directo-manresa-barca-atletic-136209458", "time":  "2026-11-08 16:07",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/a37aaa43-1ed1-45f2-ad3c-9cb52d93be49_16-9-discover-aspect-ratio_640w_0_x819y682.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c5da8031-2c78-48b3-bff9-468720c2a23b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-06 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-06 22:50 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-06 21:00:25",
+    "updated":  "2026-12-06 22:50:16",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1966,7 +1966,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/75/ChOxM1xC2FSAG-vgAAAEuBDOMI0727.png",
                                                                   "nationality_name":  "埃及",
                                                                   "other_logo":  [
-
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
                                                                                  ],
                                                                   "person_en_name":  "Hamza Abdelkarim",
                                                                   "person_id":  "51126194",
@@ -2986,12 +2986,12 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "4"
                                       },
                          "50855329":  {
-                                          "date_until":  "2025.10.20",
-                                          "date_from":  "2025.10.07",
-                                          "injury":  "肌肉损伤",
-                                          "days":  "15",
+                                          "date_until":  "2026.05.13",
+                                          "date_from":  "2026.03.14",
+                                          "injury":  "腹股沟损伤",
+                                          "days":  "62",
                                           "status":  "ok",
-                                          "games_missed":  "2"
+                                          "games_missed":  ""
                                       },
                          "50855023":  {
                                           "date_until":  "2026.10.27",
@@ -3048,6 +3048,14 @@ window.DQD_BARCA_ATLETIC = {
                                           "days":  "8",
                                           "status":  "ok",
                                           "games_missed":  "1"
+                                      },
+                         "51126194":  {
+                                          "date_until":  "2026.11.30",
+                                          "date_from":  "2026.11.18",
+                                          "injury":  "拉伤",
+                                          "days":  "14",
+                                          "status":  "ok",
+                                          "games_missed":  "3"
                                       },
                          "50919246":  {
                                           "date_until":  "2026.10.31",
