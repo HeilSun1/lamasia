@@ -35,6 +35,7 @@ window.NEWS_ZH = {
   "Álex Valle: \"Me encanta Flick como entrenador\"": "亚历克斯·瓦莱：“我非常喜欢弗里克这位教练。”",
   "Álex Valle: Me encanta Flick como entrenador": "亚历克斯·巴列：我非常喜欢弗里克这位教练。",
   "Alexis Olmedo leaves for Celta": "亚历克西斯·奥尔梅多将加盟塞尔塔队",
+  "All set for visit of Manchester City": "已为曼城队来访做好一切准备",
   "An almost unheard of comeback": "一次几乎闻所未闻的逆袭",
   "Andreas Christensen doubtful": "安德烈亚斯·克里斯滕森（Andreas Christensen）出场成疑",
   "Another point (0-0)": "另一分（0-0）",

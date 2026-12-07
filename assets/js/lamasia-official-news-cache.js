@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-07 09:28:33 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-07 21:02:07 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-07 09:28:33",
+    "updated":  "2026-12-07 21:02:07",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,6 +187,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4620148", "title":  "All set for visit of Manchester City",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620148/all-set-for-visit-of-manchester-city", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/049e4d04-3208-40a2-9917-b4f4140101ee/WhatsApp-Image-2026-12-07-at-13.06.32-2-.jpeg" },
+            {
                 "id":  "4619798", "title":  "When and where to watch Barça v Manchester City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619798/when-and-where-to-watch-fc-barcelona-v-manchester-city", "time":  "",
                 "tag":  "", "img":  "" },
@@ -275,16 +279,16 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617145/the-win-in-the-metropolitano-best-moment-from-november", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/d993a39c-b05a-4506-b870-4b7707bbc859/_MGA8644.jpg" },
             {
-                "id":  "4616648", "title":  "PREVIEW | Barça v Atlético",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616648/preview-fc-barcelona-v-atletico-madrid", "time":  "",
-                "tag":  "", "img":  "" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
             {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4616648", "title":  "PREVIEW | Barça v Atlético",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616648/preview-fc-barcelona-v-atletico-madrid", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4616765", "title":  "Same game, one year later",
@@ -381,11 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4613170", "title":  "PREVIEW | Sabah v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613170/preview-sabah-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4613944", "title":  "Training at Baku Olympic Stadium",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613944/training-at-baku-olympic-stadium", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/24/ab5ceb86-e04e-439d-8749-dbf74df3448c/WhatsApp-Image-2026-11-24-at-18.24.16.jpeg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };
