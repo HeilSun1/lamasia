@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-06 22:50:42 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-07 09:28:33 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-06 22:50:42",
+    "updated":  "2026-12-07 09:28:33",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [

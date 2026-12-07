@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-06 21:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-07 09:28 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-12-06 21:01:44",
+    "updated":  "2026-12-07 09:28:22",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
