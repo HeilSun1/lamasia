@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-08 09:24 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-08 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-08 09:24:02",
+    "updated":  "2026-12-08 21:01:13",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -290,6 +290,21 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
+                        "name":  "Artem Rybak",
+                        "id":  "2080974",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "FC Barcelona U18",
+                        "nation":  "Ukraine",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2080974/image",
+                        "age":  "16岁",
+                        "birthday":  "2010-04-17",
+                        "foot":  "左脚",
+                        "height":  "164",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
                         "name":  "Gorka Buil",
                         "id":  "2272317",
                         "pos":  "M",
@@ -375,7 +390,7 @@ window.DQD_U19_CACHE = {
                         "age":  "17岁",
                         "birthday":  "2009-01-30",
                         "foot":  "左脚",
-                        "height":  "184",
+                        "height":  "188",
                         "value":  "",
                         "injury":  null
                     },
@@ -930,10 +945,10 @@ window.DQD_U19_CACHE = {
                         "away":  "Manchester City U19",
                         "homeId":  "90128",
                         "awayId":  "120856",
-                        "hs":  "",
-                        "as":  "",
-                        "status":  "Not started",
-                        "code":  "0",
+                        "hs":  "1",
+                        "as":  "3",
+                        "status":  "Ended",
+                        "code":  "100",
                         "isHome":  true
                     },
                     {

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-08 05:11:41 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-08 21:00:46 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-08 05:11:41",
+    "updated":  "2026-12-08 21:00:46",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6741436", "title":  "巴萨战曼城大名单：拉菲尼亚领衔，三名巴塞罗那竞技小将入选",
+            "url":  "https://www.dongqiudi.com/articles/6741436.html", "time":  "2026-12-08 20:40",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/26/11/280x210/crop/-/rBXRn2sX-teAZ7HGAAHLk2leZMQ491.jpg" },
         {
             "id":  "6731812", "title":  "巴萨战塞尔塔大名单：拉菲尼亚、罗德里在列，亚马尔缺席",
             "url":  "https://www.dongqiudi.com/articles/6731812.html", "time":  "2026-12-05 20:38",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6665149", "title":  "官方伤情报告：巴萨竞技球员阿维拉、易卜拉欣-迪亚...",
             "url":  "https://www.dongqiudi.com/articles/6665149.html", "time":  "2026-11-18 10:12",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FF/DA/280x210/crop/-/rBXRn2r9CXGAC8HFAAHza8txckA489.jpg" },
-        {
-            "id":  "6664219", "title":  "将对话布斯克茨，每体：乌姆蒂蒂将推出新的电视节目",
-            "url":  "https://www.dongqiudi.com/articles/6664219.html", "time":  "2026-11-18 04:02",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FE/DA/280x210/crop/-/rBXRn2r8bkOAfwpaAAEufJkH0MY829.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FF/DA/280x210/crop/-/rBXRn2r9CXGAC8HFAAHza8txckA489.jpg" }
     ]
 };

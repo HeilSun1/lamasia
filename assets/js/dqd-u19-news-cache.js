@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-08 05:12:01 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-08 21:01:13 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-08 05:12:01",
+    "updated":  "2026-12-08 21:01:13",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6741475", "title":  "曼城U19 3-1巴塞罗那U19，德克斯特-奥利弗两球，泽维尔-帕克建功",
+            "url":  "https://www.dongqiudi.com/articles/6741475.html", "time":  "2026-12-08 20:52",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/26/13/280x210/crop/-/rBXRn2sX_ZCALkgdAAHu6LOrTo4328.png" },
         {
             "id":  "6722469", "title":  "通卡拉：只想着U17世界杯决赛，想赢下冠军",
             "url":  "https://www.dongqiudi.com/articles/6722469.html", "time":  "2026-12-02 21:07",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6161528", "title":  "每体：伊克尔将留在巴萨担任三门，内部有人拿他比作巴尔德斯",
             "url":  "https://www.dongqiudi.com/articles/6161528.html", "time":  "2026-08-12 15:17",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FE/B2/280x210/crop/-/rBXRn2p8He-AC7y-AACinpuHThE069.jpg" },
-        {
-            "id":  "6157536", "title":  "世体：雅各比什维利将离开巴萨，其经纪人已与拉波尔塔会面",
-            "url":  "https://www.dongqiudi.com/articles/6157536.html", "time":  "2026-08-11 19:48",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FC/14/280x210/crop/-/rBXRDGp7C9KAEzo0AADgLMDBXk8104.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FE/B2/280x210/crop/-/rBXRn2p8He-AC7y-AACinpuHThE069.jpg" }
     ]
 };

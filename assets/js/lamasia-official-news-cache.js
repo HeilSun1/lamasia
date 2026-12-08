@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-08 05:12:05 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-08 21:02:26 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-08 05:12:05",
+    "updated":  "2026-12-08 21:02:26",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,6 +187,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4620062", "title":  "PREVIEW | Barça v Man City",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620062/preview-fc-barcelona-v-manchester-city", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/b6044509-9723-4d88-9abc-89848ab6bae3/photo_5816869651919607145_w.jpg" },
+            {
                 "id":  "4620188", "title":  "Enzo Maresca: 'It will be a nice game'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620188/enzo-maresca-it-will-be-a-nice-game", "time":  "",
                 "tag":  "", "img":  "" },
@@ -275,10 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617962/hansi-flick-what-the-team-is-doing-is-incredible", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/ce179927-0cf3-47ec-a161-02b5e46ba269/_MGA2316.jpg" },
             {
-                "id":  "4617833", "title":  "Barça 2-1 Atlético Madrid: Lead extended!",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617833/fc-barcelona-2-1-atletico-madrid-lead-extended", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/06a9f75a-d7fb-4f33-b22f-851968093e20/_MGA8829.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4617833", "title":  "Barça 2-1 Atlético Madrid: Lead extended!",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617833/fc-barcelona-2-1-atletico-madrid-lead-extended", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/06a9f75a-d7fb-4f33-b22f-851968093e20/_MGA8829.jpg" },
             {
                 "id":  "4617686", "title":  "Jules Kounde, 200 games for Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617686/jules-kounde-200-games-for-fc-barcelona", "time":  "",
@@ -381,11 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4615012", "title":  "Medical update on Balde",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615012/medical-update-on-balde", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/7902cb12-be3e-4806-8e6a-e42cda51e169/_MGA9355.jpg" },
-            {
-                "id":  "4614985", "title":  "Gordon rules in Baku",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614985/gordon-rules-in-baku", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/cad9e5aa-dba6-4931-bcf1-2ca98382b644/_MGA9625.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/7902cb12-be3e-4806-8e6a-e42cda51e169/_MGA9355.jpg" }
         ]
     }
 };

@@ -1,13 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-08 05:12:07 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-08 21:02:34 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-08 05:12:07",
+    "updated":  "2026-12-08 21:02:34",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137280668", "title":  "Barcelona - Manchester City, en directo hoy: partido de la Youth League, en vivo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-manchester-city-directo-hoy-137280668", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/765fb8b1-112a-4292-adf2-a70c347c6462_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137273318", "title":  "Jordi Pesquer, la zurda que sorprendió a Flick y que sostiene a España en el Mundial sub-17",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/jordi-pesquer-zurda-sorprendio-flick-137273318", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/2e98eb59-bba5-4630-9bf4-01816b32e0ce_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137269139", "title":  "Joni y Gistau, la magia para sellar el pase a la seguiente fase de la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/joni-gistau-magia-sellar-pase-137269139", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/143492fe-d8c5-4cf2-8a3e-b9a5380f2741_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/143492fe-d8c5-4cf2-8a3e-b9a5380f2741_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137266939", "title":  "Japón escoge a un maestro de La Masia como mano derecha de su seleccionador",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/japon-escoge-maestro-masia-mano-137266939", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136300084", "title":  "Iban Cuadrado, ex de La Masia, pone rumbo al fútbol catarí",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iban-cuadrado-ex-masia-pone-136300084", "time":  "2026-11-11 05:30",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c0a8bc44-92ec-4ccc-aac8-279e42b412ac_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136263436", "title":  "Las líneas maestras de Albert Peris, el nuevo entrenador del Juvenil A del Barça: \"Formar y competir son las dos caras de la misma moneda\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/lineas-maestras-albert-peris-nuevo-136263436", "time":  "2026-11-10 05:30",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3aab97a4-8d0b-4f3a-b165-4131e8ef9723_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136262568", "title":  "Oficial: Pol Planas se desvincula del Barça y Albert Peris lo sustituye",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/oficial-pol-planas-desvincula-barca-136262568", "time":  "2026-11-09 19:31",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/fdf5833b-00ee-459a-b115-84e90b775d9b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c0a8bc44-92ec-4ccc-aac8-279e42b412ac_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
