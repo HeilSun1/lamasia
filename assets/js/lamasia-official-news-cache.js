@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-07 21:02:07 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-08 09:24:49 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-07 21:02:07",
+    "updated":  "2026-12-08 09:24:49",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,9 +187,21 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4620188", "title":  "Enzo Maresca: 'It will be a nice game'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620188/enzo-maresca-it-will-be-a-nice-game", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4620178", "title":  "'City are a great team'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620178/hansi-flick-defines-manchester-city-as-a-great-team", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/0f85d528-b667-4c9c-9614-f4cb00ba61c3/_MGA4443.jpg" },
+            {
                 "id":  "4620148", "title":  "All set for visit of Manchester City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620148/all-set-for-visit-of-manchester-city", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/049e4d04-3208-40a2-9917-b4f4140101ee/WhatsApp-Image-2026-12-07-at-13.06.32-2-.jpeg" },
+            {
+                "id":  "4620063", "title":  "Reunion for Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620063/rodri-faces-former-club-manchester-city", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/6192938b-d481-4fa8-b6b3-24c2c80d3f04/WhatsApp-Image-2026-12-07-at-13.57.20.jpeg" },
             {
                 "id":  "4619798", "title":  "When and where to watch Barça v Manchester City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619798/when-and-where-to-watch-fc-barcelona-v-manchester-city", "time":  "",
@@ -267,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617833/fc-barcelona-2-1-atletico-madrid-lead-extended", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/06a9f75a-d7fb-4f33-b22f-851968093e20/_MGA8829.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4617686", "title":  "Jules Kounde, 200 games for Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617686/jules-kounde-200-games-for-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/2f3ff6d7-b121-4e9c-8099-bcba26fe38aa/_MGA2642.jpg" },
@@ -278,14 +298,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4617145", "title":  "The win in the Metropolitano, best moment from November",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617145/the-win-in-the-metropolitano-best-moment-from-november", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/d993a39c-b05a-4506-b870-4b7707bbc859/_MGA8644.jpg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4616648", "title":  "PREVIEW | Barça v Atlético",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616648/preview-fc-barcelona-v-atletico-madrid", "time":  "",
@@ -373,19 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4614985", "title":  "Gordon rules in Baku",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614985/gordon-rules-in-baku", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/cad9e5aa-dba6-4931-bcf1-2ca98382b644/_MGA9625.jpg" },
-            {
-                "id":  "4614680", "title":  "Àlex Campos makes his Barça first team debut",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614680/alex-campos-makes-his-fc-barcelona-first-team-debut", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/25/f31b60ff-bc97-4c2c-81b7-ec5245747af5/_MGA9635.jpg" },
-            {
-                "id":  "4614625", "title":  "Sabah 1-4 Barça: Gordon strikes again in Baku",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4614625/sabah-1-4-fc-barcelona-gordon-strikes-again-in-baku", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/25/48094ae9-0b3b-4390-8ada-b4dd7d9f9f28/_MGA9458.jpg" },
-            {
-                "id":  "4613170", "title":  "PREVIEW | Sabah v Barça",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4613170/preview-sabah-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/cad9e5aa-dba6-4931-bcf1-2ca98382b644/_MGA9625.jpg" }
         ]
     }
 };
