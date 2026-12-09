@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-08 21:00 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-09 15:11 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-08 21:00:46",
+    "updated":  "2026-12-09 15:11:58",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -400,21 +400,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Juwensley Onstein",
-                        "id":  "1798716",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "Netherlands",
-                        "photo":  "https://img.sofascore.com/api/v1/player/1798716/image",
-                        "age":  "19岁",
-                        "birthday":  "2007-10-07",
-                        "foot":  "左脚",
-                        "height":  "188",
-                        "value":  "18万",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Guillem Víctor",
                         "id":  "1590920",
                         "pos":  "D",
@@ -427,6 +412,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "右脚",
                         "height":  "177",
                         "value":  "54万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Juwensley Onstein",
+                        "id":  "1798716",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Netherlands",
+                        "photo":  "https://img.sofascore.com/api/v1/player/1798716/image",
+                        "age":  "19岁",
+                        "birthday":  "2007-10-07",
+                        "foot":  "左脚",
+                        "height":  "188",
+                        "value":  "18万",
                         "injury":  null
                     },
                     {

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-09 01:59；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-09 15:13；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-09 01:59:01",
+    "updated":  "2026-12-09 15:13:08",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -314,7 +314,7 @@ window.LAMASIA_SCHEDULES = {
                                           "round":  "15",
                                           "start":  "1797764400",
                                           "date":  "2026-12-20",
-                                          "tbd":  true,
+                                          "tbd":  false,
                                           "home":  "Espanyol",
                                           "away":  "FC Barcelona",
                                           "homeId":  "8472",
