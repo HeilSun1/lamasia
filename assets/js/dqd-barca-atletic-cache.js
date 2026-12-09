@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-09 15:11 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-09 21:00 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-09 15:11:38",
+    "updated":  "2026-12-09 21:00:27",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1382,6 +1382,14 @@ window.DQD_BARCA_ATLETIC = {
                                  "weight":  "",
                                  "height":  "",
                                  "birth":  "1993-12-25"
+                             },
+                "50043882":  {
+                                 "nation":  "西班牙",
+                                 "contract":  "",
+                                 "foot":  "右脚",
+                                 "weight":  "74",
+                                 "height":  "189",
+                                 "birth":  "1988-07-16"
                              },
                 "51096555":  {
                                  "nation":  "加纳",
@@ -3073,6 +3081,14 @@ window.DQD_BARCA_ATLETIC = {
                                           "days":  "32",
                                           "status":  "ok",
                                           "games_missed":  "6"
+                                      },
+                         "50043882":  {
+                                          "date_until":  "2024.11.06",
+                                          "date_from":  "2024.10.31",
+                                          "injury":  "生病",
+                                          "days":  "8",
+                                          "status":  "ok",
+                                          "games_missed":  "1"
                                       },
                          "50919246":  {
                                           "date_until":  "2026.10.31",

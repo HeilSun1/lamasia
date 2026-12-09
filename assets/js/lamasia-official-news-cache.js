@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-09 15:13:12 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-09 21:02:01 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-09 15:13:12",
+    "updated":  "2026-12-09 21:02:01",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,6 +187,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4621023", "title":  "Fermín hits ten goals",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621023/fermin-hits-ten-goals", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5b08d6a2-2a27-487c-9b80-9355efb561c8/_MGA8929.jpg" },
+            {
                 "id":  "4620786", "title":  "Hansi Flick: 'I am proud of the team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620786/hansi-flick-i-am-proud-of-the-team", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/4ab7b0a6-9e98-4a07-9627-7e381bac7662/_MGA5191.jpg" },
@@ -275,10 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618531/fc-barcelonas-possible-opponents-in-the-last-32-of-the-cup", "time":  "",
                 "tag":  "", "img":  "" },
             {
-                "id":  "4618367", "title":  "Lamine Yamal medical update",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618367/lamine-yamal-medical-update", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/434502ef-2864-450f-ac06-88452c44dd0a/_MGA2421.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4618367", "title":  "Lamine Yamal medical update",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618367/lamine-yamal-medical-update", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/434502ef-2864-450f-ac06-88452c44dd0a/_MGA2421.jpg" },
             {
                 "id":  "4618327", "title":  "Recovery session",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618327/recovery-session", "time":  "",
@@ -381,11 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4615837", "title":  "Hansi Flick: 'We have a quality team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615837/hansi-flick-we-have-a-quality-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/3fc163ad-6c5c-4e17-bbe5-574a18388558/_MGA0315.jpg" },
-            {
-                "id":  "4615103", "title":  "Three familiar faces at the Riazor stadium",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615103/three-familiar-faces-at-the-riazor-stadium", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/26/56c17690-dbba-4eb9-981d-fa90367f8a70/_M1A6699.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/3fc163ad-6c5c-4e17-bbe5-574a18388558/_MGA0315.jpg" }
         ]
     }
 };

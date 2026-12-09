@@ -1,13 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-09 15:13:17 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-09 21:02:17 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-09 15:13:17",
+    "updated":  "2026-12-09 21:02:17",
     "source":  "md",
     "count":  50,
     "news":  [
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260657/messi-da-leccion-hablar-arbitros-elogia-masia.html", "title":  "Messi da una lección al hablar de los árbitros y elogia a la Masia",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261208/1004260657/messi-da-leccion-hablar-arbitros-elogia-masia.html", "time":  "2026-12-09 02:12",
-            "tag":  "Entrevista exclusiva", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/23/6adbb9524badf.jpeg" },
+            "tag":  "Leo Messi habla", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/10/23/6adbb9524badf.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260530/mourinho-profeta-arteta.html", "title":  "Mourinho, el profeta de Arteta",
             "url":  "https://www.mundodeportivo.com/futbol/real-madrid/20261208/1004260530/mourinho-profeta-arteta.html", "time":  "2026-12-08 22:40",

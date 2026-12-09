@@ -160,6 +160,7 @@ window.NEWS_ZH = {
   "FC Barcelona international schedule": "巴塞罗那足球俱乐部国际赛事赛程",
   "FC Barcelona to face Real Zaragoza in the last 32": "巴塞罗那队将在32强赛中对阵皇家萨拉戈萨队",
   "Fermín exhibió en Madrid las virtudes que destacó en Mundo Deportivo": "费尔明在马德里展现了他曾在《世界体育报》中大放异彩的实力。",
+  "Fermín hits ten goals": "费尔明攻入十球",
   "Fermín, best LaLiga U-23 player of the month": "费尔明，西甲 U-23 月最佳球员",
   "Fermín, el tesoro de Flick": "费尔明，弗利克的宝藏",
   "Fichar en invierno no es una opción": "冬季转会不是一个选项",
