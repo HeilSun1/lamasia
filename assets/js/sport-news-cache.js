@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-08 21:02:34 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-09 01:57:28 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-08 21:02:34",
+    "updated":  "2026-12-09 01:57:28",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137281892", "title":  "El Barça se clasifica para la siguiente fase de la Youth League pese a perder contra el City",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/peligra-futuro-barca-youth-league-137281892", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c5e7e91a-13c9-44c2-9a29-3617ce59dfbb_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137280668", "title":  "Barcelona - Manchester City, en directo hoy: partido de la Youth League, en vivo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-manchester-city-directo-hoy-137280668", "time":  "",
@@ -11,7 +15,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137273318", "title":  "Jordi Pesquer, la zurda que sorprendió a Flick y que sostiene a España en el Mundial sub-17",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/jordi-pesquer-zurda-sorprendio-flick-137273318", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/2e98eb59-bba5-4630-9bf4-01816b32e0ce_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/2e98eb59-bba5-4630-9bf4-01816b32e0ce_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137269139", "title":  "Joni y Gistau, la magia para sellar el pase a la seguiente fase de la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/joni-gistau-magia-sellar-pase-137269139", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136381583", "title":  "El diamante de La Masia se sale con Ucrania y desata grandes elogios: \"Obra maestra de Artem que marcó un gol de lujo\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/diamante-masia-sale-ucrania-desata-136381583", "time":  "2026-11-12 18:13",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/813011a7-5ecb-47dc-a6a9-b1b30cb14c79_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136300084", "title":  "Iban Cuadrado, ex de La Masia, pone rumbo al fútbol catarí",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iban-cuadrado-ex-masia-pone-136300084", "time":  "2026-11-11 05:30",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c0a8bc44-92ec-4ccc-aac8-279e42b412ac_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/813011a7-5ecb-47dc-a6a9-b1b30cb14c79_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

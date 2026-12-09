@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-08 21:00:46 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-09 01:57:04 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-08 21:00:46",
+    "updated":  "2026-12-09 01:57:04",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6741523", "title":  "球报：巴萨欧冠战曼城七人缺阵，贝尔纳尔回归",
+            "url":  "https://www.dongqiudi.com/articles/6741523.html", "time":  "2026-12-08 21:26",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/58/02/280x210/crop/-/rBUBsmsYBO-AOREIAADOzNGPuFs998.jpg" },
         {
             "id":  "6741436", "title":  "巴萨战曼城大名单：拉菲尼亚领衔，三名巴塞罗那竞技小将入选",
             "url":  "https://www.dongqiudi.com/articles/6741436.html", "time":  "2026-12-08 20:40",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6666566", "title":  "【11月第2周 巴萨梯队战报】二队0-1赫罗纳B队",
             "url":  "https://www.dongqiudi.com/articles/6666566.html", "time":  "2026-11-18 21:53",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/00/B3/280x210/crop/-/rBXRn2r9qzaASZCyABc_jHpbcgg069.png" },
-        {
-            "id":  "6665149", "title":  "官方伤情报告：巴萨竞技球员阿维拉、易卜拉欣-迪亚...",
-            "url":  "https://www.dongqiudi.com/articles/6665149.html", "time":  "2026-11-18 10:12",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FF/DA/280x210/crop/-/rBXRn2r9CXGAC8HFAAHza8txckA489.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/00/B3/280x210/crop/-/rBXRn2r9qzaASZCyABc_jHpbcgg069.png" }
     ]
 };
