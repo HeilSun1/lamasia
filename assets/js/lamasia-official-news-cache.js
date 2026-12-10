@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-10 17:51:44 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-10 21:49:33 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-10 17:51:44",
+    "updated":  "2026-12-10 21:49:33",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,6 +187,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4621625", "title":  "First match in Malaga for eight years",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621625/first-match-in-malaga-for-eight-years", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4621531", "title":  "When and where to watch Málaga v Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621531/when-and-where-to-watch-malaga-cf-v-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4621074", "title":  "Recovery session in high spirits",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621074/recovery-session-in-high-spirits-after-victory", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg" },
@@ -271,20 +279,20 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/19421d61-94ee-49c0-9153-b204acaa1699/_MGA3243.jpg" },
             {
-                "id":  "4618769", "title":  "Zaragoza in Copa del Rey",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4618516", "title":  "When and where to watch Barça v Celta",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618516/when-and-where-to-watch-fc-barcelona-v-rc-celta-de-vigo", "time":  "",
-                "tag":  "", "img":  "" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
             {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4618769", "title":  "Zaragoza in Copa del Rey",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4618516", "title":  "When and where to watch Barça v Celta",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618516/when-and-where-to-watch-fc-barcelona-v-rc-celta-de-vigo", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4618531", "title":  "Possible opponents in the cup",
@@ -377,15 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4615414", "title":  "PREVIEW | Barça v Depor",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615414/preview-fc-barcelona-v-deportivo", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4615822", "title":  "New faces in squad",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615822/new-faces-in-squad-for-deportivo-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/607813d8-27e4-4a99-9a74-a11f87eb255c/JC019454.jpg" },
-            {
-                "id":  "4615834", "title":  "Christensen back with the group",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615834/christensen-back-with-group-ahead-of-depor-trip", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/28/872bca78-55d6-4618-9f95-bb7174b1ff8e/WhatsApp-Image-2026-11-28-at-13.52.54.jpeg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };
