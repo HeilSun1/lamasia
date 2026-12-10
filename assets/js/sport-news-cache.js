@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-09 21:02:15 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-10 06:19:42 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-09 21:02:15",
+    "updated":  "2026-12-10 06:19:42",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137327319", "title":  "El Barça ya conoce a sus posibles rivales en dieciseisavos de la Youth League",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/fase-liga-youth-league-equipos-clasificados-posibles-rivales-barca-fecha-sorteo-137327319", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/319f0936-1d0a-4361-bb2e-4ef256c4447b_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137281892", "title":  "El Barça se clasifica para la siguiente fase de la Youth League pese a perder contra el City",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/peligra-futuro-barca-youth-league-137281892", "time":  "",
@@ -11,7 +15,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137280668", "title":  "Barcelona - Manchester City, en directo hoy: partido de la Youth League, en vivo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-manchester-city-directo-hoy-137280668", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/765fb8b1-112a-4292-adf2-a70c347c6462_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/765fb8b1-112a-4292-adf2-a70c347c6462_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137273318", "title":  "Jordi Pesquer, la zurda que sorprendió a Flick y que sostiene a España en el Mundial sub-17",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/jordi-pesquer-zurda-sorprendio-flick-137273318", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136385497", "title":  "Sorpresa mayúscula en el Barça: sin noticias de la suspensión",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sorpresa-mayuscula-barca-noticia-suspension-filial-136385497", "time":  "2026-11-12 19:13",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3071a42c-5d21-401a-9aba-6cdf7de9b369_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136381583", "title":  "El diamante de La Masia se sale con Ucrania y desata grandes elogios: \"Obra maestra de Artem que marcó un gol de lujo\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/diamante-masia-sale-ucrania-desata-136381583", "time":  "2026-11-12 18:13",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/813011a7-5ecb-47dc-a6a9-b1b30cb14c79_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3071a42c-5d21-401a-9aba-6cdf7de9b369_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
