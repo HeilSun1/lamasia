@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-10 06:19:36 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-10 17:50:50 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-10 06:19:36",
+    "updated":  "2026-12-10 17:50:50",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6746089", "title":  "每体：巴萨7人随西班牙U17，出战世界杯半决赛",
+            "url":  "https://www.dongqiudi.com/articles/6746089.html", "time":  "2026-12-10 14:24",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/28/FE/280x210/crop/-/rBXRn2saRamAOMZmAAE2deoISZs149.jpg" },
         {
             "id":  "6741475", "title":  "曼城U19 3-1巴塞罗那U19，德克斯特-奥利弗两球，泽维尔-帕克建功",
             "url":  "https://www.dongqiudi.com/articles/6741475.html", "time":  "2026-12-08 20:52",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6179292", "title":  "巴萨战巴塞尔大名单：亚马尔领衔，加维、佩德里缺席",
             "url":  "https://www.dongqiudi.com/articles/6179292.html", "time":  "2026-08-16 00:23",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/09/CD/280x210/crop/-/rBXRDGqAkniATrDoAA18Vda6Dic175.png" },
-        {
-            "id":  "6161528", "title":  "每体：伊克尔将留在巴萨担任三门，内部有人拿他比作巴尔德斯",
-            "url":  "https://www.dongqiudi.com/articles/6161528.html", "time":  "2026-08-12 15:17",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/FE/B2/280x210/crop/-/rBXRn2p8He-AC7y-AACinpuHThE069.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/09/CD/280x210/crop/-/rBXRDGqAkniATrDoAA18Vda6Dic175.png" }
     ]
 };

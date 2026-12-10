@@ -1,6 +1,10 @@
 {
-    "runId":  "20261209-210002",
-    "runStartedUtc":  "2026-12-09T13:00:02.4890526Z",
+    "schema":  1,
+    "runId":  "20261210-174934",
+    "runStartedUtc":  "2026-12-10T09:49:34.8096488Z",
+    "runFinishedUtc":  "2026-12-10T09:53:13.4768633Z",
+    "lastSuccessUtc":  "2026-12-10T06:21:39.4549295Z",
+    "lastRunSource":  "local",
     "lastRunStatus":  "ok",
     "exitCode":  0,
     "consecutiveFailures":  0,
@@ -19,9 +23,5 @@
 
                ],
     "staleHours":  36,
-    "hardStaleHours":  72,
-    "lastSuccessUtc":  "2026-12-10T06:21:39.4549295Z",
-    "lastRunSource":  "runner",
-    "runFinishedUtc":  "2026-12-10T06:21:39.4549295Z",
-    "schema":  1
+    "hardStaleHours":  72
 }
