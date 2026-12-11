@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-11 09:20 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-11 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-11 09:20:48",
+    "updated":  "2026-12-11 21:01:15",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -1034,6 +1034,21 @@ window.DQD_U19_CACHE = {
                         "home":  "Gimnastic Manresa U19",
                         "away":  "Barcelona U19",
                         "homeId":  "304294",
+                        "awayId":  "90128",
+                        "hs":  "",
+                        "as":  "",
+                        "status":  "Not started",
+                        "code":  "0",
+                        "isHome":  false
+                    },
+                    {
+                        "id":  "17755819",
+                        "comp":  "青年欧冠 · 淘汰赛",
+                        "round":  "6",
+                        "start":  "1801591200",
+                        "home":  "Maccabi Tel Aviv U19",
+                        "away":  "Barcelona U19",
+                        "homeId":  "206327",
                         "awayId":  "90128",
                         "hs":  "",
                         "as":  "",

@@ -1,17 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-11 08:07:11 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-11 21:02:22 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-11 08:07:11",
+    "updated":  "2026-12-11 21:02:22",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137387072", "title":  "Así queda el cuadro de la Youth League en dieciseisavos",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cuadro-youth-league-cruces-rivales-barcelona-madrid-equipos-clasificados-dieciseisavos-137387072", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/cd87e7c1-3277-4040-bce6-b8e89cf50a14_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137384437", "title":  "El Barça ya conoce a su rival en los dieciseisavos de la Youth League",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-enfrentara-maccabi-tel-aviv-137384437", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/319f0936-1d0a-4361-bb2e-4ef256c4447b_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137327319", "title":  "El Barça ya conoce a sus posibles rivales en dieciseisavos de la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/fase-liga-youth-league-equipos-clasificados-posibles-rivales-barca-fecha-sorteo-137327319", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/319f0936-1d0a-4361-bb2e-4ef256c4447b_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/319f0936-1d0a-4361-bb2e-4ef256c4447b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137281892", "title":  "El Barça se clasifica para la siguiente fase de la Youth League pese a perder contra el City",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/peligra-futuro-barca-youth-league-137281892", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c5e7e91a-13c9-44c2-9a29-3617ce59dfbb_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c5e7e91a-13c9-44c2-9a29-3617ce59dfbb_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137280668", "title":  "Barcelona - Manchester City, en directo hoy: partido de la Youth League, en vivo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barcelona-manchester-city-directo-hoy-137280668", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136434173", "title":  "Se confirma la cacicada: el juez único obliga al Barça Atlètic a jugar con solo 10 fichas de filial",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/confirma-cacicada-rfef-obliga-barca-136434173", "time":  "2026-11-14 13:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0fb2a8c9-4f51-407e-bf2f-1af9e873d884_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
-        {
-            "id":  "136421857", "title":  "Xavi Martín, exdirector de la Masia: \"Es lo que hace diferente al Barça y se debería explotar más. ¿Por qué no tenemos merchandising de La Masia en la botiga?\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/diferente-barca-deberia-explotar-merchandising-136421857", "time":  "2026-11-15 12:28",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ac878526-fb44-44bc-b79a-1e26a106537f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136385497", "title":  "Sorpresa mayúscula en el Barça: sin noticias de la suspensión",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sorpresa-mayuscula-barca-noticia-suspension-filial-136385497", "time":  "2026-11-12 19:13",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3071a42c-5d21-401a-9aba-6cdf7de9b369_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0fb2a8c9-4f51-407e-bf2f-1af9e873d884_16-9-discover-aspect-ratio_640w_0_x960y360.webp" }
     ]
 };
