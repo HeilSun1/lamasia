@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-11 09:20:29 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-11 08:06:45 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-11 09:20:29",
+    "updated":  "2026-12-11 08:06:45",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6748749", "title":  "世体：巴萨关注17岁青训左脚中卫马扬斯，望其未来升入一线队",
+            "url":  "https://www.dongqiudi.com/articles/6748749.html", "time":  "2026-12-11 15:43",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/59/33/280x210/crop/-/rBUBsmsbqUaAMbNlAAELbs8P31o969.jpg" },
         {
             "id":  "6741523", "title":  "球报：巴萨欧冠战曼城七人缺阵，贝尔纳尔回归",
             "url":  "https://www.dongqiudi.com/articles/6741523.html", "time":  "2026-12-08 21:26",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6667584", "title":  "每体：贝莱蒂迎国脚回归，巴萨竞技三名伤员有望复出",
             "url":  "https://www.dongqiudi.com/articles/6667584.html", "time":  "2026-11-19 07:05",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/00/E5/280x210/crop/-/rBXRn2r91J-AHMrNAAFSoMfDgwI230.jpg" },
-        {
-            "id":  "6666566", "title":  "【11月第2周 巴萨梯队战报】二队0-1赫罗纳B队",
-            "url":  "https://www.dongqiudi.com/articles/6666566.html", "time":  "2026-11-18 21:53",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/00/B3/280x210/crop/-/rBXRn2r9qzaASZCyABc_jHpbcgg069.png" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/00/E5/280x210/crop/-/rBXRn2r91J-AHMrNAAFSoMfDgwI230.jpg" }
     ]
 };

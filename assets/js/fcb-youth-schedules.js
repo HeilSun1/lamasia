@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-11 09:21；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-11 08:08；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-11 09:21:54",
+    "updated":  "2026-12-11 08:08:44",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -3725,9 +3725,9 @@ window.LAMASIA_SCHEDULES = {
                                           "comp":  "西青乙 G7",
                                           "compEn":  "Liga Nacional Grupo 7",
                                           "round":  "14",
-                                          "start":  "1799578800",
-                                          "date":  "2027-01-10",
-                                          "tbd":  true,
+                                          "start":  "1799505000",
+                                          "date":  "2027-01-09",
+                                          "tbd":  false,
                                           "home":  "Atletic Sant Just A",
                                           "away":  "FC Barcelona B",
                                           "homeId":  "15488",
