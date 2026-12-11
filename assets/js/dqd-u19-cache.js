@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-10 21:48 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-11 09:20 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-10 21:48:34",
+    "updated":  "2026-12-11 09:20:48",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -538,7 +538,7 @@ window.DQD_U19_CACHE = {
                         "nation":  "Spain",
                         "photo":  "https://img.sofascore.com/api/v1/player/2412372/image",
                         "age":  "16岁",
-                        "birthday":  "2010-01-09",
+                        "birthday":  "2010-01-08",
                         "foot":  "右脚",
                         "height":  "",
                         "value":  "",

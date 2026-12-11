@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-10 21:48:35 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-11 09:20:48 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-10 21:48:35",
+    "updated":  "2026-12-11 09:20:48",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6748208", "title":  "罗马诺：埃布里马-通卡拉谈亚马尔比较",
+            "url":  "https://www.dongqiudi.com/articles/6748208.html", "time":  "2026-12-11 09:03",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/EC/53/280x210/crop/-/rBUC6GsbS5aAZWnyAABzF-7g26I678.jpg" },
         {
             "id":  "6746089", "title":  "每体：巴萨7人随西班牙U17，出战世界杯半决赛",
             "url":  "https://www.dongqiudi.com/articles/6746089.html", "time":  "2026-12-10 14:24",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6182152", "title":  "每体：巴萨青训法里尼亚斯、通卡拉、戈伦新赛季将获机会",
             "url":  "https://www.dongqiudi.com/articles/6182152.html", "time":  "2026-08-16 16:15",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/10/280x210/crop/-/rBXRn2qBcY6AZfIXAAMJvK7M83I481.jpg" },
-        {
-            "id":  "6179292", "title":  "巴萨战巴塞尔大名单：亚马尔领衔，加维、佩德里缺席",
-            "url":  "https://www.dongqiudi.com/articles/6179292.html", "time":  "2026-08-16 00:23",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/09/CD/280x210/crop/-/rBXRDGqAkniATrDoAA18Vda6Dic175.png" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/10/280x210/crop/-/rBXRn2qBcY6AZfIXAAMJvK7M83I481.jpg" }
     ]
 };

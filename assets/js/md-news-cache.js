@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-10 17:51:51 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-11 09:22:00 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-10 17:51:51",
+    "updated":  "2026-12-11 09:22:00",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/internacional/20261210/1004261490/eric-cantona-lamine-yamal-convertir-mejor-jugador-historia.html", "title":  "Éric Cantona: \"Lamine Yamal se puede convertir en el mejor jugador de la historia\"",
+            "url":  "https://www.mundodeportivo.com/futbol/internacional/20261210/1004261490/eric-cantona-lamine-yamal-convertir-mejor-jugador-historia.html", "time":  "2026-12-11 01:13",
+            "tag":  "Leyenda del fútbol", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/10/6b1ade86b5444.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261348/barca-trabaja-blindar-ebrima-contempla-triunfar-azulgrana.html", "title":  "El Barça trabaja para blindar a Ebrima Tunkara, que solo contempla triunfar de azulgrana",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261348/barca-trabaja-blindar-ebrima-contempla-triunfar-azulgrana.html", "time":  "2026-12-10 19:00",
+            "tag":  "Promesa Culé", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/28/6b0adab74b919.r_d.360-177-16667.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261030/hansi-olmo-adeyemi.html", "title":  "Hansi, Olmo y Adeyemi",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261210/1004261030/hansi-olmo-adeyemi.html", "time":  "2026-12-10 13:20",
@@ -195,14 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/baloncesto/nba/20261103/1004246488/barca-merece-le-den-gracias-han-liado-crios-masia-ee-uu.html", "title":  "El Barça merece que le den las gracias: ¡la que han liado estos críos de La Masia en EE.UU.!",
             "url":  "https://www.mundodeportivo.com/baloncesto/nba/20261103/1004246488/barca-merece-le-den-gracias-han-liado-crios-masia-ee-uu.html", "time":  "2026-11-03 13:38",
-            "tag":  "Promesas del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/08/12/6a7beed7307d9.r_d.676-416-8869.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004245075/guillem-victor-decada-cule-sueno-cumplir.html", "title":  "Guillem Víctor, una década como culé y un sueño a punto de cumplirse",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004245075/guillem-victor-decada-cule-sueno-cumplir.html", "time":  "2026-10-30 23:45",
-            "tag":  "Confianza en La Masia", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/30/6ae4afe2e553b.r_d.995-543-6250.png" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004245041/flick-ve-farinas-titular-deja-aire-presencia-balde.html", "title":  "Flick ve a Fariñas de lateral y deja en el aire la presencia de Balde",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261030/1004245041/flick-ve-farinas-titular-deja-aire-presencia-balde.html", "time":  "2026-10-30 20:49",
-            "tag":  "Bajas en defensa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/09/02/6a97e67eeb876.r_d.1398-1011-4378.jpeg" }
+            "tag":  "Promesas del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/08/12/6a7beed7307d9.r_d.676-416-8869.jpeg" }
     ]
 };
