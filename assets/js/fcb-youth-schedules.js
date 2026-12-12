@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-12 08:18；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-12 21:03；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-12 08:18:52",
+    "updated":  "2026-12-12 21:03:13",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -1978,9 +1978,9 @@ window.LAMASIA_SCHEDULES = {
                                          "away":  "Mercantil A",
                                          "homeId":  "11113",
                                          "awayId":  "11207",
-                                         "hs":  "",
-                                         "as":  "",
-                                         "status":  "Not started",
+                                         "hs":  "3",
+                                         "as":  "0",
+                                         "status":  "Ended",
                                          "code":  "0",
                                          "isHome":  true,
                                          "venue":  "Ciutat Esportiva Joan Gamper"

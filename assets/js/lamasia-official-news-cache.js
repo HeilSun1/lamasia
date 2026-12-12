@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-12 08:17:17 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-12 21:03:17 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-12 08:17:17",
+    "updated":  "2026-12-12 21:03:17",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,6 +187,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4621778", "title":  "PREVIEW | Málaga v Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621778/preview-malaga-v-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/c0d35d57-406c-4dbb-9f2e-953050349ea8/WhatsApp-Image-2026-12-11-at-19.27.37.jpeg" },
+            {
                 "id":  "4622184", "title":  "22 man squad for trip to Málaga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622184/22-man-squad-for-trip-to-malaga", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/b0ef7274-1db3-4956-a21b-2bb314f36d6b/image00007.jpeg" },
@@ -275,10 +279,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619471/raphinha-reaches-100-goals-for-barca", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/abc0fbbc-0323-4105-81ca-4449a89b6843/DAG-079-_M1A3597.jpg" },
             {
-                "id":  "4618794", "title":  "The squad to face Celta",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/cc90787d-3660-48df-8ebd-0ed2438758ee/WhatsApp-Image-2026-12-04-at-13.58.17.jpeg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -286,6 +286,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4618794", "title":  "The squad to face Celta",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/cc90787d-3660-48df-8ebd-0ed2438758ee/WhatsApp-Image-2026-12-04-at-13.58.17.jpeg" },
             {
                 "id":  "4618752", "title":  "PREVIEW | Barça v Celta Vigo",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618752/preview-fc-barcelona-v-celta-vigo", "time":  "",
@@ -381,11 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4616697", "title":  "Recovery and focus on Atlético",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/e85a8571-1813-4a40-bc39-2f67236ad2e8/WhatsApp-Image-2026-11-30-at-12.37.35-4-.jpeg" },
-            {
-                "id":  "4616660", "title":  "Raphinha closing in on 100",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616660/raphinha-on-the-verge-of-100-goals-for-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/df3db8d3-4581-4e3d-a1a3-6c71862d465d/_MGA1009.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/e85a8571-1813-4a40-bc39-2f67236ad2e8/WhatsApp-Image-2026-11-30-at-12.37.35-4-.jpeg" }
         ]
     }
 };

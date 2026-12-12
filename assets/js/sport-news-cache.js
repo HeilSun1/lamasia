@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-12 08:17:18 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-12 21:03:52 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-12 08:17:18",
+    "updated":  "2026-12-12 21:03:52",
     "source":  "sport",
     "count":  50,
     "news":  [
@@ -11,7 +11,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137400662", "title":  "Raúl Expósito, el 'soldado' y 'animal competitivo' de La Masia que triunfa en el Mundial Sub-17",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/raul-exposito-soldado-animal-competitivo-137400662", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/41678081-a4c9-4e69-aea6-abaa16eba6a0_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/41678081-a4c9-4e69-aea6-abaa16eba6a0_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137387072", "title":  "Así queda el cuadro de la Youth League en dieciseisavos",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cuadro-youth-league-cruces-rivales-barcelona-madrid-equipos-clasificados-dieciseisavos-137387072", "time":  "",
