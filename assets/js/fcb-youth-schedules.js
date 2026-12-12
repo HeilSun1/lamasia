@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-12 09:43；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-12 08:18；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-12 09:43:11",
+    "updated":  "2026-12-12 08:18:52",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -846,8 +846,8 @@ window.LAMASIA_SCHEDULES = {
                                        "comp":  "加泰荣誉联赛 Cadete",
                                        "compEn":  "División de Honor Catalana Cadete",
                                        "round":  "13",
-                                       "start":  "1797786000",
-                                       "date":  "2026-12-20",
+                                       "start":  "1797690600",
+                                       "date":  "2026-12-19",
                                        "tbd":  false,
                                        "home":  "Sant Cugat A",
                                        "away":  "FC Barcelona A",
@@ -3706,8 +3706,8 @@ window.LAMASIA_SCHEDULES = {
                                           "comp":  "西青乙 G7",
                                           "compEn":  "Liga Nacional Grupo 7",
                                           "round":  "13",
-                                          "start":  "1797764400",
-                                          "date":  "2026-12-20",
+                                          "start":  "1797674400",
+                                          "date":  "2026-12-19",
                                           "tbd":  false,
                                           "home":  "FC Barcelona B",
                                           "away":  "Sabadell B",

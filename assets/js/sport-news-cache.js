@@ -1,17 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-12 09:43:16 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-12 08:17:18 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-12 09:43:16",
+    "updated":  "2026-12-12 08:17:18",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137408594", "title":  "La increíble historia del extremo zurdo del Málaga formado en La Masia: \"Un mini Lamine castigado por las lesiones\"",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/increible-historia-extremo-zurdo-malaga-137408594", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/49d12ce7-153c-4b5b-a362-2386d120ff09_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137400662", "title":  "Raúl Expósito, el 'soldado' y 'animal competitivo' de La Masia que triunfa en el Mundial Sub-17",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/raul-exposito-soldado-animal-competitivo-137400662", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/41678081-a4c9-4e69-aea6-abaa16eba6a0_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137387072", "title":  "Así queda el cuadro de la Youth League en dieciseisavos",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cuadro-youth-league-cruces-rivales-barcelona-madrid-equipos-clasificados-dieciseisavos-137387072", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/cd87e7c1-3277-4040-bce6-b8e89cf50a14_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/cd87e7c1-3277-4040-bce6-b8e89cf50a14_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137384437", "title":  "El Barça ya conoce a su rival en los dieciseisavos de la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-enfrentara-maccabi-tel-aviv-137384437", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/319f0936-1d0a-4361-bb2e-4ef256c4447b_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/319f0936-1d0a-4361-bb2e-4ef256c4447b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137327319", "title":  "El Barça ya conoce a sus posibles rivales en dieciseisavos de la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/fase-liga-youth-league-equipos-clasificados-posibles-rivales-barca-fecha-sorteo-137327319", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136390874", "title":  "\"La Masia no se hizo en dos días\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hugo-garcia-bayon-director-academia-136390874", "time":  "2026-11-14 16:41",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1a3e7c30-c3ec-4a14-b591-fa6c14660ac4_16-9-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136444130", "title":  "Barça Atlètic - Girona B en directo: el partido de la Segunda RFEF, hoy en vivo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-girona-b-directo-vivo-hoy-segunda-rfef-suspension-136444130", "time":  "2026-11-14 16:57",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e48181a8-e559-438b-b1c5-8e05dc35ccd0_16-9-aspect-ratio_640w_0_x541y151.webp" },
-        {
-            "id":  "136434173", "title":  "Se confirma la cacicada: el juez único obliga al Barça Atlètic a jugar con solo 10 fichas de filial",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/confirma-cacicada-rfef-obliga-barca-136434173", "time":  "2026-11-14 13:52",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0fb2a8c9-4f51-407e-bf2f-1af9e873d884_16-9-discover-aspect-ratio_640w_0_x960y360.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1a3e7c30-c3ec-4a14-b591-fa6c14660ac4_16-9-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
