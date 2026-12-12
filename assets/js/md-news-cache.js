@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-11 21:02:25 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-12 09:43:17 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-11 21:02:25",
+    "updated":  "2026-12-12 09:43:17",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261936/nomoko-tendra-alta-dias-intensifica-renovacion.html", "title":  "Nomoko tendrá el alta en días y se intensifica su renovación",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261936/nomoko-tendra-alta-dias-intensifica-renovacion.html", "time":  "2026-12-12 02:09",
+            "tag":  "Alta médica", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/10/27/68ff63468a35f.r_d.2638-1388-2711.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261741/aicha-camara-joven-talento-masia-ilusiona-barca.html", "title":  "Aïcha Camara, la joven talento de La Masia, celebra su 20º cumpleaños",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261741/aicha-camara-joven-talento-masia-ilusiona-barca.html", "time":  "2026-12-11 18:20",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248116/mentalidad-fermin.html", "title":  "Mentalidad Fermín",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261107/1004248116/mentalidad-fermin.html", "time":  "2026-11-07 13:30",
-            "tag":  "Jugador de elite", "img":  "" },
-        {
-            "id":  "https://www.mundodeportivo.com/baloncesto/nba/20261103/1004246509/kusturica-genio-precoz-barca-cobrar-lebron-james-ee-uu-17-anos.html", "title":  "Kusturica, de genio precoz en el Barça a cobrar más que LeBron James en EE.UU. con sólo 17 años",
-            "url":  "https://www.mundodeportivo.com/baloncesto/nba/20261103/1004246509/kusturica-genio-precoz-barca-cobrar-lebron-james-ee-uu-17-anos.html", "time":  "2026-11-03 15:37",
-            "tag":  "De promesa a estrella", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/03/6ae98eea763f3.jpeg" }
+            "tag":  "Jugador de elite", "img":  "" }
     ]
 };

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-11 21:00:54 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-12 09:41:45 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-11 21:00:54",
+    "updated":  "2026-12-12 09:41:45",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6749561", "title":  "巴萨客战马拉加大名单：拉菲尼亚、罗德里领衔",
+            "url":  "https://www.dongqiudi.com/articles/6749561.html", "time":  "2026-12-12 00:40",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/2C/47/280x210/crop/-/rBXRn2scJ1-AYZXLAAmtDOO8QH8852.png" },
         {
             "id":  "6748749", "title":  "世体：巴萨关注17岁青训左脚中卫马扬斯，望其未来升入一线队",
             "url":  "https://www.dongqiudi.com/articles/6748749.html", "time":  "2026-12-11 15:43",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6668225", "title":  "博扬：哈姆扎将成为世界最佳9号之一",
             "url":  "https://www.dongqiudi.com/articles/6668225.html", "time":  "2026-11-19 12:29",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/E4/25/280x210/crop/-/rBXRDGrq-jCAFK3bAAGg0f-KzUM724.jpg" },
-        {
-            "id":  "6667584", "title":  "每体：贝莱蒂迎国脚回归，巴萨竞技三名伤员有望复出",
-            "url":  "https://www.dongqiudi.com/articles/6667584.html", "time":  "2026-11-19 07:05",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/00/E5/280x210/crop/-/rBXRn2r91J-AHMrNAAFSoMfDgwI230.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/E4/25/280x210/crop/-/rBXRDGrq-jCAFK3bAAGg0f-KzUM724.jpg" }
     ]
 };
