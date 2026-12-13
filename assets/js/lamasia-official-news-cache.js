@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-12 21:03:17 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-13 09:44:23 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-12 21:03:17",
+    "updated":  "2026-12-13 09:44:23",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -187,6 +187,18 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4622835", "title":  "'We had to show we are a great team'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622835/hansi-flick-we-had-to-show-we-are-a-great-team", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/f96fe07a-4ee1-4e18-98df-355ebe20876c/_MGA6147.jpg" },
+            {
+                "id":  "4622836", "title":  "Fermín joins Raphinha and Lamine in making history",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622836/fermin-joins-raphinha-and-lamine-yamal-in-making-barca-history", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/688f5015-e220-4df5-bd02-b344a2a690e2/_MGA6229.jpg" },
+            {
+                "id":  "4622784", "title":  "Málaga 0-6 Barça: Six of the best",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/4766847a-a240-452c-b11c-fbf5a5f7a70d/_MGA9023.jpg" },
+            {
                 "id":  "4621778", "title":  "PREVIEW | Málaga v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621778/preview-malaga-v-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/c0d35d57-406c-4dbb-9f2e-953050349ea8/WhatsApp-Image-2026-12-11-at-19.27.37.jpeg" },
@@ -267,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619669/recovery-session-with-a-new-face", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/06/dd1976c1-6b75-4974-b82e-98164e121ffa/WhatsApp-Image-2026-12-06-at-13.20.54.jpeg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4619651", "title":  "Gavi always gives",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619651/gavi-always-gives", "time":  "",
                 "tag":  "", "img":  "" },
@@ -278,14 +298,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4619471", "title":  "Raphinha reaches 100 goals",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619471/raphinha-reaches-100-goals-for-barca", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/abc0fbbc-0323-4105-81ca-4449a89b6843/DAG-079-_M1A3597.jpg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4618794", "title":  "The squad to face Celta",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta", "time":  "",
@@ -373,19 +385,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4617215", "title":  "Frenkie de Jong injury news",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617215/frenkie-de-jong-injury-news", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/abc41279-387e-4793-a429-b93d5a781bb3/_MGA0748.jpg" },
-            {
-                "id":  "4615401", "title":  "December with three competitions in play",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4615401/december-with-three-competitions-in-play", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/27965304-cfbb-426e-8a7d-e669bec2a8f1/3200X2000-Calendar-1equip-DES-CAT.jpg" },
-            {
-                "id":  "4616677", "title":  "When and where to watch Barça v Atlético",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616677/when-and-where-to-watch-fc-barcelona-v-atletico-madrid", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4616697", "title":  "Recovery and focus on Atlético",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616697/recovery-and-focus-on-atletico", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/11/30/e85a8571-1813-4a40-bc39-2f67236ad2e8/WhatsApp-Image-2026-11-30-at-12.37.35-4-.jpeg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/abc41279-387e-4793-a429-b93d5a781bb3/_MGA0748.jpg" }
         ]
     }
 };

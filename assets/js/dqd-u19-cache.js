@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-12 21:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-13 09:43 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-12 21:01:24",
+    "updated":  "2026-12-13 09:43:24",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -599,6 +599,21 @@ window.DQD_U19_CACHE = {
                         "photo":  "https://img.sofascore.com/api/v1/player/2866762/image",
                         "age":  "16岁",
                         "birthday":  "2010-10-11",
+                        "foot":  "",
+                        "height":  "",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Víctor Lao",
+                        "id":  "2962185",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona U19",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2962185/image",
+                        "age":  "",
+                        "birthday":  "",
                         "foot":  "",
                         "height":  "",
                         "value":  "",

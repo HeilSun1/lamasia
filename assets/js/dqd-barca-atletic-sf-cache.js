@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-12 21:00 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-13 09:43 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-12 21:00:57",
+    "updated":  "2026-12-13 09:43:01",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -175,7 +175,7 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "pos":  "M",
                         "shirt":  "",
                         "team":  "Barcelona Atlètic",
-                        "nation":  "Israel",
+                        "nation":  "Spain",
                         "photo":  "https://img.sofascore.com/api/v1/player/1973312/image",
                         "age":  "17岁",
                         "birthday":  "2009-03-14",

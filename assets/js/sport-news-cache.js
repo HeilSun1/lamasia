@@ -1,13 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-12 21:03:52 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-13 09:44:27 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-12 21:03:52",
+    "updated":  "2026-12-13 09:44:27",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137412069", "title":  "El Barça Atlètic no quiere despegarse del coliderato ante un Reus en plena euforia copera",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-quiere-despegarse-coliderato-137412069", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b9e80344-5a50-4ad2-ace0-7f48551e817e_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137408594", "title":  "La increíble historia del extremo zurdo del Málaga formado en La Masia: \"Un mini Lamine castigado por las lesiones\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/increible-historia-extremo-zurdo-malaga-137408594", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/49d12ce7-153c-4b5b-a362-2386d120ff09_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/49d12ce7-153c-4b5b-a362-2386d120ff09_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137400662", "title":  "Raúl Expósito, el 'soldado' y 'animal competitivo' de La Masia que triunfa en el Mundial Sub-17",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/raul-exposito-soldado-animal-competitivo-137400662", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136447078", "title":  "La explicación del Juez Único que obligó al Barça Atlètic a jugar ante el Girona B",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/explicacion-juez-unico-obligo-barca-136447078", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5e8f021e-4457-422e-81b2-5a42f77b0c53_16-9-discover-aspect-ratio_640w_0_x640y284.webp" },
-        {
-            "id":  "136390874", "title":  "\"La Masia no se hizo en dos días\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hugo-garcia-bayon-director-academia-136390874", "time":  "2026-11-14 16:41",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1a3e7c30-c3ec-4a14-b591-fa6c14660ac4_16-9-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5e8f021e-4457-422e-81b2-5a42f77b0c53_16-9-discover-aspect-ratio_640w_0_x640y284.webp" }
     ]
 };
