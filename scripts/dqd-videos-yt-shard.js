@@ -2,7 +2,7 @@
    运行器 → 本机的中间产物，不要在任何 HTML 中引用。 */
 window.DQD_VIDEOS_YT_SHARD = {
     "version":  1,
-    "updated":  "2026-12-12 21:04:46",
+    "updated":  "2026-12-13 06:32:38",
     "probeOk":  true,
     "searched":  [
 
