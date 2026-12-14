@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-14 12:50 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-14 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-14 12:50:55",
+    "updated":  "2026-12-14 21:01:31",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -395,21 +395,6 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Nico Marcipar",
-                        "id":  "2076881",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona U19",
-                        "nation":  "Argentina",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2076881/image",
-                        "age":  "18岁",
-                        "birthday":  "2008-02-13",
-                        "foot":  "左脚",
-                        "height":  "183",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Raúl Expósito",
                         "id":  "2607840",
                         "pos":  "D",
@@ -421,6 +406,21 @@ window.DQD_U19_CACHE = {
                         "birthday":  "2009-04-26",
                         "foot":  "右脚",
                         "height":  "174",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Nico Marcipar",
+                        "id":  "2076881",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona U19",
+                        "nation":  "Argentina",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2076881/image",
+                        "age":  "18岁",
+                        "birthday":  "2008-02-13",
+                        "foot":  "左脚",
+                        "height":  "183",
                         "value":  "",
                         "injury":  null
                     },

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-14 12:50 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-14 21:01 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-14 12:50:18",
+    "updated":  "2026-12-14 21:01:05",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -445,21 +445,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Alexander Walton",
-                        "id":  "1939135",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "England",
-                        "photo":  "https://img.sofascore.com/api/v1/player/1939135/image",
-                        "age":  "20岁",
-                        "birthday":  "2006-04-12",
-                        "foot":  "左脚",
-                        "height":  "179",
-                        "value":  "3万",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Sergi Mayans",
                         "id":  "2128115",
                         "pos":  "D",
@@ -472,6 +457,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "左脚",
                         "height":  "188",
                         "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Alexander Walton",
+                        "id":  "1939135",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "England",
+                        "photo":  "https://img.sofascore.com/api/v1/player/1939135/image",
+                        "age":  "20岁",
+                        "birthday":  "2006-04-12",
+                        "foot":  "左脚",
+                        "height":  "179",
+                        "value":  "3万",
                         "injury":  null
                     },
                     {
