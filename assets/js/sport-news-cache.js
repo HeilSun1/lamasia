@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-14 12:52:09 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-14 06:33:30 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-14 12:52:09",
+    "updated":  "2026-12-14 06:33:30",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137451215", "title":  "Youssef Khanfri, el diablito de La Masia con un don para regatear",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/youssef-khanfri-diablito-masia-don-137451215", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8d07049b-4523-4bca-8837-384baee8a69c_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137449578", "title":  "Ni la derrota ni la roja en la final del Mundial borran lo que Pesquer promete: otro Jordi que apunta a gran lateral izquierdo del Barça",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/derrota-roja-final-mundial-borran-137449578", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136535420", "title":  "Triple comunicado médico del Barça Atlètic: Ávila, Diarra y Onstein, baja hasta 2027",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/lesiones-dani-avila-ibrahim-diarra-136535420", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9c3127da-544b-4067-9732-9cbf341252a0_16-9-discover-aspect-ratio_640w_1532281.webp" },
-        {
-            "id":  "136503899", "title":  "Impacto Destiny: el gran proyecto de '9' de La Masia marca un hat-trick al Espanyol y ya suma 16 goles en Liga",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/impacto-destiny-gran-proyecto-9-136503899", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6614c604-765b-4af1-8bfe-e27f533296d1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9c3127da-544b-4067-9732-9cbf341252a0_16-9-discover-aspect-ratio_640w_1532281.webp" }
     ]
 };
