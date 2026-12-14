@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-13 21:02；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-14 12:52；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-13 21:02:40",
+    "updated":  "2026-12-14 12:52:00",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -281,9 +281,9 @@ window.LAMASIA_SCHEDULES = {
                                           "away":  "FC Barcelona",
                                           "homeId":  "8827",
                                           "awayId":  "8470",
-                                          "hs":  "",
-                                          "as":  "",
-                                          "status":  "Not started",
+                                          "hs":  "3",
+                                          "as":  "4",
+                                          "status":  "Ended",
                                           "code":  "0",
                                           "isHome":  false,
                                           "venue":  "Municipal de Vilablareix"
@@ -3122,9 +3122,9 @@ window.LAMASIA_SCHEDULES = {
                                            "away":  "Espluguenc A",
                                            "homeId":  "11115",
                                            "awayId":  "14632",
-                                           "hs":  "",
-                                           "as":  "",
-                                           "status":  "Not started",
+                                           "hs":  "12",
+                                           "as":  "0",
+                                           "status":  "Ended",
                                            "code":  "0",
                                            "isHome":  true,
                                            "venue":  "Ciutat Esportiva Joan Gamper"

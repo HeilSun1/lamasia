@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-13 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-14 12:49 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-13 21:00:27",
+    "updated":  "2026-12-14 12:49:36",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -822,19 +822,19 @@ window.DQD_BARCA_ATLETIC = {
                                       "team_B_name":  "雷乌斯",
                                       "team_A_logo":  "https://sd.qunliao.info/fastdfs7/M00/66/E2/rBUBsmYmBYWAHCF1AABF6P632AI376.png",
                                       "team_B_logo":  "https://sd.qunliao.info/fastdfs7/M00/05/FE/rBUBsmUTiKiAOltAAAAxhVQJPCQ966.png",
-                                      "fs_A":  "",
-                                      "fs_B":  "",
+                                      "fs_A":  "2",
+                                      "fs_B":  "2",
                                       "ps_A":  "",
                                       "ps_B":  "",
                                       "start_play":  "2026-12-13 17:00:00",
                                       "suretime":  "1",
-                                      "status":  "Fixture",
-                                      "playing_time":  "",
+                                      "status":  "Played",
+                                      "playing_time":  "90",
                                       "scheme":  "dongqiudi:///game/54500749",
                                       "round_name":  "",
-                                      "minute":  "",
-                                      "minute_extra":  "",
-                                      "score_color":  "",
+                                      "minute":  "90",
+                                      "minute_extra":  "5",
+                                      "score_color":  "#49c867",
                                       "match_title":  "西协乙 2组"
                                   },
                                   {
@@ -1698,7 +1698,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "23",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "10"
+                                                                                        "出场":  "11"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -1731,7 +1731,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "7",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "10"
+                                                                                        "出场":  "11"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -1797,7 +1797,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "17",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "3"
+                                                                                        "出场":  "4"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -2118,7 +2118,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "2",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "12"
+                                                                                        "出场":  "13"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -2134,6 +2134,39 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "type":  "defender",
                                                                   "weekly_salary":  "",
                                                                   "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/EC/96/rBUBsmeQnM-AcAOoAAAad728nwc867.jpg"
+                                                              },
+                                                              {
+                                                                  "age":  "19岁",
+                                                                  "captain_logo":  "",
+                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
+                                                                  "nationality_name":  "西班牙",
+                                                                  "other_logo":  [
+
+                                                                                 ],
+                                                                  "person_en_name":  "Guillem Víctor",
+                                                                  "person_id":  "50991083",
+                                                                  "person_logo":  "assets/img/players/dqd/50991083.jpg",
+                                                                  "person_name":  "吉列姆-维克托",
+                                                                  "scheme":  "dongqiudi:///player/50991083",
+                                                                  "shirtnumber":  "21",
+                                                                  "statistic":  [
+                                                                                    {
+                                                                                        "出场":  "11"
+                                                                                    },
+                                                                                    {
+                                                                                        "进球":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "助攻":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "身价(欧)":  "50万"
+                                                                                    }
+                                                                                ],
+                                                                  "transfer_data":  null,
+                                                                  "type":  "defender",
+                                                                  "weekly_salary":  "",
+                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/E5/5A/rBUC6GlBNC2AZhceAAAc4VQE8yM661.jpg"
                                                               },
                                                               {
                                                                   "age":  "19岁",
@@ -2167,39 +2200,6 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "type":  "defender",
                                                                   "weekly_salary":  "",
                                                                   "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/E4/9E/rBUC6GkuxPaAGtzcAAAZKCl7RFU105.jpg"
-                                                              },
-                                                              {
-                                                                  "age":  "19岁",
-                                                                  "captain_logo":  "",
-                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
-                                                                  "nationality_name":  "西班牙",
-                                                                  "other_logo":  [
-
-                                                                                 ],
-                                                                  "person_en_name":  "Guillem Víctor",
-                                                                  "person_id":  "50991083",
-                                                                  "person_logo":  "assets/img/players/dqd/50991083.jpg",
-                                                                  "person_name":  "吉列姆-维克托",
-                                                                  "scheme":  "dongqiudi:///player/50991083",
-                                                                  "shirtnumber":  "21",
-                                                                  "statistic":  [
-                                                                                    {
-                                                                                        "出场":  "10"
-                                                                                    },
-                                                                                    {
-                                                                                        "进球":  "0"
-                                                                                    },
-                                                                                    {
-                                                                                        "助攻":  "0"
-                                                                                    },
-                                                                                    {
-                                                                                        "身价(欧)":  "50万"
-                                                                                    }
-                                                                                ],
-                                                                  "transfer_data":  null,
-                                                                  "type":  "defender",
-                                                                  "weekly_salary":  "",
-                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/E5/5A/rBUC6GlBNC2AZhceAAAc4VQE8yM661.jpg"
                                                               },
                                                               {
                                                                   "age":  "18岁",
@@ -2283,7 +2283,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "3",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "1"
+                                                                                        "出场":  "2"
                                                                                     },
                                                                                     {
                                                                                         "进球":  "0"
@@ -2427,13 +2427,13 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "shirtnumber":  "25",
                                                                   "statistic":  [
                                                                                     {
-                                                                                        "出场":  "12"
+                                                                                        "出场":  "13"
                                                                                     },
                                                                                     {
-                                                                                        "扑救":  "25"
+                                                                                        "扑救":  "29"
                                                                                     },
                                                                                     {
-                                                                                        "解围":  "17"
+                                                                                        "解围":  "20"
                                                                                     },
                                                                                     {
                                                                                         "身价(欧)":  "10万"

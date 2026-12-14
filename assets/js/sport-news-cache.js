@@ -1,13 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-13 21:03:12 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-14 12:52:09 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-13 21:03:12",
+    "updated":  "2026-12-14 12:52:09",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137449578", "title":  "Ni la derrota ni la roja en la final del Mundial borran lo que Pesquer promete: otro Jordi que apunta a gran lateral izquierdo del Barça",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/derrota-roja-final-mundial-borran-137449578", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/79fab517-1bb3-47c7-accc-2f504d0d8323_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137449926", "title":  "El Barça Atlètic rescata un punto de carácter ante el Reus",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-rescata-punto-caracter-137449926", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/34ff50d4-6bcc-44a5-8684-2fa6edd487e6_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
+            "id":  "137444089", "title":  "Samu Borniquel sella en Girona otra remontada épica del Juvenil A del Barça",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/samu-borniquel-sella-girona-remontada-137444089", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9e798620-d7b5-4a92-8f29-9513545f6fda_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
             "id":  "137412069", "title":  "El Barça Atlètic no quiere despegarse del coliderato ante un Reus en plena euforia copera",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-quiere-despegarse-coliderato-137412069", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b9e80344-5a50-4ad2-ace0-7f48551e817e_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b9e80344-5a50-4ad2-ace0-7f48551e817e_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137408594", "title":  "La increíble historia del extremo zurdo del Málaga formado en La Masia: \"Un mini Lamine castigado por las lesiones\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/increible-historia-extremo-zurdo-malaga-137408594", "time":  "",
@@ -191,18 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136503899", "title":  "Impacto Destiny: el gran proyecto de '9' de La Masia marca un hat-trick al Espanyol y ya suma 16 goles en Liga",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/impacto-destiny-gran-proyecto-9-136503899", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6614c604-765b-4af1-8bfe-e27f533296d1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136448657", "title":  "Rajada monumental de Belletti",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/belletti-estalla-derrota-barca-atletic-136448657", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0fb2a8c9-4f51-407e-bf2f-1af9e873d884_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
-        {
-            "id":  "136446586", "title":  "El Barça Atlètic se viene abajo: ¡le obligan a jugar y pierde a tres futbolistas!",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-viene-abajo-le-136446586", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b8a08f33-bf24-483c-b12c-68317f26fc0d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136447078", "title":  "La explicación del Juez Único que obligó al Barça Atlètic a jugar ante el Girona B",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/explicacion-juez-unico-obligo-barca-136447078", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5e8f021e-4457-422e-81b2-5a42f77b0c53_16-9-discover-aspect-ratio_640w_0_x640y284.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6614c604-765b-4af1-8bfe-e27f533296d1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

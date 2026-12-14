@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-13 21:01:23 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-14 12:50:56 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-13 21:01:23",
+    "updated":  "2026-12-14 12:50:56",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6755205", "title":  "西班牙U17世界杯决赛首发阵中，有5人出自巴萨梯队",
+            "url":  "https://www.dongqiudi.com/articles/6755205.html", "time":  "2026-12-14 00:26",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/30/C3/280x210/crop/-/rBXRn2sexbOACUODAAIZ8brut58933.jpg" },
         {
             "id":  "6748208", "title":  "罗马诺：埃布里马-通卡拉谈亚马尔比较",
             "url":  "https://www.dongqiudi.com/articles/6748208.html", "time":  "2026-12-11 09:03",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6182086", "title":  "每体：巴萨公布友谊赛对阵巴塞尔大名单，亚马尔等人回归",
             "url":  "https://www.dongqiudi.com/articles/6182086.html", "time":  "2026-08-16 16:40",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/29/280x210/crop/-/rBXRDGqBdruAbdA1AACaUoN84Bo173.jpg" },
-        {
-            "id":  "6182152", "title":  "每体：巴萨青训法里尼亚斯、通卡拉、戈伦新赛季将获机会",
-            "url":  "https://www.dongqiudi.com/articles/6182152.html", "time":  "2026-08-16 16:15",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/10/280x210/crop/-/rBXRn2qBcY6AZfIXAAMJvK7M83I481.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/29/280x210/crop/-/rBXRDGqBdruAbdA1AACaUoN84Bo173.jpg" }
     ]
 };

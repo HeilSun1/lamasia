@@ -1,17 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-13 21:03:14 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-14 12:52:10 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-13 21:03:14",
+    "updated":  "2026-12-14 12:52:10",
     "source":  "md",
     "count":  50,
     "news":  [
         {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262622/generacion-tunkara-tendra-oportunidades.html", "title":  "La 'generación Tunkara' tendrá más oportunidades",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262622/generacion-tunkara-tendra-oportunidades.html", "time":  "2026-12-14 02:22",
+            "tag":  "Desafíos juveniles", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/13/6b1edfdbf3ff3.jpeg" },
+        {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262370/ferminho.html", "title":  "Ferminho",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261213/1004262370/ferminho.html", "time":  "2026-12-13 14:00",
             "tag":  "Futbolista excepcional", "img":  "" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261936/nomoko-tendra-alta-dias-intensifica-renovacion.html", "title":  "Nomoko tendrá el alta en días y se intensifica su renovación",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261936/nomoko-tendra-alta-dias-intensifica-renovacion.html", "time":  "2026-12-12 02:09",
-            "tag":  "Alta médica", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/10/27/68ff63468a35f.r_d.2638-1388-2711.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261741/aicha-camara-joven-talento-masia-ilusiona-barca.html", "title":  "Aïcha Camara, la joven talento de La Masia, celebra su 20º cumpleaños",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261211/1004261741/aicha-camara-joven-talento-masia-ilusiona-barca.html", "time":  "2026-12-11 18:20",

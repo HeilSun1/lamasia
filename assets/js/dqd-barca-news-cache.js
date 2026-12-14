@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-13 21:00:56 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-14 12:50:18 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-13 21:00:56",
+    "updated":  "2026-12-14 12:50:18",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6755205", "title":  "西班牙U17世界杯决赛首发阵中，有5人出自巴萨梯队",
+            "url":  "https://www.dongqiudi.com/articles/6755205.html", "time":  "2026-12-14 00:26",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/30/C3/280x210/crop/-/rBXRn2sexbOACUODAAIZ8brut58933.jpg" },
         {
             "id":  "6749561", "title":  "巴萨客战马拉加大名单：拉菲尼亚、罗德里领衔",
             "url":  "https://www.dongqiudi.com/articles/6749561.html", "time":  "2026-12-12 00:40",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6669500", "title":  "每体：弗里克非常关注通卡拉，已让他了解顶级联赛的运作方式",
             "url":  "https://www.dongqiudi.com/articles/6669500.html", "time":  "2026-11-19 22:55",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/8A/280x210/crop/-/rBXRn2r-1gqAXJr7AAD3SC1VQR0281.jpg" },
-        {
-            "id":  "6668225", "title":  "博扬：哈姆扎将成为世界最佳9号之一",
-            "url":  "https://www.dongqiudi.com/articles/6668225.html", "time":  "2026-11-19 12:29",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/E4/25/280x210/crop/-/rBXRDGrq-jCAFK3bAAGg0f-KzUM724.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/8A/280x210/crop/-/rBXRn2r-1gqAXJr7AAD3SC1VQR0281.jpg" }
     ]
 };

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-13 21:02:44 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-14 12:52:03 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-13 21:02:44",
+    "updated":  "2026-12-14 12:52:03",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
+            {
+                "id":  "4623133", "title":  "Barça Atlètic 2-2 Reus FC Reddis: Draw at home",
+                "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4623133/barca-atletic-2-2-reus-fc-reddis-draw-at-home", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/13/8289faf6-8d70-4a99-9865-0dc6682b45c3/BARC-A-ATLETIC_REUS-49.jpg" },
             {
                 "id":  "4619357", "title":  "Defeat in Zaragoza (2-1)",
                 "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4619357/cd-ebro-2-1-barca-atletic-defeat-in-zaragoza", "time":  "",
