@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-15 09:02 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-15 21:02 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-12-15 09:02:10",
+    "updated":  "2026-12-15 21:02:47",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
@@ -375,6 +375,21 @@ window.DQD_U16_CACHE = {
                         "injury":  null
                     },
                     {
+                        "name":  "Dragos Bivol",
+                        "id":  "2864210",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "Barcelona U16",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2864210/image",
+                        "age":  "15岁",
+                        "birthday":  "2011-01-01",
+                        "foot":  "",
+                        "height":  "",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
                         "name":  "Iker Nsang",
                         "id":  "2864256",
                         "pos":  "M",
@@ -400,21 +415,6 @@ window.DQD_U16_CACHE = {
                         "age":  "15岁",
                         "birthday":  "2011-01-01",
                         "foot":  "左脚",
-                        "height":  "",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
-                        "name":  "Dragos Bivol",
-                        "id":  "2864210",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "Barcelona U16",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2864210/image",
-                        "age":  "15岁",
-                        "birthday":  "2011-01-01",
-                        "foot":  "",
                         "height":  "",
                         "value":  "",
                         "injury":  null

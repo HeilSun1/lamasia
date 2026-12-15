@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-15 09:00 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-15 21:01 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-15 09:00:58",
+    "updated":  "2026-12-15 21:01:10",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -430,21 +430,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Javi Castro",
-                        "id":  "2679424",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2679424/image",
-                        "age":  "19岁",
-                        "birthday":  "2007-09-21",
-                        "foot":  "双脚",
-                        "height":  "196",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Sergi Mayans",
                         "id":  "2128115",
                         "pos":  "D",
@@ -456,6 +441,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "birthday":  "2009-01-30",
                         "foot":  "左脚",
                         "height":  "188",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Javi Castro",
+                        "id":  "2679424",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2679424/image",
+                        "age":  "19岁",
+                        "birthday":  "2007-09-21",
+                        "foot":  "双脚",
+                        "height":  "196",
                         "value":  "",
                         "injury":  null
                     },

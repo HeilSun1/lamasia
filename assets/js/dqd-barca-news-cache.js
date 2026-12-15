@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-15 12:48:39 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-15 21:01:11 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-15 12:48:39",
+    "updated":  "2026-12-15 21:01:11",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
