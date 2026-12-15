@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-15 09:02:24 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-15 12:49:02 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-15 09:02:24",
+    "updated":  "2026-12-15 12:49:02",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,6 +191,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4623103", "title":  "When and where to watch Zaragoza v Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4623446", "title":  "PREVIEW | Zaragoza v Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623446/preview-real-zaragoza-v-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4623578", "title":  "'Zaragoza are full of confidence'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623578/hansi-flick-zaragoza-are-full-of-confidence-and-its-going-to-be-a-tough-game", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/d4caa70b-bea2-436e-8b4a-957a9306b0e1/_MGA7037.jpg" },
@@ -271,6 +279,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620134/squad-to-face-manchester-city", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/0fc15825-b033-44be-8431-c8dbead19dce/_MGA3998_1.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4620062", "title":  "PREVIEW | Barça v Man City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620062/preview-fc-barcelona-v-manchester-city", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/b6044509-9723-4d88-9abc-89848ab6bae3/photo_5816869651919607145_w.jpg" },
@@ -282,14 +298,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4620178", "title":  "'City are a great team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620178/hansi-flick-defines-manchester-city-as-a-great-team", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/0f85d528-b667-4c9c-9614-f4cb00ba61c3/_MGA4443.jpg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4620148", "title":  "All set for visit of Manchester City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620148/all-set-for-visit-of-manchester-city", "time":  "",
@@ -381,15 +389,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4617336", "title":  "The squad for the Atlético Madrid match",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617336/the-squad-for-the-atletico-madrid-match", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/b27d17b5-8010-463d-bc51-b3d0d14d116b/WhatsApp-Image-2026-12-01-at-12.50.46-2-.jpeg" },
-            {
-                "id":  "4617145", "title":  "The win in the Metropolitano, best moment from November",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4617145/the-win-in-the-metropolitano-best-moment-from-november", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/d993a39c-b05a-4506-b870-4b7707bbc859/_MGA8644.jpg" },
-            {
-                "id":  "4616648", "title":  "PREVIEW | Barça v Atlético",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4616648/preview-fc-barcelona-v-atletico-madrid", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/01/b27d17b5-8010-463d-bc51-b3d0d14d116b/WhatsApp-Image-2026-12-01-at-12.50.46-2-.jpeg" }
         ]
     }
 };

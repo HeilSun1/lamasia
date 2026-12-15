@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-15 09:00:59 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-15 12:48:39 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-15 09:00:59",
+    "updated":  "2026-12-15 12:48:39",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6757668", "title":  "马卡报评U17世界杯最佳阵容：意大利三将入选",
+            "url":  "https://www.dongqiudi.com/articles/6757668.html", "time":  "2026-12-15 00:52",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5B/0D/280x210/crop/-/rBUBsmsgHtOAFDvUAAhv4Cw4kfc672.jpg" },
         {
             "id":  "6755205", "title":  "西班牙U17世界杯决赛首发阵中，有5人出自巴萨梯队",
             "url":  "https://www.dongqiudi.com/articles/6755205.html", "time":  "2026-12-14 00:26",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6668159", "title":  "西班牙U17大名单盘点：4名西乙球员，3人身价超500万欧",
             "url":  "https://www.dongqiudi.com/articles/6668159.html", "time":  "2026-11-20 00:59",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/03/280x210/crop/-/rBXRDGr-b1qAEykIAAuOUEUH-os564.png" },
-        {
-            "id":  "6669500", "title":  "每体：弗里克非常关注通卡拉，已让他了解顶级联赛的运作方式",
-            "url":  "https://www.dongqiudi.com/articles/6669500.html", "time":  "2026-11-19 22:55",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/8A/280x210/crop/-/rBXRn2r-1gqAXJr7AAD3SC1VQR0281.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/03/280x210/crop/-/rBXRDGr-b1qAEykIAAuOUEUH-os564.png" }
     ]
 };
