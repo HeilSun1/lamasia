@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-14 21:02:48 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-15 09:02:24 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-14 21:02:48",
+    "updated":  "2026-12-15 09:02:24",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,7 +191,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
-                "id":  "4623578", "title":  "Hansi Flick: 'Zaragoza are full of confidence'",
+                "id":  "4623578", "title":  "'Zaragoza are full of confidence'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623578/hansi-flick-zaragoza-are-full-of-confidence-and-its-going-to-be-a-tough-game", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/d4caa70b-bea2-436e-8b4a-957a9306b0e1/_MGA7037.jpg" },
             {

@@ -1,17 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-14 21:03:03 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-15 09:02:28 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-14 21:03:03",
+    "updated":  "2026-12-15 09:02:28",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
-            "id":  "137451215", "title":  "Youssef Khanfri, el diablito de La Masia con un don para regatear",
+            "id":  "137477550", "title":  "La selección de Baréin apuesta por un técnico clave en la carrera de Xavi Espart",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/seleccion-barein-apuesta-tecnico-clave-137477550", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/048dcdc7-dcdc-4336-a854-0bb1a994f45a_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137451215", "title":  "Youssef Khanfri, el diablito regateador que se le escapó al Real Madrid, ya deslumbra en La Masia",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/youssef-khanfri-diablito-masia-don-137451215", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8d07049b-4523-4bca-8837-384baee8a69c_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137449578", "title":  "Ni la derrota ni la roja en la final del Mundial borran lo que Pesquer promete: otro Jordi que apunta a gran lateral izquierdo del Barça",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/derrota-roja-final-mundial-borran-137449578", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/79fab517-1bb3-47c7-accc-2f504d0d8323_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/79fab517-1bb3-47c7-accc-2f504d0d8323_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137449926", "title":  "El Barça Atlètic rescata un punto de carácter ante el Reus",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-rescata-punto-caracter-137449926", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136549178", "title":  "El Barça se mueve para renovar al extremo más diferencial de La Masia: \"Es un animal y técnicamente muy bueno\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-mueve-renovar-extremo-diferencial-136549178", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/14c9b7d9-448b-4e54-b20c-ac17a8c2d410_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136535420", "title":  "Triple comunicado médico del Barça Atlètic: Ávila, Diarra y Onstein, baja hasta 2027",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/lesiones-dani-avila-ibrahim-diarra-136535420", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9c3127da-544b-4067-9732-9cbf341252a0_16-9-discover-aspect-ratio_640w_1532281.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/14c9b7d9-448b-4e54-b20c-ac17a8c2d410_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

@@ -247,6 +247,7 @@ window.NEWS_ZH = {
   "La Masia forja talento y amistades": "拉玛西亚 培养人才，缔结友谊",
   "La pasión por el Barça cabe en una moneda: así es la colección que todo buen culé querrá tener en casa": "对巴萨的热情尽在一枚硬币中：这就是每个忠实的巴萨球迷都想在家中拥有的系列产品",
   "La pregunta de L\u0027Equipe: ¿Tunkara, el nuevo Lamine Yamal?": "《队报》的提问：通卡拉是下一个亚马尔吗？",
+  "La selección de Baréin apuesta por un técnico clave en la carrera de Xavi Espart": "巴林国家队聘请哈维·埃尔南德斯执教",
   "La vuelta de Tunkara, golpe de efecto para Belletti": "通卡拉的回归，对贝莱蒂来说是一个惊喜。",
   "Lamine , Cubarsí and Rodri in FIFPRO World XI": "拉明、库巴尔西和罗德里入选 FIFPRO 世界最佳阵容",
   "Lamine Yamal availability news": "拉明·亚马尔（Lamine Yamal）出场情况最新消息",
@@ -402,5 +403,7 @@ window.NEWS_ZH = {
   "Xavi Espart: Nací siendo culé, quiero ayudar al Barça a hacer más grande su historia": "哈维·埃尔南德斯：我生来就是巴萨人，我想帮助巴萨谱写更辉煌的历史。",
   "Xavi Martín, exdirector de la Masia: \"Es lo que hace diferente al Barça y se debería explotar más. ¿Por qué no tenemos merchandising de La Masia en la botiga?\"": "拉玛西亚前总监哈维·马丁 (Xavi Martín) 表示：“这就是巴萨与众不同的地方，应该更多地加以利用。为什么我们的商店里没有拉玛西亚的周边产品？”",
   "Youssef Khanfri, el diablito de La Masia con un don para regatear": "尤素福·汗夫里（Youssef Khanfri），来自拉玛西亚的小魔鬼，拥有过人的盘带天赋",
+  "Youssef Khanfri, el diablito regateador que se le escapó al Real Madrid, ya deslumbra en La Masia": "尤素夫·汉弗里（Youssef Khanfri），这位曾从皇家马德里手中溜走的 dribbler，已经在拉玛西亚大放异彩。",
+  "\u0027Zaragoza are full of confidence\u0027": "“萨拉戈萨充满信心”",
   "Zaragoza in Copa del Rey": "国王杯的萨拉戈萨"
 };
