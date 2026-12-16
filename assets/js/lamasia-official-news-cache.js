@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-16 21:03:16 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-16 23:08:42 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-16 21:03:16",
+    "updated":  "2026-12-16 23:08:42",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -197,7 +197,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4624690", "title":  "João Cancelo and his three assist record",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624690/joao-cancelo-and-his-three-assist-record", "time":  "",
-                "tag":  "", "img":  "" },
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/82f1e737-3649-4236-856d-46d1b9243318/_MGA7736.jpg" },
             {
                 "id":  "4624502", "title":  "Hansi Flick: 'The team did really well'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624502/hansi-flick-the-team-did-really-well", "time":  "",

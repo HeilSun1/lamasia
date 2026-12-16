@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-16 21:03:28 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-16 23:08:43 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-16 21:03:28",
+    "updated":  "2026-12-16 23:08:43",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137567623", "title":  "Ïu Martínez regresa al Juvenil A con un gran doblete y una goleada estelar",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-regresa-juvenil-gran-137567623", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccf91a2f-2d49-4f76-9a72-5c59cec4effe_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137488888", "title":  "Del Zaragoza a La Masia: las 4 grandes joyas del Barça que llegaron del conjunto aragonés",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/zaragoza-masia-4-grandes-joyas-137488888", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136593390", "title":  "Un combinado experimental del Barça cae en la Copa Catalunya contra el Can Vidalet",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/combinado-experimental-barca-cae-copa-136593390", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/246b69bc-63a2-4b1a-829b-56afd2260b2b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136590746", "title":  "Can Vidalet-Barça Atlètic: Directo Copa Catalunya",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/can-vidalet-barca-atletic-directo-136590746", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/db8c6b0a-cc43-4696-9c4f-603a5b92a512_16-9-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/246b69bc-63a2-4b1a-829b-56afd2260b2b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
