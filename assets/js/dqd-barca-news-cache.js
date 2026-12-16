@@ -1,9 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-15 21:01:11 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-16 09:00:53 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-15 21:01:11",
+    "updated":  "2026-12-16 09:00:53",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6759991", "title":  "国王杯替补登场，17岁小将奥里安-格伦上演巴萨一线队首秀",
+            "url":  "https://www.dongqiudi.com/articles/6759991.html", "time":  "2026-12-16 05:16",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/EE/CD/280x210/crop/-/rBUC6Gshq3CAOgHGAFxEUcd50Ug137.gif" },
+        {
+            "id":  "6759850", "title":  "前皇马主帅：埃尔南德斯和布斯克茨是西班牙历史最佳中场",
+            "url":  "https://www.dongqiudi.com/articles/6759850.html", "time":  "2026-12-16 03:36",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5B/89/280x210/crop/-/rBUBsmshlruAFN9nAAHhoCCWNWg937.jpg" },
+        {
+            "id":  "6759468", "title":  "吉列姆-维克托左内收肌轻微撕裂，预计缺阵约两周",
+            "url":  "https://www.dongqiudi.com/articles/6759468.html", "time":  "2026-12-15 23:23",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5B/77/280x210/crop/-/rBUBsmshWzeAOut0AAEUExU00Hg145.jpg" },
         {
             "id":  "6757668", "title":  "马卡报评U17世界杯最佳阵容：意大利三将入选",
             "url":  "https://www.dongqiudi.com/articles/6757668.html", "time":  "2026-12-15 00:52",
@@ -191,18 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6671427", "title":  "西班牙U17全队4人德转身价过百万欧，小将多明戈斯估值达800万欧",
             "url":  "https://www.dongqiudi.com/articles/6671427.html", "time":  "2026-11-20 14:49",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/04/29/280x210/crop/-/rBXRn2r_7ViAKSE_AAHLjgf5c1U624.jpg" },
-        {
-            "id":  "6670749", "title":  "李家润：时隔21年重返世界杯舞台很自豪，面对西班牙不会胆怯",
-            "url":  "https://www.dongqiudi.com/articles/6670749.html", "time":  "2026-11-20 10:26",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/03/CC/280x210/crop/-/rBXRn2r_rTyAT8kWAAERdIMxqn8328.jpg" },
-        {
-            "id":  "6670351", "title":  "雅各-法尔克回忆离开巴萨青训：瓜帅认为我没能力为B队踢球",
-            "url":  "https://www.dongqiudi.com/articles/6670351.html", "time":  "2026-11-20 07:13",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/A7/280x210/crop/-/rBXRn2r-7F6AQyAuAAGQBx0E4SM772.jpg" },
-        {
-            "id":  "6668159", "title":  "西班牙U17大名单盘点：4名西乙球员，3人身价超500万欧",
-            "url":  "https://www.dongqiudi.com/articles/6668159.html", "time":  "2026-11-20 00:59",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/02/03/280x210/crop/-/rBXRDGr-b1qAEykIAAuOUEUH-os564.png" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/04/29/280x210/crop/-/rBXRn2r_7ViAKSE_AAHLjgf5c1U624.jpg" }
     ]
 };

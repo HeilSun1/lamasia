@@ -1,17 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-15 21:03:56 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-16 09:02:18 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-15 21:03:56",
+    "updated":  "2026-12-16 09:02:18",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
             "id":  "137488888", "title":  "Del Zaragoza a La Masia: las 4 grandes joyas del Barça que llegaron del conjunto aragonés",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/zaragoza-masia-4-grandes-joyas-137488888", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6d71580d-c281-41bb-969e-82ce73ff58b8_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6d71580d-c281-41bb-969e-82ce73ff58b8_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137477550", "title":  "La selección de Baréin apuesta por un técnico clave en la carrera de Xavi Espart",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/seleccion-barein-apuesta-tecnico-clave-137477550", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/048dcdc7-dcdc-4336-a854-0bb1a994f45a_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/048dcdc7-dcdc-4336-a854-0bb1a994f45a_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137451215", "title":  "Youssef Khanfri, el diablito regateador que se le escapó al Real Madrid, ya deslumbra en La Masia",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/youssef-khanfri-diablito-masia-don-137451215", "time":  "",

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-15 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-16 09:00 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-15 21:00:42",
+    "updated":  "2026-12-16 09:00:29",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1861,7 +1861,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "800万"
+                                                                                        "身价(欧)":  "1000万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,

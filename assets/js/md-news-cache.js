@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-15 21:04:00 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-16 09:02:19 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-15 21:04:00",
+    "updated":  "2026-12-16 09:02:19",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263497/mensaje-italia-construyamos-nuestro-cubarsi.html", "title":  "Mensaje desde Italia: \"Y ahora construyamos a nuestro Cubarsí\"",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263497/mensaje-italia-construyamos-nuestro-cubarsi.html", "time":  "2026-12-16 00:59",
+            "tag":  "Fútbol Internacional", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/14/6b2054addb770.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263225/asi-define-golden-girl-italiana-referente-objetivos-barca.html", "title":  "Así se define Giulia Galli, Golden Girl italiana: su referente y sus metas en el Barça",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261215/1004263225/asi-define-golden-girl-italiana-referente-objetivos-barca.html", "time":  "2026-12-15 18:00",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261110/1004249153/cubarsi-segundo-central-logra-golden-boy.html", "title":  "Cubarsí, el segundo central que logra el Golden Boy",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261110/1004249153/cubarsi-segundo-central-logra-golden-boy.html", "time":  "2026-11-10 12:50",
-            "tag":  "Premio histórico", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/09/6af2064add48c.r_d.958-623-6205.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249131/fermin-exhibio-madrid-virtudes-destaco-mundo-deportivo.html", "title":  "Fermín exhibió en Madrid las virtudes que destacó en Mundo Deportivo",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261109/1004249131/fermin-exhibio-madrid-virtudes-destaco-mundo-deportivo.html", "time":  "2026-11-10 01:11",
-            "tag":  "Victoria crucial", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/09/6af1739586d1d.r_d.484-290-12384.jpeg" }
+            "tag":  "Premio histórico", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/09/6af2064add48c.r_d.958-623-6205.jpeg" }
     ]
 };
