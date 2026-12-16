@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-16 09:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-16 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-16 09:01:18",
+    "updated":  "2026-12-16 21:01:49",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -90,21 +90,6 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Adrián Guerrero",
-                        "id":  "2048405",
-                        "pos":  "F",
-                        "shirt":  "",
-                        "team":  "Barcelona U19",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2048405/image",
-                        "age":  "18岁",
-                        "birthday":  "2008-05-13",
-                        "foot":  "右脚",
-                        "height":  "178",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Joni Hernández",
                         "id":  "2679425",
                         "pos":  "F",
@@ -117,6 +102,21 @@ window.DQD_U19_CACHE = {
                         "foot":  "左脚",
                         "height":  "178",
                         "value":  "5万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Adrián Guerrero",
+                        "id":  "2048405",
+                        "pos":  "F",
+                        "shirt":  "",
+                        "team":  "Barcelona U19",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2048405/image",
+                        "age":  "18岁",
+                        "birthday":  "2008-05-13",
+                        "foot":  "右脚",
+                        "height":  "178",
+                        "value":  "",
                         "injury":  null
                     },
                     {
@@ -970,10 +970,10 @@ window.DQD_U19_CACHE = {
                         "away":  "UD Valle de Aranguren U19",
                         "homeId":  "90128",
                         "awayId":  "1248769",
-                        "hs":  "",
-                        "as":  "",
-                        "status":  "Not started",
-                        "code":  "0",
+                        "hs":  "7",
+                        "as":  "1",
+                        "status":  "Ended",
+                        "code":  "100",
                         "isHome":  true
                     },
                     {

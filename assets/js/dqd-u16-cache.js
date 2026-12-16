@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-16 09:02 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-16 21:02 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-12-16 09:02:03",
+    "updated":  "2026-12-16 21:02:45",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
@@ -270,21 +270,6 @@ window.DQD_U16_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Haoyan Li",
-                        "id":  "2864275",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "Barcelona U16",
-                        "nation":  "China",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2864275/image",
-                        "age":  "14岁",
-                        "birthday":  "2012-01-28",
-                        "foot":  "左脚",
-                        "height":  "",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Pau Sarrià",
                         "id":  "2533245",
                         "pos":  "M",
@@ -295,6 +280,21 @@ window.DQD_U16_CACHE = {
                         "age":  "15岁",
                         "birthday":  "2011-01-22",
                         "foot":  "",
+                        "height":  "",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Haoyan Li",
+                        "id":  "2864275",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "Barcelona U16",
+                        "nation":  "China",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2864275/image",
+                        "age":  "14岁",
+                        "birthday":  "2012-01-28",
+                        "foot":  "左脚",
                         "height":  "",
                         "value":  "",
                         "injury":  null

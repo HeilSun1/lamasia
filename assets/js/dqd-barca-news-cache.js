@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-16 07:44:02 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-16 21:01:07 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-16 07:44:02",
+    "updated":  "2026-12-16 21:01:07",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6760911", "title":  "巴萨17岁中场奥里安-格伦：弗里克就像我们的父亲",
+            "url":  "https://www.dongqiudi.com/articles/6760911.html", "time":  "2026-12-16 17:43",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5B/C4/280x210/crop/-/rBUBsmsiXUKAVWymAAJcJjbYB9Q455.jpg" },
         {
             "id":  "6759991", "title":  "国王杯替补登场，17岁小将奥里安-格伦上演巴萨一线队首秀",
             "url":  "https://www.dongqiudi.com/articles/6759991.html", "time":  "2026-12-16 05:16",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6673621", "title":  "西班牙U17主帅库比洛：首战总是艰难的，中国队是亚洲亚军",
             "url":  "https://www.dongqiudi.com/articles/6673621.html", "time":  "2026-11-21 00:55",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/05/07/280x210/crop/-/rBXRDGsAeZCAe5hXAAJilBabbFQ419.jpg" },
-        {
-            "id":  "6671427", "title":  "西班牙U17全队4人德转身价过百万欧，小将多明戈斯估值达800万欧",
-            "url":  "https://www.dongqiudi.com/articles/6671427.html", "time":  "2026-11-20 14:49",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/04/29/280x210/crop/-/rBXRn2r_7ViAKSE_AAHLjgf5c1U624.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/05/07/280x210/crop/-/rBXRDGsAeZCAe5hXAAJilBabbFQ419.jpg" }
     ]
 };

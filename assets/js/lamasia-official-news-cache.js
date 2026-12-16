@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-16 07:44:36 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-16 21:03:16 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-16 07:44:36",
+    "updated":  "2026-12-16 21:03:16",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,6 +191,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4624736", "title":  "Another debut under Flick",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624736/another-la-masia-graduate-debuts-under-flick", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/fd05aaef-7293-4ddd-9b6d-2be3ecc61397/_MGA7864.jpg" },
+            {
+                "id":  "4624690", "title":  "João Cancelo and his three assist record",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624690/joao-cancelo-and-his-three-assist-record", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4624502", "title":  "Hansi Flick: 'The team did really well'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624502/hansi-flick-the-team-did-really-well", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/03fa2ece-9ab5-4a25-a158-6f404d367fc4/_MGA7820.jpg" },
@@ -275,14 +283,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621531/when-and-where-to-watch-malaga-cf-v-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "" },
             {
-                "id":  "4621074", "title":  "Recovery session in high spirits",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621074/recovery-session-in-high-spirits-after-victory", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg" },
-            {
-                "id":  "4621023", "title":  "Fermín hits ten goals",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621023/fermin-hits-ten-goals", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5b08d6a2-2a27-487c-9b80-9355efb561c8/_MGA8929.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -290,6 +290,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4621074", "title":  "Recovery session in high spirits",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621074/recovery-session-in-high-spirits-after-victory", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg" },
+            {
+                "id":  "4621023", "title":  "Fermín hits ten goals",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621023/fermin-hits-ten-goals", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5b08d6a2-2a27-487c-9b80-9355efb561c8/_MGA8929.jpg" },
             {
                 "id":  "4620786", "title":  "Hansi Flick: 'I am proud of the team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620786/hansi-flick-i-am-proud-of-the-team", "time":  "",
@@ -381,15 +389,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4618367", "title":  "Lamine Yamal medical update",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618367/lamine-yamal-medical-update", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/434502ef-2864-450f-ac06-88452c44dd0a/_MGA2421.jpg" },
-            {
-                "id":  "4618327", "title":  "Recovery session",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618327/recovery-session", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/03/e28b0807-a36d-4054-896d-52952b50154e/WhatsApp-Image-2026-12-03-at-13.19.44.jpeg" },
-            {
-                "id":  "4618256", "title":  "A deadly duo",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618256/lamine-yamal-and-raphinha-a-deadly-duo", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/03/5e3c77ac-4856-4177-acfd-2ae80f4fcbd4/_MGA2469.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/434502ef-2864-450f-ac06-88452c44dd0a/_MGA2421.jpg" }
         ]
     }
 };
