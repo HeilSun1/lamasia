@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-17 09:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-17 21:01 数据源：Sofascore */
 window.DQD_U18_CACHE = {
-    "updated":  "2026-12-17 09:01:40",
+    "updated":  "2026-12-17 21:01:45",
     "source":  "sofascore",
     "team":  {
                  "name":  "FC Barcelona U18",
@@ -180,21 +180,6 @@ window.DQD_U18_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Roc Martínez",
-                        "id":  "2342517",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "FC Barcelona U18",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2342517/image",
-                        "age":  "16岁",
-                        "birthday":  "2010-03-04",
-                        "foot":  "右脚",
-                        "height":  "",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Óscar Medina",
                         "id":  "2690246",
                         "pos":  "D",
@@ -206,6 +191,21 @@ window.DQD_U18_CACHE = {
                         "birthday":  "2010-01-16",
                         "foot":  "右脚",
                         "height":  "192",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Roc Martínez",
+                        "id":  "2342517",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "FC Barcelona U18",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2342517/image",
+                        "age":  "16岁",
+                        "birthday":  "2010-03-04",
+                        "foot":  "右脚",
+                        "height":  "",
                         "value":  "",
                         "injury":  null
                     },

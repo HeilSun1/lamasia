@@ -1,6 +1,7 @@
 /* 自动生成，请勿手改 —— 由 scripts/translate_news_titles.ps1 生成
    key = 原始标题，value = 中文标题；前端取不到就显示原文。 */
 window.NEWS_ZH = {
+  "\"A Cucurella le dije que tuviera cuidado\"": "“我告诉库库雷利亚要小心。”",
   "\"Dejar La Masia fue muy duro. Soy del Barça y me fui al Real Madrid\"": "“离开拉玛西亚非常艰难。我来自巴萨，然后我去了皇家马德里。”",
   "\"Ebrima tiene una calidad que he visto en pocos jugadores\"": "“埃布里马具备我很少在其他球员身上看到的素质。”",
   "\"El día que me fui de La Masia es de los momentos más duros de mi vida\"": "“离开拉玛西亚的那一天是我一生中最艰难的时刻之一。”",
@@ -296,6 +297,7 @@ window.NEWS_ZH = {
   "Noticias tranquilizadoras sobre Rodri": "关于罗德里的好消息",
   "Nueva conexión a la vista: Fort y Kubo se entienden bien en su primera vez juntos": "新的默契即将出现：福特和库博在第一次见面时就相处融洽。",
   "Nuhu Fofana, blaugrana until 2030": "努胡·福法纳，至 2030 年效力巴萨",
+  "Objective: end the year with a win": "目标：以胜利收官",
   "Oficial: Pol Planas se desvincula del Barça y Albert Peris lo sustituye": "官方消息：波尔·普拉纳斯（Pol Planas）离开巴萨，阿尔贝特·佩里斯（Albert Peris）接替其职位",
   "Olmo, part of session with squad": "奥尔莫，与球队一起参加部分训练",
   "Olot 1-1 Barça Atlètic: Unsatisfying draw": "奥洛特 1-1 预备队：令人不满的平局",
@@ -308,6 +310,7 @@ window.NEWS_ZH = {
   "Paloma Mikadze: El objetivo es que Barça Play sea una línea relevante de ingresos": "帕洛玛·米卡泽 (Paloma Mikadze)：目标是让 巴萨 Play 成为一条重要的收入渠道",
   "Paso importante para Diego Kochen": "迭戈·科琴的重要一步",
   "Pau Sarrià, el fino estilista de La Masia que se fija en Neymar y Fermín": "保·萨里亚 (Pau Sarrià)，拉玛西亚 的顶级造型师，为内马尔 (Neymar) 和费尔明 (Fermín) 打理造型",
+  "Pedri back with the group": "佩德里重返球队",
   "Pedri medical update": "佩德里伤情最新进展",
   "Pedro Rodríguez está en racha y su juego enamora: \"Es un medio con gol, muy completo e inteligente\"": "佩德罗-罗德里格斯状态正佳，他的踢球方式令人着迷：“他是一名有进球能力的、非常全面且聪明的中场球员。”",
   "Pedro Rodríguez salva un punto para el Barça ante el PSG en la UEFA Youth League": "佩德罗-罗德里格斯在欧足联青年欧冠中对阵巴黎圣日耳曼队时为巴萨扳回一分",
@@ -407,6 +410,7 @@ window.NEWS_ZH = {
   "When and where to watch Barça v Atlético": "在哪里、什么时候观看巴萨对阵马德里竞技的比赛？",
   "When and where to watch Barça v Celta": "在哪里、何时观看巴萨对阵塞尔塔的比赛",
   "When and where to watch Barça v Manchester City": "巴萨对曼城比赛的观看时间和地点",
+  "When and where to watch Barça v Real Sociedad": "巴萨对皇家社会的比赛观看时间和地点",
   "When and where to watch Barça v Villarreal": "巴萨对阵比利亚雷亚尔的比赛观看时间和地点",
   "When and where to watch Deportivo v Barça": "观看拉科鲁尼亚对阵巴萨的比赛的时间和地点",
   "When and where to watch Málaga v Barça": "马拉加对阵巴萨的比赛观赛时间和地点",

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-17 09:02:19 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-17 21:03:19 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-17 09:02:19",
+    "updated":  "2026-12-17 21:03:19",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/copa-del-rey/20261217/1004264089/cucurella-le-dije-tuviera-cuidado.html", "title":  "\"A Cucurella le dije que tuviera cuidado\"",
+            "url":  "https://www.mundodeportivo.com/futbol/copa-del-rey/20261217/1004264089/cucurella-le-dije-tuviera-cuidado.html", "time":  "2026-12-17 15:39",
+            "tag":  "Copa del Rey", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/17/6b2391b2d6563.r_d.1733-1694-4000.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263883/orgullo-masia-siete-subcampeones-mundial-sub-17.html", "title":  "Orgullo en La Masia por los siete subcampeones del Mundial Sub-17",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261216/1004263883/orgullo-masia-siete-subcampeones-mundial-sub-17.html", "time":  "2026-12-17 00:49",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/baloncesto/acb/20261115/1004251301/barca-debutar-kone-proyectos-masia.html", "title":  "El Barça hace debutar a Kone, uno de los proyectos de La Masia",
             "url":  "https://www.mundodeportivo.com/baloncesto/acb/20261115/1004251301/barca-debutar-kone-proyectos-masia.html", "time":  "2026-11-16 00:40",
-            "tag":  "Debut prometedor", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/15/6af9fba8cc2b9.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261114/1004250910/mano-derecha-flick-salido-masia-da-receta-hay-educar-gestion-emocional.html", "title":  "La mano derecha de Flick salida de La Masia da su receta: \"Hay que educar en la gestión emocional\"",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261114/1004250910/mano-derecha-flick-salido-masia-da-receta-hay-educar-gestion-emocional.html", "time":  "2026-11-14 20:02",
-            "tag":  "Ponencia Exitosa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/09/22/6ab2a09ba8c0d.r_d.650-327-13857.jpeg" }
+            "tag":  "Debut prometedor", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/15/6af9fba8cc2b9.jpeg" }
     ]
 };

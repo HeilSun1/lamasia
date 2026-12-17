@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-17 09:01:17 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-17 21:01:18 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-17 09:01:17",
+    "updated":  "2026-12-17 21:01:18",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6762638", "title":  "合影留念，通卡拉等7名西班牙U17球员回归拉玛西亚",
+            "url":  "https://www.dongqiudi.com/articles/6762638.html", "time":  "2026-12-17 12:42",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/39/27/280x210/crop/-/rBXRDGsjZqqAO6SnAAffRkMFLVI538.jpg" },
         {
             "id":  "6755205", "title":  "西班牙U17世界杯决赛首发阵中，有5人出自巴萨梯队",
             "url":  "https://www.dongqiudi.com/articles/6755205.html", "time":  "2026-12-14 00:26",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6187254", "title":  "每体：18岁中场佩德罗-罗德里格斯与巴萨续约进展顺利",
             "url":  "https://www.dongqiudi.com/articles/6187254.html", "time":  "2026-08-17 15:14",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/84/280x210/crop/-/rBXRDGqCtBiASM8lAAHSQPXSe6Q020.jpg" },
-        {
-            "id":  "6182086", "title":  "每体：巴萨公布友谊赛对阵巴塞尔大名单，亚马尔等人回归",
-            "url":  "https://www.dongqiudi.com/articles/6182086.html", "time":  "2026-08-16 16:40",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/29/280x210/crop/-/rBXRDGqBdruAbdA1AACaUoN84Bo173.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/84/280x210/crop/-/rBXRDGqCtBiASM8lAAHSQPXSe6Q020.jpg" }
     ]
 };

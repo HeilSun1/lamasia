@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-17 09:00 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-17 21:00 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-17 09:00:53",
+    "updated":  "2026-12-17 21:00:53",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -355,21 +355,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Hafiz Gariba",
-                        "id":  "2076869",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "Ghana",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2076869/image",
-                        "age":  "19岁",
-                        "birthday":  "2007-01-09",
-                        "foot":  "左脚",
-                        "height":  "187",
-                        "value":  "4万",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Guillem Víctor",
                         "id":  "1590920",
                         "pos":  "D",
@@ -382,6 +367,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "右脚",
                         "height":  "177",
                         "value":  "54万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Hafiz Gariba",
+                        "id":  "2076869",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Ghana",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2076869/image",
+                        "age":  "19岁",
+                        "birthday":  "2007-01-09",
+                        "foot":  "左脚",
+                        "height":  "187",
+                        "value":  "4万",
                         "injury":  null
                     },
                     {

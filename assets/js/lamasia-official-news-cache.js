@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-17 09:02:14 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-17 21:03:04 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-17 09:02:14",
+    "updated":  "2026-12-17 21:03:04",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,6 +191,18 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4625253", "title":  "Pedri back with the group",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625253/pedri-back-with-the-group", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/cb67ff91-379e-4964-8ff7-871fb2a89553/WhatsApp-Image-2026-12-17-at-12.30.41-5-.jpeg" },
+            {
+                "id":  "4625227", "title":  "Objective: end the year with a win",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/007cd5b6-e488-4b1e-a974-9b3e982280ff/_MGA3663.jpg" },
+            {
+                "id":  "4624896", "title":  "When and where to watch Barça v Real Sociedad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4624736", "title":  "Another debut under Flick",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624736/another-la-masia-graduate-debuts-under-flick", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/fd05aaef-7293-4ddd-9b6d-2be3ecc61397/_MGA7864.jpg" },
@@ -271,6 +283,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622351/hansi-flick-we-want-to-keep-our-eight-point-lead", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/fe5abc60-a789-45d8-9197-c37ebd280245/_MGA5834.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4622270", "title":  "Final session before trip to Malaga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622270/final-session-before-trip-to-malaga", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/dce6bcc1-1d3e-49b3-86b4-560d7cc3cf80/WhatsApp-Image-2026-12-11-at-12.49.02-7-.jpeg" },
@@ -281,14 +301,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4621531", "title":  "When and where to watch Málaga v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621531/when-and-where-to-watch-malaga-cf-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4621074", "title":  "Recovery session in high spirits",
@@ -377,19 +389,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4618769", "title":  "Zaragoza in Copa del Rey",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4618516", "title":  "When and where to watch Barça v Celta",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618516/when-and-where-to-watch-fc-barcelona-v-rc-celta-de-vigo", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4618531", "title":  "Possible opponents in the cup",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618531/fc-barcelonas-possible-opponents-in-the-last-32-of-the-cup", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4618367", "title":  "Lamine Yamal medical update",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618367/lamine-yamal-medical-update", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/02/434502ef-2864-450f-ac06-88452c44dd0a/_MGA2421.jpg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };
