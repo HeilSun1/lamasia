@@ -1,0 +1,2487 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>炭炭背单词 v7.0</title>
+<style>
+/* ===== CSS 变量 & 全局 ===== */
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-light: #eef2ff;
+  --success: #10b981;
+  --success-light: #ecfdf5;
+  --warning: #f59e0b;
+  --warning-light: #fffbeb;
+  --danger: #ef4444;
+  --danger-light: #fef2f2;
+  --bg: #f1f5f9;
+  --card-bg: #ffffff;
+  --text: #1e293b;
+  --text-secondary: #64748b;
+  --text-muted: #94a3b8;
+  --border: #e2e8f0;
+  --border-light: #f1f5f9;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+  --shadow: 0 1px 3px rgba(0,0,0,0.06), 0 1px 2px rgba(0,0,0,0.04);
+  --shadow-md: 0 4px 6px rgba(0,0,0,0.05), 0 2px 4px rgba(0,0,0,0.04);
+  --shadow-lg: 0 10px 25px rgba(0,0,0,0.07), 0 4px 10px rgba(0,0,0,0.04);
+  --radius-sm: 8px;
+  --radius: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  background: var(--bg);
+  margin: 0;
+  display: flex;
+  height: 100vh;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ===== 侧边栏 (深色主题) ===== */
+.sidebar {
+  width: 280px;
+  min-width: 280px;
+  background: #1e293b;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 2px 0 20px rgba(0,0,0,0.15);
+  z-index: 10;
+}
+
+.sidebar-header {
+  padding: 18px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.02);
+}
+
+.sidebar-header .btn {
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: var(--transition);
+  text-align: center;
+  letter-spacing: 0.01em;
+}
+
+.btn-main {
+  background: var(--primary);
+  color: #fff;
+  width: 100%;
+}
+.btn-main:hover {
+  background: var(--primary-hover);
+  box-shadow: 0 4px 12px rgba(79,70,229,0.35);
+  transform: translateY(-1px);
+}
+
+.btn-folder {
+  background: rgba(255,255,255,0.06);
+  color: #cbd5e1;
+  width: 100%;
+  border: 1px dashed rgba(255,255,255,0.15);
+}
+.btn-folder:hover {
+  background: rgba(255,255,255,0.12);
+  color: #f1f5f9;
+  border-color: rgba(255,255,255,0.3);
+}
+
+.btn-smart {
+  background: rgba(16,185,129,0.12);
+  color: #34d399;
+  width: 100%;
+  border: 1px solid rgba(16,185,129,0.25);
+  font-weight: 700;
+  margin-top: 2px;
+}
+.btn-smart:hover {
+  background: rgba(16,185,129,0.22);
+  border-color: rgba(16,185,129,0.45);
+}
+
+.btn-test-global {
+  background: rgba(245,158,11,0.12);
+  color: #fbbf24;
+  width: 100%;
+  border: 1px dashed rgba(245,158,11,0.3);
+  font-weight: 700;
+  margin-top: 2px;
+}
+.btn-test-global:hover {
+  background: rgba(245,158,11,0.22);
+  border-color: rgba(245,158,11,0.5);
+}
+
+.page-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+.page-list::-webkit-scrollbar { width: 4px; }
+.page-list::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 4px; }
+
+/* 文件夹 */
+.folder-group { margin-bottom: 2px; }
+
+.folder-header {
+  padding: 10px 16px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: var(--transition);
+  font-size: 13px;
+  color: #94a3b8;
+  border-left: 3px solid transparent;
+}
+.folder-header:hover {
+  background: rgba(255,255,255,0.05);
+  color: #e2e8f0;
+}
+
+.folder-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  user-select: none;
+  flex: 1;
+}
+
+.folder-controls {
+  display: flex;
+  gap: 3px;
+  opacity: 0;
+  transition: var(--transition);
+}
+.folder-header:hover .folder-controls { opacity: 1; }
+.folder-controls span {
+  padding: 2px 6px;
+  font-size: 10px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  cursor: pointer;
+  color: #cbd5e1;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.folder-controls span:hover { background: rgba(255,255,255,0.2); color: #fff; }
+
+.folder-content {
+  padding-left: 4px;
+  display: block;
+  border-left: 1px solid rgba(255,255,255,0.08);
+  margin-left: 22px;
+  min-height: 4px;
+}
+.folder-content.collapsed { display: none; }
+
+/* 页面条目 */
+.page-item {
+  padding: 10px 12px 10px 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: var(--transition);
+  font-size: 13px;
+  color: #cbd5e1;
+  border-radius: 8px;
+  margin: 1px 6px;
+}
+.page-item:hover { background: rgba(255,255,255,0.06); color: #f1f5f9; }
+.page-item.active {
+  background: rgba(79,70,229,0.2);
+  color: #fff;
+  font-weight: 600;
+  border-left: 3px solid var(--primary);
+  border-radius: 4px 8px 8px 4px;
+}
+
+.page-controls {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: var(--transition);
+}
+.page-item:hover .page-controls { opacity: 1; }
+.page-controls span {
+  padding: 2px 5px;
+  font-size: 10px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 4px;
+  cursor: pointer;
+  user-select: none;
+  color: #94a3b8;
+  font-weight: 500;
+}
+.page-controls span:hover { background: rgba(255,255,255,0.25); color: #fff; }
+
+/* ===== 主内容区 ===== */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 36px 44px;
+  overflow-y: auto;
+  background: var(--bg);
+}
+.main-content::-webkit-scrollbar { width: 6px; }
+.main-content::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 6px; }
+
+.toolbar {
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+
+.toolbar h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 800;
+  flex: 1;
+  cursor: pointer;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+.toolbar h1:hover { color: var(--primary); }
+.toolbar h1:hover::after { content: "  ✎"; font-size: 15px; color: var(--primary); font-weight: 600; }
+
+/* ===== 筛选页签 ===== */
+.filter-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  padding: 8px 18px;
+  border-radius: 24px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  user-select: none;
+  box-shadow: var(--shadow-sm);
+}
+.tab:hover {
+  border-color: #cbd5e1;
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.tab.active {
+  background: var(--primary);
+  color: #fff;
+  border-color: var(--primary);
+  box-shadow: 0 2px 8px rgba(79,70,229,0.3);
+}
+.tab.unfamiliar-tab.active {
+  background: var(--warning);
+  border-color: var(--warning);
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(245,158,11,0.35);
+}
+
+/* ===== 词性筛选页签 ===== */
+.pos-filter-tabs {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.pos-filter-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 4px;
+  user-select: none;
+  letter-spacing: 0.05em;
+}
+
+.pos-tab {
+  padding: 5px 14px;
+  border-radius: 18px;
+  background: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border: 1px solid var(--border);
+  transition: var(--transition);
+  user-select: none;
+  box-shadow: var(--shadow-sm);
+}
+.pos-tab:hover {
+  border-color: #cbd5e1;
+  color: var(--text);
+  box-shadow: var(--shadow);
+}
+.pos-tab.active {
+  background: #6366f1;
+  color: #fff;
+  border-color: #6366f1;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.3);
+}
+
+/* ===== 单词网格 & 卡片 ===== */
+.word-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+.word-card {
+  background: var(--card-bg);
+  padding: 18px 22px 14px 22px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+  border: 2px solid transparent;
+  position: relative;
+}
+.word-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+  border-color: #e2e8f0;
+}
+
+.word-card.mastered {
+  border-color: #a7f3d0 !important;
+  background: #f0fdf4 !important;
+}
+.word-card.need-work {
+  border-color: #fecaca !important;
+  background: #fff5f5 !important;
+}
+.word-card.unfamiliar-marked {
+  border-color: #fcd34d !important;
+  background: #fffbeb !important;
+  box-shadow: 0 1px 8px rgba(245,158,11,0.12);
+}
+.word-card.unfamiliar-marked:hover {
+  box-shadow: 0 4px 16px rgba(245,158,11,0.2);
+}
+
+/* ===== 易混词组框 & 聚类布局 ===== */
+.cluster-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.cluster-group-box {
+  background: #fff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition);
+}
+.cluster-group-box:hover { box-shadow: var(--shadow-md); }
+
+.cluster-group-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 14px;
+  background: #f8fafc;
+  cursor: pointer;
+  user-select: none;
+  gap: 8px;
+  transition: var(--transition);
+}
+.cluster-group-header:hover { background: #f1f5f9; }
+
+.cluster-group-reason {
+  font-size: 11px;
+  font-weight: 700;
+  color: #fff;
+  background: #6366f1;
+  padding: 2px 10px;
+  border-radius: 10px;
+  white-space: nowrap;
+  letter-spacing: 0.02em;
+}
+.cluster-group-count {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.cluster-group-arrow {
+  font-size: 11px;
+  color: #94a3b8;
+  transition: transform 0.2s;
+}
+.cluster-group-box.collapsed .cluster-group-arrow { transform: rotate(-90deg); }
+
+.cluster-group-body {
+  padding: 8px 10px 12px 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cluster-group-box.collapsed .cluster-group-body { display: none; }
+
+.cluster-group-body .word-card {
+  border: 1px solid #f1f5f9;
+  background: #fafbfc;
+  box-shadow: none;
+  padding: 10px 12px 8px 12px;
+  border-radius: 8px;
+  transition: var(--transition);
+}
+.cluster-group-body .word-card:hover {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+.cluster-group-body .word-en {
+  font-size: 16px;
+  width: 100px;
+}
+.cluster-group-body .word-cn-box {
+  padding: 5px 8px;
+  font-size: 12.5px;
+  background: #e2e8f0;
+}
+.cluster-group-body .status-btn,
+.cluster-group-body .star-btn {
+  width: 26px;
+  height: 26px;
+  font-size: 11px;
+}
+
+.cluster-add-inside-btn {
+  margin-top: 4px;
+  font-size: 11px;
+  background: #f8fafc;
+  color: #64748b;
+  border: 1px dashed #cbd5e1;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: var(--transition);
+  font-weight: 600;
+  text-align: center;
+}
+.cluster-add-inside-btn:hover {
+  background: #eef2ff;
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+/* 单词英文字 */
+.word-en {
+  font-size: 19px;
+  font-weight: 700;
+  width: 130px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  cursor: pointer;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+.cluster-group-box .word-en { font-size: 17px; width: 115px; }
+
+/* 单词朗读喇叭按钮 */
+.speak-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: 1.5px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  background: #fff;
+  transition: var(--transition);
+  flex-shrink: 0;
+  margin-right: 2px;
+}
+.speak-btn:hover {
+  border-color: var(--primary);
+  background: #eef2ff;
+  box-shadow: 0 2px 6px rgba(79,70,229,0.2);
+}
+.speak-btn.speaking {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #fff;
+  animation: speakPulse 0.6s ease-in-out infinite;
+}
+@keyframes speakPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+/* 工具栏朗读按钮 */
+.btn-speak-all {
+  background: #eef2ff !important;
+  color: var(--primary) !important;
+  border-color: #c7d2fe !important;
+}
+
+/* 循环朗读按钮 */
+.btn-loop {
+  background: #f0fdf4 !important;
+  color: var(--success) !important;
+  border-color: #a7f3d0 !important;
+}
+.btn-loop:hover {
+  background: #d1fae5 !important;
+}
+.btn-loop.active {
+  background: var(--success) !important;
+  color: #fff !important;
+  border-color: var(--success) !important;
+  box-shadow: 0 2px 8px rgba(16,185,129,0.3);
+}
+
+/* 中文释义区 */
+.word-cn-box {
+  flex: 1;
+  border-radius: 8px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  transition: var(--transition);
+  background: #e2e8f0;
+  color: transparent;
+  user-select: none;
+  cursor: pointer;
+  min-width: 0;
+}
+.cluster-group-box .word-cn-box {
+  padding: 6px 10px;
+  background: #cbd5e1;
+  font-size: 13px;
+}
+.word-cn-box.reveal {
+  background: transparent !important;
+  color: #475569 !important;
+}
+.pos-tag {
+  font-style: italic;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.cn-text {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* 状态 & 操作按钮组 */
+.word-actions {
+  display: flex;
+  gap: 4px;
+  margin-left: 6px;
+  flex-shrink: 0;
+}
+
+.status-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 13px;
+  background: #fff;
+  transition: var(--transition);
+}
+.status-btn:hover { border-color: #cbd5e1; background: #f8fafc; }
+.btn-yes.active { background: var(--success); color: #fff; border-color: var(--success); box-shadow: 0 2px 6px rgba(16,185,129,0.3); }
+.btn-no.active { background: var(--danger); color: #fff; border-color: var(--danger); box-shadow: 0 2px 6px rgba(239,68,68,0.3); }
+
+.star-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 1.5px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 14px;
+  background: #fff;
+  transition: var(--transition);
+}
+.star-btn:hover { border-color: #fcd34d; background: #fffbeb; }
+.star-btn.active {
+  background: #fef3c7;
+  border-color: var(--warning);
+  box-shadow: 0 2px 6px rgba(245,158,11,0.25);
+}
+
+/* 单词删除按钮 */
+.word-delete-corner {
+  opacity: 0;
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  background: #94a3b8;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: 0 2px 4px rgba(0,0,0,0.12);
+  z-index: 10;
+}
+.word-card:hover .word-delete-corner { opacity: 0.7; }
+.word-delete-corner:hover { opacity: 1 !important; background: var(--danger); transform: scale(1.1); }
+
+/* ===== 通用按钮 ===== */
+.btn {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+  text-align: center;
+  font-size: 13px;
+}
+
+.btn-opt {
+  background: #fff;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  box-shadow: var(--shadow-sm);
+}
+.btn-opt:hover {
+  background: #f8fafc;
+  color: var(--text);
+  border-color: #cbd5e1;
+  box-shadow: var(--shadow);
+}
+
+/* ===== 弹窗 ===== */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(15,23,42,0.55);
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+}
+
+.modal-content {
+  background: #fff;
+  padding: 30px 32px;
+  border-radius: var(--radius-xl);
+  width: 500px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  animation: modalIn 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes modalIn {
+  from { opacity: 0; transform: translateY(20px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.modal-content h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  margin: 12px 0;
+  padding: 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+  transition: var(--transition);
+}
+textarea:focus { outline: none; border-color: var(--primary); box-shadow: 0 0 0 3px rgba(79,70,229,0.1); }
+
+input[type="text"], select {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+  transition: var(--transition);
+}
+input[type="text"]:focus, select:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(79,70,229,0.1);
+}
+
+.loading {
+  font-size: 13px;
+  color: var(--primary);
+  display: none;
+  font-weight: 600;
+}
+
+/* ===== 答题测试 ===== */
+.quiz-word {
+  font-size: 34px;
+  font-weight: 800;
+  text-align: center;
+  color: #0f172a;
+  margin: 16px 0 4px 0;
+  letter-spacing: -0.01em;
+}
+.quiz-pos {
+  text-align: center;
+  font-style: italic;
+  color: var(--primary);
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 24px;
+}
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+.quiz-opt-btn {
+  padding: 15px 20px;
+  border: 1.5px solid var(--border);
+  background: #f8fafc;
+  border-radius: 12px;
+  text-align: left;
+  font-size: 15px;
+  cursor: pointer;
+  transition: var(--transition);
+  color: #334155;
+  font-weight: 500;
+}
+.quiz-opt-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  box-shadow: var(--shadow);
+}
+.quiz-opt-btn:disabled { cursor: not-allowed; opacity: 0.7; }
+.quiz-opt-btn.correct {
+  background: #dcfce7 !important;
+  border-color: #4ade80 !important;
+  color: #166534 !important;
+  font-weight: 700;
+}
+.quiz-opt-btn.wrong {
+  background: #fee2e2 !important;
+  border-color: #f87171 !important;
+  color: #991b1b !important;
+  font-weight: 700;
+}
+.quiz-feedback {
+  text-align: center;
+  font-size: 16px;
+  font-weight: 700;
+  min-height: 28px;
+  margin-top: 8px;
+}
+
+/* ===== Welcome 占位 ===== */
+#welcome h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.02em;
+}
+#welcome p {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 侧边栏 ===== -->
+<div class="sidebar">
+  <div class="sidebar-header">
+    <button class="btn btn-main" onclick="showModal()">＋ 新建单词页</button>
+    <button class="btn btn-folder" onclick="addFolder()">📁 新建文件夹</button>
+    <button class="btn btn-smart" onclick="clusterSimilarWords()">🔍 智能增量更新易混词集</button>
+    <button class="btn btn-test-global" onclick="startQuiz('global')">🎯 抽取全局四选一检测</button>
+  </div>
+  <div id="pageList" class="page-list"></div>
+</div>
+
+<!-- ===== 主内容区 ===== -->
+<div class="main-content">
+  <div id="welcome" style="text-align: center; margin-top: 150px;">
+    <h2>📚 炭炭背单词</h2>
+    <p>支持熟练度分类 · 文件夹多级收纳 · 独立单词删除 · 不熟悉标记</p>
+    <p style="font-size:13px; color:#94a3b8;">v7.0 — 全新视觉 · 更简洁高效</p>
+  </div>
+  <div id="appBody" style="display: none;">
+    <div class="toolbar">
+      <h1 id="currentPageTitle" onclick="renamePage()">未命名页面</h1>
+      <button class="btn btn-opt" id="addSingleWordBtn" style="background:#eef2ff;color:var(--primary);border-color:#c7d2fe;" onclick="showAddWordModal()">➕ 添加单词</button>
+      <button class="btn btn-opt" id="testPageBtn" style="background:#fffbeb;color:#d97706;border-color:#fcd34d;" onclick="startQuiz('page')">🎯 本页检测</button>
+      <button class="btn btn-opt" id="shuffleBtn" onclick="shuffleCurrentPage()">🔀 乱序隐藏</button>
+      <select id="speakSpeedSelect" onchange="updateSpeakSpeed()" style="padding:6px 10px;border:1px solid #c7d2fe;border-radius:8px;font-size:13px;font-weight:600;color:var(--primary);background:#eef2ff;cursor:pointer;">
+        <option value="1.2">1.2x 倍速</option>
+        <option value="1.0">1.0x 正常</option>
+        <option value="0.8" selected>0.8x 稍慢</option>
+        <option value="0.6">0.6x 慢速</option>
+      </select>
+      <select id="zhVoiceSelect" onchange="saveZhVoiceChoice()" title="选择中文朗读语音（⚡倍速可用 的语音支持倍速调节）" style="padding:6px 10px;border:1px solid #a7f3d0;border-radius:8px;font-size:13px;font-weight:600;color:var(--success);background:#f0fdf4;cursor:pointer;max-width:230px;"></select>
+      <button class="btn btn-opt btn-speak-all" id="speakAllBtn" onclick="speakAllWords()">🔊 顺序朗读</button>
+      <button class="btn btn-opt btn-loop" id="loopSpeakBtn" onclick="toggleLoopSpeak()" title="开启后朗读完一遍自动从头继续，直到点击停止">🔁 循环朗读</button>
+      <button class="btn btn-opt" id="stopSpeakBtn" onclick="stopSpeaking()" style="display:none;background:#fef2f2;color:#ef4444;border-color:#fecaca;">⏹ 停止朗读</button>
+      <button class="btn btn-opt" id="deletePageBtn" onclick="deleteCurrentPage()">🗑️ 删除页</button>
+    </div>
+    <div class="filter-tabs">
+      <div class="tab active" onclick="setFilter('all')">全部 (<span id="count-all">0</span>)</div>
+      <div class="tab" onclick="setFilter('need')">需努力 (<span id="count-need">0</span>)</div>
+      <div class="tab" onclick="setFilter('done')">已掌握 (<span id="count-done">0</span>)</div>
+      <div class="tab unfamiliar-tab" onclick="setFilter('unfamiliar')">⭐ 不熟悉 (<span id="count-unfamiliar">0</span>)</div>
+    </div>
+    <div class="pos-filter-tabs">
+      <span class="pos-filter-label">词性：</span>
+      <div class="pos-tab active" onclick="setPosFilter('all')">全部词性</div>
+      <div class="pos-tab" onclick="setPosFilter('n.')">📋 名词</div>
+      <div class="pos-tab" onclick="setPosFilter('v.')">⚡ 动词</div>
+      <div class="pos-tab" onclick="setPosFilter('adj.')">🎨 形容词</div>
+      <div class="pos-tab" onclick="setPosFilter('adv.')">💨 副词</div>
+      <div class="pos-tab" onclick="setPosFilter('unk.')">❓ 未知</div>
+    </div>
+    <div id="wordGrid" class="word-grid"></div>
+  </div>
+</div>
+
+<!-- ===== 弹窗：新建页面 ===== -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <h3>创建新页面</h3>
+    <input type="text" id="pageTitleInput" placeholder="页面标题">
+    <select id="pageFolderSelect"></select>
+    <textarea id="rawTextInput" placeholder="粘贴英文单词，空格或换行分隔..."></textarea>
+    <div id="loadingTips" class="loading">正在识别词性并翻译...</div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:10px;">
+      <button class="btn btn-opt" onclick="hideModal()">取消</button>
+      <button class="btn btn-main" id="submitBtn" onclick="savePage()" style="width:auto;">解析并生成</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 弹窗：移动页面 ===== -->
+<div id="movePageModal" class="modal">
+  <div class="modal-content" style="width:380px;">
+    <h3>移动页面归属文件夹</h3>
+    <p id="movePageTargetName" style="font-weight:700;color:var(--primary);font-size:14px;"></p>
+    <select id="moveFolderSelect"></select>
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px;">
+      <button class="btn btn-opt" onclick="hideMoveModal()">取消</button>
+      <button class="btn btn-main" onclick="submitMovePage()" style="width:auto;">确认移动</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 弹窗：添加/编辑单词 ===== -->
+<div id="wordEditModal" class="modal">
+  <div class="modal-content">
+    <h3 id="wordModalTitle">添加新单词</h3>
+    <input type="text" id="editWordEn" placeholder="英文单词 (例如: apple)">
+    <select id="editWordPos">
+      <option value="adj.">adj. (形容词)</option>
+      <option value="v.">v. (动词)</option>
+      <option value="n.">n. (名词)</option>
+      <option value="unk.">unk. (未知)</option>
+    </select>
+    <input type="text" id="editWordCn" placeholder="中文翻译 (例如: 苹果)">
+    <div id="singleLoadingTips" class="loading">正在自动翻译中...</div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px;">
+      <button class="btn btn-opt" onclick="hideWordEditModal()">取消</button>
+      <button class="btn btn-main" id="wordModalSubmitBtn" onclick="submitWordForm()" style="width:auto;">保存</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== 弹窗：四选一检测 ===== -->
+<div id="quizModal" class="modal">
+  <div class="modal-content" style="width:460px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #f1f5f9;padding-bottom:12px;">
+      <h3 id="quizTitle" style="margin:0;">词义随堂检测</h3>
+      <span id="quizProgress" style="font-size:13px;color:#64748b;font-weight:700;">已答: 0 题</span>
+    </div>
+    <div class="quiz-word" id="quizWordEn">word</div>
+    <div class="quiz-pos" id="quizWordPos">n.</div>
+    <div class="quiz-options" id="quizOptionsBox"></div>
+    <div class="quiz-feedback" id="quizFeedbackBox"></div>
+    <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:14px;border-top:1px solid #f1f5f9;padding-top:14px;">
+      <button class="btn btn-opt" onclick="hideQuizModal()">结束测试</button>
+      <button class="btn btn-main" id="quizNextBtn" onclick="generateQuestion()" style="width:auto;" disabled>下一题 ➔</button>
+    </div>
+  </div>
+</div>
+
+<script src="backup.js"></script>
+<script>
+// ==================== 数据层 ====================
+let folders = JSON.parse(localStorage.getItem('tantan_v4_folders')) || [];
+let pages = JSON.parse(localStorage.getItem('tantan_v4_data')) || [];
+let clusterGroups = JSON.parse(localStorage.getItem('tantan_v5_clusters')) || [];
+
+// 向后兼容：旧数据没有 unfamiliar 字段，自动补齐
+pages.forEach(p => {
+  if (p.folderId === undefined) p.folderId = "";
+  p.words.forEach(w => { if (w.unfamiliar === undefined) w.unfamiliar = false; });
+});
+
+let activePageIndex = parseInt(localStorage.getItem('tantan_v4_activePage'));
+if (isNaN(activePageIndex)) activePageIndex = -1; // 注意：0 是合法页，不能用 || -1
+let currentFilter = localStorage.getItem('tantan_v4_filter') || 'all';
+let currentPosFilter = localStorage.getItem('tantan_v4_posFilter') || 'all';
+let editingWordIndex = -1;
+let movingPageIndex = -1;
+let innerTargetGroupId = null;
+let collapsedFolders = JSON.parse(localStorage.getItem('tantan_v4_collapsed')) || {};
+
+let quizPool = [];
+let currentCorrectWord = null;
+let quizCount = 0;
+let quizAutoTimeout = null;
+const fallbackCns = ["好的", "发展", "美丽的", "跑", "突然地", "挑战", "创造", "系统", "显著的", "观察"];
+
+// ==================== 工具函数 ====================
+['editWordEn', 'editWordPos', 'editWordCn'].forEach(id => {
+  document.getElementById(id).addEventListener('keydown', function(e) {
+    if (e.key === 'Enter') { e.preventDefault(); submitWordForm(); }
+  });
+});
+
+function saveToLocal() {
+  localStorage.setItem('tantan_v4_folders', JSON.stringify(folders));
+  localStorage.setItem('tantan_v4_data', JSON.stringify(pages));
+  localStorage.setItem('tantan_v5_clusters', JSON.stringify(clusterGroups));
+  // 本地自动备份（backup.js）
+  if (window.Backup) Backup.trigger();
+}
+
+// ==================== 语音朗读 (Web Speech API) ====================
+let isSpeakingAll = false;
+let speakAllCancelFlag = false;
+let currentSpeakingIdx = -1;
+// 循环朗读开关（记忆用户上次选择）
+let loopSpeakEnabled = localStorage.getItem('tantan_v4_loopSpeak') === '1';
+
+function speakWord(word, btnEl) {
+  if (!window.speechSynthesis) { alert('您的浏览器不支持语音朗读功能。'); return; }
+  window.speechSynthesis.cancel(); // 停止之前的朗读
+
+  const utterance = new SpeechSynthesisUtterance(word);
+  utterance.lang = 'en-US';
+  utterance.rate = getSpeakSpeed();
+  utterance.pitch = 1.0;
+  utterance.volume = 1.0;
+
+  // 尝试选择美式英语语音
+  const voices = speechSynthesis.getVoices();
+  const enVoice = voices.find(v => v.lang.startsWith('en-US'))
+               || voices.find(v => v.lang.startsWith('en'));
+  if (enVoice) utterance.voice = enVoice;
+
+  if (btnEl) {
+    btnEl.classList.add('speaking');
+    utterance.onend = () => { btnEl.classList.remove('speaking'); };
+    utterance.onerror = () => { btnEl.classList.remove('speaking'); };
+  }
+
+  speechSynthesis.speak(utterance);
+}
+
+function getSpeakSpeed() {
+  const sel = document.getElementById('speakSpeedSelect');
+  return sel ? parseFloat(sel.value) : 0.8;
+}
+
+function updateSpeakSpeed() {
+  // 倍速切换时即时生效：只打断当前正在朗读的这一个词，
+  // 朗读会从下一个词以新倍速继续，无需从头开始
+  if (isSpeakingAll && window.speechSynthesis) {
+    window.speechSynthesis.cancel();
+  }
+}
+
+// 预加载语音列表(部分浏览器需要异步获取)
+speechSynthesis.onvoiceschanged = () => {
+  speechSynthesis.getVoices();
+  populateZhVoiceSelect();
+};
+speechSynthesis.getVoices();
+
+// ===== 中文朗读语音选择器 =====
+// 只列普通话语音（zh-CN/zh-Hans/zh），排除粤语 zh-HK、台湾 zh-TW。
+// 在线神经语音（localService === false）支持倍速，本地桌面语音（如 Huihui）不支持 rate 变速。
+function populateZhVoiceSelect() {
+  const sel = document.getElementById('zhVoiceSelect');
+  if (!sel) return;
+  const voices = speechSynthesis.getVoices();
+  const zhVoices = voices.filter(v => {
+    const l = (v.lang || '').toLowerCase();
+    return l.startsWith('zh-cn') || l === 'zh' || l.startsWith('zh-hans');
+  });
+  sel.innerHTML = '<option value="">中文语音（默认）</option>';
+  zhVoices.forEach(v => {
+    const opt = document.createElement('option');
+    opt.value = v.name;
+    const speedOk = v.localService === false ? ' ⚡倍速可用' : '（本地，不支持倍速）';
+    opt.innerText = `${v.name}${speedOk}`;
+    sel.appendChild(opt);
+  });
+  // 恢复上次选择；没有选择时默认选第一个支持倍速的语音
+  let saved = localStorage.getItem('tantan_v4_zhVoice');
+  if (saved && zhVoices.some(v => v.name === saved)) {
+    sel.value = saved;
+  } else {
+    const firstOnline = zhVoices.find(v => v.localService === false);
+    if (firstOnline) sel.value = firstOnline.name;
+    else sel.value = '';
+  }
+  localStorage.setItem('tantan_v4_zhVoice', sel.value);
+}
+
+function saveZhVoiceChoice() {
+  localStorage.setItem('tantan_v4_zhVoice', document.getElementById('zhVoiceSelect').value);
+}
+
+// 返回用户选择的中文语音（找不到时返回 null，表示用系统默认）
+function getSelectedZhVoice() {
+  const name = localStorage.getItem('tantan_v4_zhVoice');
+  if (name) {
+    const v = speechSynthesis.getVoices().find(x => x.name === name);
+    if (v) return v;
+  }
+  return null;
+}
+
+/** 中文只取第一个释义来朗读，避免太长（如 "放弃；投降；把…让给；戒除" 只读 "放弃"） */
+function cnFirstSense(cn) {
+  if (!cn) return '';
+  const i = cn.search(/[；;]/);
+  return i > 0 ? cn.slice(0, i) : cn;
+}
+
+async function speakAllWords() {
+  if (!window.speechSynthesis) { alert('您的浏览器不支持语音朗读功能。'); return; }
+  if (activePageIndex === -1 || !pages[activePageIndex]) return;
+
+  const words = pages[activePageIndex].words;
+  if (words.length === 0) { alert('当前页面没有单词！'); return; }
+
+  // 根据筛选过滤
+  let filteredWords = [];
+  words.forEach((w, idx) => {
+    if (currentFilter === 'need' && w.status !== 1) return;
+    if (currentFilter === 'done' && w.status !== 2) return;
+    if (currentFilter === 'unfamiliar' && !w.unfamiliar) return;
+    if (currentPosFilter !== 'all' && w.pos !== currentPosFilter) return;
+    filteredWords.push({ word: w, idx });
+  });
+
+  if (filteredWords.length === 0) { alert('当前筛选条件下没有单词！'); return; }
+
+  isSpeakingAll = true;
+  speakAllCancelFlag = false;
+  document.getElementById('speakAllBtn').style.display = 'none';
+  document.getElementById('stopSpeakBtn').style.display = 'inline-block';
+
+  // 倍速改为实时读取：朗读途中切换倍速会从下一个词即时生效，无需从头重新朗读
+  for (let i = 0; i < filteredWords.length; i++) {
+    if (speakAllCancelFlag) break;
+
+    const { word, idx } = filteredWords[i];
+    currentSpeakingIdx = idx;
+
+    // 高亮当前朗读的卡片（用 i 而非 idx，因为 allCards 只包含当前筛选可见的卡片）
+    const allCards = document.querySelectorAll('.word-card');
+    allCards.forEach(c => c.style.outline = 'none');
+    const targetCard = allCards[i];
+    if (targetCard) {
+      targetCard.style.outline = '2px solid var(--primary)';
+      targetCard.style.outlineOffset = '2px';
+      targetCard.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // 朗读单词，等待完成
+    await new Promise((resolve) => {
+      const utterance = new SpeechSynthesisUtterance(word.en);
+      utterance.lang = 'en-US';
+      utterance.rate = getSpeakSpeed();
+      utterance.pitch = 1.0;
+      utterance.volume = 1.0;
+      const voices = speechSynthesis.getVoices();
+      const enVoice = voices.find(v => v.lang.startsWith('en-US'))
+                   || voices.find(v => v.lang.startsWith('en'));
+      if (enVoice) utterance.voice = enVoice;
+
+      // 朗读单词后短暂停顿，再朗读中文
+      utterance.onend = async () => {
+        // 自动显示中文释义
+        if (!word.revealed) {
+          word.revealed = true;
+          const cnBox = targetCard ? targetCard.querySelector('.word-cn-box') : null;
+          if (cnBox) { cnBox.classList.add('reveal'); cnBox.title = word.cn; }
+        }
+
+        // 停顿后朗读中文
+        await new Promise(r => setTimeout(r, Math.round(200 / getSpeakSpeed())));
+        if (speakAllCancelFlag) { resolve(); return; }
+
+        const cnUtterance = new SpeechSynthesisUtterance(cnFirstSense(word.cn));
+        cnUtterance.lang = 'zh-CN';
+        cnUtterance.rate = getSpeakSpeed() * 0.9;
+        cnUtterance.volume = 1.0;
+        // 使用下拉框选择的中文语音；未选择时用系统默认（不设置 voice）
+        const zhVoice = getSelectedZhVoice();
+        if (zhVoice) cnUtterance.voice = zhVoice;
+        cnUtterance.onend = () => resolve();
+        cnUtterance.onerror = () => resolve();
+        speechSynthesis.speak(cnUtterance);
+      };
+      utterance.onerror = () => resolve();
+      speechSynthesis.speak(utterance);
+    });
+
+    // 单词之间间隔（实时读取倍速）
+    if (!speakAllCancelFlag && i < filteredWords.length - 1) {
+      await new Promise(r => setTimeout(r, Math.round(500 / getSpeakSpeed())));
+    }
+  }
+
+  // 恢复状态
+  isSpeakingAll = false;
+  currentSpeakingIdx = -1;
+  document.getElementById('speakAllBtn').style.display = 'inline-block';
+  document.getElementById('stopSpeakBtn').style.display = 'none';
+  document.querySelectorAll('.word-card').forEach(c => c.style.outline = 'none');
+  saveToLocal();
+
+  // 循环朗读模式：整遍朗读完且未被停止时，自动从头再来
+  if (loopSpeakEnabled && !speakAllCancelFlag) {
+    speakAllWords();
+  }
+}
+
+function stopSpeaking() {
+  speakAllCancelFlag = true;
+  isSpeakingAll = false;
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  document.getElementById('speakAllBtn').style.display = 'inline-block';
+  document.getElementById('stopSpeakBtn').style.display = 'none';
+  document.querySelectorAll('.word-card').forEach(c => c.style.outline = 'none');
+}
+
+function toggleLoopSpeak() {
+  loopSpeakEnabled = !loopSpeakEnabled;
+  localStorage.setItem('tantan_v4_loopSpeak', loopSpeakEnabled ? '1' : '0');
+  const btn = document.getElementById('loopSpeakBtn');
+  if (btn) {
+    btn.classList.toggle('active', loopSpeakEnabled);
+    btn.innerText = loopSpeakEnabled ? '🔁 循环中' : '🔁 循环朗读';
+  }
+}
+
+// ==================== 弹窗控制 ====================
+function showModal() {
+  renderFolderSelect('pageFolderSelect');
+  document.getElementById('modal').style.display = 'flex';
+}
+function hideModal() { document.getElementById('modal').style.display = 'none'; }
+
+function showMoveModal(pageIdx, event) {
+  event.stopPropagation();
+  movingPageIndex = pageIdx;
+  const page = pages[pageIdx];
+  document.getElementById('movePageTargetName').innerText = `页面：${page.title}`;
+  renderFolderSelect('moveFolderSelect', page.folderId);
+  document.getElementById('movePageModal').style.display = 'flex';
+}
+function hideMoveModal() { document.getElementById('movePageModal').style.display = 'none'; }
+
+function submitMovePage() {
+  const selectedFolderId = document.getElementById('moveFolderSelect').value;
+  pages[movingPageIndex].folderId = selectedFolderId;
+  saveToLocal(); renderSidebar(); hideMoveModal();
+}
+
+function showWordEditModal(isEdit = false, index = -1, targetGroupId = null) {
+  const modal = document.getElementById('wordEditModal');
+  const title = document.getElementById('wordModalTitle');
+  const inputEn = document.getElementById('editWordEn');
+  const inputPos = document.getElementById('editWordPos');
+  const inputCn = document.getElementById('editWordCn');
+
+  editingWordIndex = index;
+  innerTargetGroupId = targetGroupId;
+  modal.style.display = 'flex';
+  if (isEdit && index > -1) {
+    title.innerText = "修改单词信息";
+    const wordObj = pages[activePageIndex].words[index];
+    inputEn.value = wordObj.en;
+    inputPos.value = wordObj.pos;
+    inputCn.value = wordObj.cn;
+    inputEn.disabled = false;
+  } else if (targetGroupId) {
+    title.innerText = "在此易混框中强行吸纳新词";
+    inputEn.value = ""; inputPos.value = "adj."; inputCn.value = "";
+    inputEn.disabled = false;
+  } else {
+    title.innerText = "添加新单词到本页";
+    inputEn.value = ""; inputPos.value = "adj."; inputCn.value = "";
+    inputEn.disabled = false;
+  }
+  setTimeout(() => inputEn.focus(), 100);
+}
+function hideWordEditModal() {
+  document.getElementById('wordEditModal').style.display = 'none';
+  innerTargetGroupId = null;
+}
+function showAddWordModal() { showWordEditModal(false); }
+
+// ==================== 自动翻译 & 词性识别 (v2 多源增强版) ====================
+
+// 词性映射表（比旧版多覆盖 2x 的词性类型）
+const POS_MAP = {
+  'noun': 'n.', 'verb': 'v.', 'adjective': 'adj.', 'adverb': 'adv.',
+  'preposition': 'prep.', 'conjunction': 'conj.', 'interjection': 'interj.',
+  'pronoun': 'pron.', 'determiner': 'det.', 'numeral': 'num.',
+  'article': 'art.', 'auxiliary': 'aux.', 'particle': 'part.',
+  'modal': 'aux.', 'infinitive': 'v.', 'gerund': 'n.', 'phrasal-verb': 'v.',
+  'idiom': 'unk.', 'abbreviation': 'unk.', 'prefix': 'unk.', 'suffix': 'unk.'
+};
+
+// 基于后缀的词性启发式规则（覆盖面远超词典API）
+function guessPosBySuffix(word) {
+  const w = word.toLowerCase();
+  if (w.length < 3) return 'unk.';
+  // 名词后缀
+  if (/(tion|sion|ment|ness|ity|ance|ence|hood|ship|dom|ology|graphy|metry|nomy|ics|ture|sure|cy|ry|er|or|ist|ism|sis|ium|let|ette|eer|ess|ant|ent|ure|age|al|th|sis|opsy|oma|osis|itis|emia|lysis|pathy|plasty|ectomy|otomy|scopy|gram|graph|meter|scope|sphere|cide|xion|sure|zure)$/.test(w)) return 'n.';
+  // 形容词后缀
+  if (/(able|ible|al|ial|ical|ful|ous|ious|eous|uous|ive|ative|itive|less|like|some|ese|ian|ic|ory|ary|ate|ed|ing|y|ish|esque|ulent|escent)$/.test(w)) return 'adj.';
+  // 动词后缀
+  if (/(ify|ize|ise|ate|en|ed|ing)$/.test(w)) return 'v.';
+  // 副词后缀
+  if (/(ly|wise|ward|wards|where|fold|ways|time)$/.test(w)) return 'adv.';
+  // 以常见动词为基础
+  if (/^(be|have|do|say|go|get|make|know|think|take|see|come|want|use|find|give|tell|work|call|try|ask|need|feel|become|leave|put|mean|keep|let|begin|seem|help|show|hear|play|run|move|live|believe|bring|happen|write|sit|stand|lose|pay|meet|include|continue|set|learn|change|lead|understand|watch|follow|stop|create|speak|read|allow|add|spend|grow|open|walk|win|teach|offer|remember|consider|appear|buy|serve|die|send|build|stay|fall|cut|reach|kill|remain|suggest|raise|pass|sell|require|report|decide|pull|develop|produce|eat|cover|cause|wait|expect|cross|drop|pick|push|throw|catch|draw|drive|fly|hit|hold|lie|ride|ring|rise|sing|swim|wake|wear|win|worry)$/.test(w)) return 'v.';
+  // 以er/or结尾大概率是名词（动作执行者）
+  if (/(er|or|ar)$/.test(w) && w.length > 3) return 'n.';
+  return 'unk.';
+}
+
+// ---- 翻译 API 层 (3 重回退) ----
+async function translateViaGoogle(word) {
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&dt=md&q=${encodeURIComponent(word)}`;
+  const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
+  if (!res.ok) throw new Error('Google HTTP ' + res.status);
+  const data = await res.json();
+  // 解析所有翻译片段，合并得到完整翻译
+  if (data[0] && Array.isArray(data[0]) && data[0].length > 0) {
+    const parts = data[0].map(seg => (seg && seg[0]) ? seg[0].trim() : '').filter(Boolean);
+    const merged = parts.join('').replace(/\s+/g, '');
+    if (merged && merged !== word.toLowerCase()) return merged;
+  }
+  throw new Error('Google empty result');
+}
+
+async function translateViaMyMemory(word) {
+  const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=en|zh-CN&de=nibblergames@gmail.com`;
+  const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
+  if (!res.ok) throw new Error('MyMemory HTTP ' + res.status);
+  const data = await res.json();
+  if (data.responseStatus === 200 && data.responseData?.translatedText?.trim()) {
+    const text = data.responseData.translatedText.trim();
+    // MyMemory 偶尔返回未翻译的英文
+    if (text !== word.toLowerCase() && !/^[a-zA-Z\s\-']+$/.test(text)) return text;
+  }
+  throw new Error('MyMemory no translation');
+}
+
+async function translateViaLibreTranslate(word) {
+  // 使用 mirror 实例
+  const url = `https://translate.argosopentech.com/translate`;
+  const res = await fetch(url, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ q: word, source: 'en', target: 'zh', format: 'text' }),
+    signal: AbortSignal.timeout(8000)
+  });
+  if (!res.ok) throw new Error('Libre HTTP ' + res.status);
+  const data = await res.json();
+  if (data.translatedText?.trim() && data.translatedText.trim() !== word) return data.translatedText.trim();
+  throw new Error('Libre empty');
+}
+
+async function fetchTranslation(word) {
+  const backends = [
+    { name: 'google', fn: () => translateViaGoogle(word) },
+    { name: 'mymemory', fn: () => translateViaMyMemory(word) },
+    { name: 'libre', fn: () => translateViaLibreTranslate(word) },
+  ];
+  for (const backend of backends) {
+    try {
+      const result = await backend.fn();
+      if (result && result.length > 0 && result.length < 120) return result;
+    } catch (e) { /* 静默回退到下一个源 */ }
+  }
+  return null;
+}
+
+// ---- 词典 API 层 (增强解析) ----
+async function fetchDictInfo(word) {
+  try {
+    const url = `https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(word)}`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(6000) });
+    if (!res.ok) throw new Error('Dict HTTP ' + res.status);
+    const data = await res.json();
+    if (data[0] && data[0].meanings && data[0].meanings.length > 0) {
+      // 取第一个（最常用）词性
+      const primary = data[0].meanings[0];
+      let pos = POS_MAP[primary.partOfSpeech] || (primary.partOfSpeech?.slice(0, 3) + '.') || 'unk.';
+      // 也检查是否有第2、第3个不同词性的meaning（如 affect: v. + n.）
+      const allPos = new Set();
+      data[0].meanings.forEach(m => {
+        const p = POS_MAP[m.partOfSpeech] || (m.partOfSpeech?.slice(0, 3) + '.');
+        if (p && p !== 'unk.') allPos.add(p);
+        // 收集中文翻译线索（部分词典条目含中文）
+        m.definitions?.forEach(d => {
+          if (d.definition && /[一-鿿]/.test(d.definition)) {
+            allPos._cnHint = allPos._cnHint || d.definition;
+          }
+        });
+      });
+      if (allPos.size > 0) pos = [...allPos][0]; // 优先第一个
+      return allPos._cnHint ? { pos, cn: allPos._cnHint } : { pos };
+    }
+  } catch (e) { /* 静默失败 */ }
+  return null;
+}
+
+// ---- 百度翻译 (sug 接口, JSONP 方式, 无需 API key) ----
+// 用 <script> 加载绕过 CORS，file:// 页面也能直接调用。返回的释义自带词性。
+// 注意：若百度接口不可用/超时，会返回 null，由上层回退到 Google/词典 等来源。
+function baiduFetch(word, timeoutMs = 3000) {
+  return new Promise((resolve, reject) => {
+    const cbName = '__baiduCb_' + Math.random().toString(36).slice(2, 10);
+    let done = false;
+    const timer = setTimeout(() => {
+      if (!done) { done = true; cleanup(); reject(new Error('baidu timeout')); }
+    }, timeoutMs);
+    function cleanup() {
+      clearTimeout(timer);
+      const el = document.getElementById(cbName);
+      if (el) el.remove();
+      delete window[cbName];
+    }
+    window[cbName] = (data) => {
+      if (done) return;
+      done = true;
+      cleanup();
+      try { resolve(data); } catch (e) { reject(e); }
+    };
+    const script = document.createElement('script');
+    script.id = cbName;
+    script.src = 'https://fanyi.baidu.com/sug?kw=' + encodeURIComponent(word) + '&cb=' + cbName;
+    script.onerror = () => {
+      if (!done) { done = true; cleanup(); reject(new Error('baidu script error')); }
+    };
+    document.head.appendChild(script);
+  });
+}
+
+const BAIDU_POS_SET = new Set(['n','v','vt','vi','adj','adv','prep','conj','pron','num','int','aux','art','abbr']);
+
+/** 判断某个标记是否是合法词性缩写（避免把译文里的英文误当成词性） */
+function isBaiduPosToken(tok) {
+  const first = tok.replace(/\s*&\s*.*$/, '').toLowerCase().replace(/\.$/, '');
+  return BAIDU_POS_SET.has(first);
+}
+
+/** 把百度释义字符串拆成 (词性, 释义) 段：如 "vt.& vi. 跑; 移动 n. 奔跑" → [{pos:'vt.& vi.',text:'跑; 移动'},...] */
+function parseBaiduSenses(v) {
+  const segs = [];
+  const re = /([a-z]{1,6}\.(?:\s*&\s*[a-z]{1,6}\.)*)\s*/gi;
+  let m, lastPos = null, lastIdx = 0;
+  while ((m = re.exec(v)) !== null) {
+    const tok = m[1];
+    if (!isBaiduPosToken(tok)) continue; // 不是词性标记 → 忽略，不拆分
+    if (lastPos !== null) {
+      const text = v.slice(lastIdx, m.index).trim();
+      if (text) segs.push({ pos: lastPos, text });
+    }
+    lastPos = tok;
+    lastIdx = m.index + m[0].length;
+  }
+  if (lastPos !== null) {
+    const text = v.slice(lastIdx).trim();
+    if (text) segs.push({ pos: lastPos, text });
+  }
+  return segs;
+}
+
+/** 把百度的词性缩写映射到 app 支持的 adj./v./n./unk. */
+function mapBaiduPos(tok) {
+  const first = (tok || '').replace(/&.*$/, '').trim().toLowerCase();
+  if (first.startsWith('n')) return 'n.';
+  if (first.startsWith('v')) return 'v.';
+  if (first.startsWith('adj')) return 'adj.';
+  return 'unk.';
+}
+
+/** 百度查询：返回 { pos, cn } 或 null */
+async function fetchBaiduInfo(word) {
+  try {
+    const data = await baiduFetch(word);
+    if (!data || data.errno !== 0 || !Array.isArray(data.data) || data.data.length === 0) return null;
+
+    // 优先选择与输入词形完全一致的条目（如小写 apple 不取大写的 Apple）
+    let entry = null;
+    const exact = data.data.find(e => e.k === word.trim());
+    if (exact) entry = exact;
+    else {
+      const ci = data.data.find(e => e.k && e.k.toLowerCase() === word.trim().toLowerCase());
+      entry = ci || data.data[0];
+    }
+
+    if (!entry || !entry.v) return null;
+    return baiduVToInfo(word, entry.v);
+  } catch (e) {
+    console.warn('baidu translate failed:', e);
+    return null;
+  }
+}
+
+/** 把百度某条释义 v 解析成 {pos, cn}；无词性标记时（如词组 look after → "照顾; 照料"）整段当释义 */
+function baiduVToInfo(word, v) {
+  const segs = parseBaiduSenses(v);
+  let pos = 'unk.';
+  if (segs.length > 0) {
+    // 词性：取第一个段，若不在支持范围内则找第一个能映射到支持的
+    pos = mapBaiduPos(segs[0].pos);
+    if (pos === 'unk.') {
+      for (const s of segs) { const p = mapBaiduPos(s.pos); if (p !== 'unk.') { pos = p; break; } }
+    }
+  }
+  // 释义：有词性段则合并各段；无词性则整段当释义（词组常见）
+  const raw = segs.length > 0 ? segs.map(s => s.text).join('；') : v;
+  const cn = raw
+    .replace(/\s+/g, '')
+    .replace(/;/g, '；')
+    .replace(/[；]+/g, '；')
+    .replace(/[；]+$/, '')
+    .slice(0, 120);
+  if (!cn || cn === word.trim().toLowerCase()) return null;
+  return { pos, cn };
+}
+
+// ---- 词组识别（批量导入用）----
+/** 以这些词结尾的 2-3 连词，几乎都是语法碎片（如 for you / look at me） */
+const PHRASE_BAD_END = new Set(['you','me','him','her','us','them','my','your','his','our','their','its','this','that']);
+/** 以这些词开头的主语+动词碎片（如 he has / she is），不是词汇 */
+const PHRASE_BAD_START = new Set(['i','you','he','she','we','they','it','there']);
+/** 常见动词（用于判断是否更像动词短语，提高识别优先级） */
+const PHRASE_VERBS = new Set(['be','have','do','say','go','get','make','know','think','take','see','come','want','use','find','give','tell','work','call','try','ask','need','feel','become','leave','put','mean','keep','let','begin','seem','help','show','hear','play','run','move','live','believe','bring','happen','write','sit','stand','lose','pay','meet','include','continue','set','learn','change','lead','understand','watch','follow','stop','create','speak','read','allow','add','spend','grow','open','walk','win','teach','offer','remember','consider','appear','buy','serve','die','send','build','stay','fall','cut','reach','kill','remain','suggest','raise','pass','sell','require','report','decide','pull','develop','produce','eat','cover','cause','wait','expect','cross','drop','pick','push','throw','catch','draw','drive','fly','hit','hold','lie','ride','ring','rise','sing','swim','wake','wear','worry','hand','check','figure','deal','hang','fill','point','sort','break','carry']);
+/** 常见小品词/介词（动词短语多以它们结尾，如 give up / look after） */
+const PHRASE_PARTICLES = new Set(['on','off','up','down','in','out','at','to','for','with','after','about','over','into','away','back','by','across','through','around','along','of','from']);
+
+/** 词组候选的"像词组"评分：有实义词 + 动词开头 + 小品词结尾 加分，用于长文本里优先查询 */
+function phraseScore(p) {
+  const ws = p.split(' ');
+  let s = 0;
+  if (ws.some(w => w.length >= 4)) s += 2;
+  if (PHRASE_VERBS.has(ws[0])) s += 2;
+  if (PHRASE_PARTICLES.has(ws[ws.length - 1])) s += 1;
+  return s;
+}
+
+/** 生成文中的 2-3 连词候选，排除明显语法碎片（to+动词、代词开头/结尾） */
+function buildPhraseCandidates(tokens) {
+  const seen = new Set();
+  const cands = [];
+  for (let i = 0; i < tokens.length; i++) {
+    for (let L = 2; L <= 3; L++) {
+      if (i + L > tokens.length) break;
+      const p = tokens.slice(i, i + L).join(' ').toLowerCase();
+      if (seen.has(p)) continue;
+      seen.add(p);
+      const ws = p.split(' ');
+      if (PHRASE_BAD_START.has(ws[0])) continue;            // he has / she is 等
+      if (L === 2 && ws[0] === 'to') continue;              // "to + 动词" 的不定式碎片
+      if (PHRASE_BAD_END.has(ws[ws.length - 1])) continue;   // 以代词等结尾的碎片
+      cands.push(p);
+    }
+  }
+  return cands;
+}
+
+/** 批量问百度，只保留返回条目里能完全匹配词形的词组，返回 Map<词组, {pos,cn}> */
+async function detectPhrases(tokens, onProgress) {
+  // 按"像词组的程度"排序，优先查询真正可能成为词组的候选（上限 100）
+  const cands = buildPhraseCandidates(tokens)
+    .map((p, idx) => ({ p, idx, score: phraseScore(p) }))
+    .sort((a, b) => (b.score - a.score) || (a.idx - b.idx))
+    .map(x => x.p)
+    .slice(0, 100);
+  const found = new Map();
+  const BATCH = 6;
+  for (let i = 0; i < cands.length; i += BATCH) {
+    if (onProgress) onProgress(Math.min(i + BATCH, cands.length), cands.length);
+    const batch = cands.slice(i, i + BATCH);
+    const results = await Promise.all(batch.map(p => baiduFetch(p).then(data => {
+      if (!data || data.errno !== 0 || !Array.isArray(data.data)) return null;
+      const entry = data.data.find(e => e.k && e.k.toLowerCase() === p);
+      if (!entry || !entry.v) return null;
+      const info = baiduVToInfo(p, entry.v);
+      return info ? [p, info] : null;
+    }).catch(() => null)));
+    results.forEach(r => { if (r) found.set(r[0], r[1]); });
+  }
+  return found;
+}
+
+// ---- 核心：增强版单词信息获取 (百度优先 + 多源回退) ----
+async function getFullWordInfo(word) {
+  const cleanWord = word.trim();
+  if (!cleanWord) return { pos: 'unk.', cn: '未知' };
+
+  // 百度优先：一次请求同时拿到词性 + 释义（词典级，比单一翻译更准）
+  const baidu = await fetchBaiduInfo(cleanWord);
+  if (baidu && baidu.cn && baidu.cn !== '未知') {
+    return { pos: baidu.pos, cn: baidu.cn };
+  }
+
+  // 百度失败 → 并行请求词典 + 翻译（原有多源方案）
+  const [dictResult, transResult] = await Promise.allSettled([
+    fetchDictInfo(cleanWord),
+    fetchTranslation(cleanWord),
+  ]);
+
+  let pos = 'unk.';
+  let cn = '未知';
+
+  if (dictResult.status === 'fulfilled' && dictResult.value) {
+    pos = dictResult.value.pos || 'unk.';
+    // 如果词典API返回了中文定义，优先使用
+    if (dictResult.value.cn) cn = dictResult.value.cn;
+  }
+
+  if (transResult.status === 'fulfilled' && transResult.value) {
+    if (cn === '未知') cn = transResult.value;
+  }
+
+  // 词性仍然未知时，使用后缀启发式规则
+  if (pos === 'unk.') {
+    pos = guessPosBySuffix(cleanWord);
+  }
+
+  // 简化词性体系：仅保留 adj./v./n./unk. 四种
+  if (!['adj.', 'n.', 'v.', 'unk.'].includes(pos)) pos = 'unk.';
+
+  return { pos, cn };
+}
+
+// ---- 单词输入框：自动检测 ----
+document.getElementById('editWordEn').addEventListener('blur', async function() {
+  if (editingWordIndex === -1 && this.value.trim()) {
+    const tip = document.getElementById('singleLoadingTips');
+    const posSelect = document.getElementById('editWordPos');
+    const cnInput = document.getElementById('editWordCn');
+    tip.style.display = 'block';
+    const info = await getFullWordInfo(this.value.trim());
+    if (info.cn !== '未知') {
+      const allowedPos = ['adj.', 'n.', 'v.', 'unk.'];
+      posSelect.value = allowedPos.includes(info.pos) ? info.pos : 'unk.';
+      cnInput.value = info.cn;
+    }
+    tip.style.display = 'none';
+  }
+});
+
+// ==================== 文件夹相关 ====================
+function renderFolderSelect(elementId, currentFolderId = "") {
+  const select = document.getElementById(elementId);
+  select.innerHTML = '<option value="">📄 根目录 (不归入文件夹)</option>';
+  folders.forEach(f => {
+    const opt = document.createElement('option');
+    opt.value = f.id;
+    opt.innerText = `📁 ${f.name}`;
+    if (f.id === currentFolderId) opt.selected = true;
+    select.appendChild(opt);
+  });
+}
+
+function addFolder() {
+  const name = prompt("请输入新建文件夹的名称：");
+  if (!name || !name.trim()) return;
+  folders.push({ id: 'f_' + Date.now(), name: name.trim() });
+  saveToLocal(); renderSidebar();
+}
+
+function toggleFolder(folderId) {
+  collapsedFolders[folderId] = !collapsedFolders[folderId];
+  localStorage.setItem('tantan_v4_collapsed', JSON.stringify(collapsedFolders));
+  renderSidebar();
+}
+
+function renameFolder(folderId, event) {
+  event.stopPropagation();
+  const target = folders.find(f => f.id === folderId);
+  const newName = prompt("请输入文件夹的新名称：", target.name);
+  if (newName && newName.trim()) { target.name = newName.trim(); saveToLocal(); renderSidebar(); }
+}
+
+function deleteFolder(folderId, event) {
+  event.stopPropagation();
+  if (confirm("确定要删除这个文件夹吗？\n(提示：文件夹内的单词集会安全退回到根目录)")) {
+    pages.forEach(p => { if (p.folderId === folderId) p.folderId = ""; });
+    folders = folders.filter(f => f.id !== folderId);
+    delete collapsedFolders[folderId];
+    saveToLocal(); renderSidebar();
+  }
+}
+
+function moveFolder(index, step, event) {
+  event.stopPropagation();
+  const newIndex = index + step;
+  if (newIndex < 0 || newIndex >= folders.length) return;
+  [folders[index], folders[newIndex]] = [folders[newIndex], folders[index]];
+  saveToLocal(); renderSidebar();
+}
+
+// ==================== 侧边栏 ====================
+function renderSidebar() {
+  const list = document.getElementById('pageList');
+  list.innerHTML = "";
+
+  folders.forEach((folder, folderIdx) => {
+    const folderDiv = document.createElement('div');
+    folderDiv.className = 'folder-group';
+    const isCollapsed = collapsedFolders[folder.id] || false;
+    folderDiv.innerHTML = `
+      <div class="folder-header" onclick="toggleFolder('${folder.id}')">
+        <span class="folder-title">${isCollapsed ? '📁' : '📂'} ${folder.name}</span>
+        <div class="folder-controls">
+          <span onclick="renameFolder('${folder.id}', event)">✎ 改名</span>
+          <span onclick="moveFolder(${folderIdx}, -1, event)" title="上移">🔼</span>
+          <span onclick="moveFolder(${folderIdx}, 1, event)" title="下移">🔽</span>
+          <span onclick="deleteFolder('${folder.id}', event)">🗑️</span>
+        </div>
+      </div>
+      <div id="container_${folder.id}" class="folder-content ${isCollapsed ? 'collapsed' : ''}"></div>
+    `;
+    list.appendChild(folderDiv);
+  });
+
+  const rootDiv = document.createElement('div');
+  rootDiv.id = 'container_root';
+  list.appendChild(rootDiv);
+
+  pages.forEach((page, i) => {
+    const div = document.createElement('div');
+    div.className = `page-item ${i === activePageIndex ? 'active' : ''}`;
+    div.innerHTML = `
+      <span onclick="loadPage(${i})" style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${page.isClusterPage ? '🧩' : '📄'} ${page.title} (${page.words.length})</span>
+      <div class="page-controls">
+        <span onclick="showMoveModal(${i}, event)" title="移动到文件夹">📁</span>
+        <span onclick="movePage(${i}, -1, event)">🔼</span>
+        <span onclick="movePage(${i}, 1, event)">🔽</span>
+      </div>
+    `;
+    const container = page.folderId && document.getElementById(`container_${page.folderId}`)
+      ? document.getElementById(`container_${page.folderId}`)
+      : document.getElementById('container_root');
+    container.appendChild(div);
+  });
+}
+
+function movePage(index, step, event) {
+  event.stopPropagation();
+  const newIndex = index + step;
+  if (newIndex < 0 || newIndex >= pages.length) return;
+  [pages[index], pages[newIndex]] = [pages[newIndex], pages[index]];
+  if (activePageIndex === index) activePageIndex = newIndex;
+  else if (activePageIndex === newIndex) activePageIndex = index;
+  saveToLocal(); renderSidebar();
+}
+
+function renamePage() {
+  const curPage = pages[activePageIndex];
+  const newName = prompt("请输入新页面名称", curPage.title);
+  if (newName && newName.trim()) {
+    curPage.title = newName.trim();
+    document.getElementById('currentPageTitle').innerText = curPage.title;
+    saveToLocal(); renderSidebar();
+  }
+}
+
+function loadPage(index) {
+  activePageIndex = index;
+  localStorage.setItem('tantan_v4_activePage', index);
+  document.getElementById('welcome').style.display = 'none';
+  document.getElementById('appBody').style.display = 'block';
+  document.getElementById('currentPageTitle').innerText = pages[index].title;
+  // 同步筛选页签 UI 到当前的筛选状态（不再重置为"全部"）
+  document.querySelectorAll('.filter-tabs .tab').forEach(t => t.classList.remove('active'));
+  const filterOrder = ['all', 'need', 'done', 'unfamiliar'];
+  const filterIdx = filterOrder.indexOf(currentFilter);
+  const filterTabs = document.querySelectorAll('.filter-tabs .tab');
+  if (filterIdx >= 0 && filterTabs[filterIdx]) filterTabs[filterIdx].classList.add('active');
+  // 同步词性筛选页签 UI
+  document.querySelectorAll('.pos-tab').forEach(t => t.classList.remove('active'));
+  const posOrder = ['all', 'n.', 'v.', 'adj.', 'adv.', 'unk.'];
+  const posIdx = posOrder.indexOf(currentPosFilter);
+  const posTabs = document.querySelectorAll('.pos-tab');
+  if (posIdx >= 0 && posTabs[posIdx]) posTabs[posIdx].classList.add('active');
+  renderWords();
+  renderSidebar();
+}
+
+// ==================== 页面 & 单词操作 ====================
+async function savePage() {
+  const title = document.getElementById('pageTitleInput').value || "未命名";
+  const folderId = document.getElementById('pageFolderSelect').value || "";
+  const text = document.getElementById('rawTextInput').value;
+  if (!text.trim()) return;
+  const btn = document.getElementById('submitBtn');
+  const tip = document.getElementById('loadingTips');
+  btn.disabled = true; tip.style.display = 'block';
+
+  const tokens = text.match(/[a-zA-Z']+/g) || [];
+  tip.innerText = '正在识别词组...';
+
+  // 1) 识别词组（百度验证，最多 100 个候选；词组整体作为一个词条，不再拆成单词）
+  const phrases = await detectPhrases(tokens, (done, total) => {
+    tip.innerText = `正在识别词组... ${done} / ${total}`;
+  });
+
+  // 2) 贪心组装：优先匹配最长的词组，其余按单词处理
+  const items = []; // {text, info?, isPhrase}
+  for (let i = 0; i < tokens.length;) {
+    let matched = false;
+    for (let L = 3; L >= 2; L--) {
+      if (i + L > tokens.length) continue; // 这个长度越界，继续试更短的（不能 break，否则漏掉文末词组）
+      const p = tokens.slice(i, i + L).join(' ').toLowerCase();
+      if (phrases.has(p)) {
+        items.push({ text: tokens.slice(i, i + L).join(' '), info: phrases.get(p), isPhrase: true });
+        i += L; matched = true; break;
+      }
+    }
+    if (!matched) { items.push({ text: tokens[i], info: null, isPhrase: false }); i++; }
+  }
+
+  // 3) 按词条去重（保留原大小写），词组直接用已识别的释义
+  const wordObjects = [];
+  const seen = new Set();
+  items.forEach(it => {
+    const key = it.text.toLowerCase();
+    if (seen.has(key)) return;
+    seen.add(key);
+    wordObjects.push({ en: it.text, pos: it.info ? it.info.pos : 'unk.', cn: it.info ? it.info.cn : '未知', revealed: false, status: 0, unfamiliar: false });
+  });
+
+  // 4) 批量翻译剩余的单个单词（每批 6 个并发，规避限流）
+  const needInfo = wordObjects.filter(w => w.cn === '未知');
+  const BATCH = 6;
+  for (let i = 0; i < needInfo.length; i += BATCH) {
+    const batch = needInfo.slice(i, i + BATCH);
+    tip.innerText = `正在识别词性并翻译... ${Math.min(i + BATCH, needInfo.length)} / ${needInfo.length}`;
+    const results = await Promise.all(batch.map(w => getFullWordInfo(w.en)));
+    results.forEach((info, j) => { batch[j].pos = info.pos; batch[j].cn = info.cn; });
+  }
+
+  pages.push({ title, folderId, words: wordObjects });
+  saveToLocal(); renderSidebar();
+  hideModal();
+  btn.disabled = false; tip.style.display = 'none';
+  loadPage(pages.length - 1);
+}
+
+async function submitWordForm() {
+  const en = document.getElementById('editWordEn').value.trim();
+  let pos = document.getElementById('editWordPos').value.trim() || "unk.";
+  let cn = document.getElementById('editWordCn').value.trim();
+  if (!en) { alert("请输入英文单词"); return; }
+  if (!cn) { alert("请输入中文翻译"); return; }
+
+  if (editingWordIndex > -1) {
+    const wordItem = pages[activePageIndex].words[editingWordIndex];
+    wordItem.en = en; wordItem.pos = pos; wordItem.cn = cn;
+    if (pages[activePageIndex].isClusterPage && wordItem.groupId) {
+      let targetGroup = clusterGroups.find(g => g.id === wordItem.groupId);
+      if (targetGroup) {
+        let staticWord = targetGroup.words.find(w => w.en.toLowerCase() === en.toLowerCase());
+        if (staticWord) { staticWord.pos = pos; staticWord.cn = cn; }
+      }
+    }
+  } else if (innerTargetGroupId) {
+    let targetGroup = clusterGroups.find(g => g.id === innerTargetGroupId);
+    if (targetGroup) {
+      if (!targetGroup.words.some(w => w.en.toLowerCase() === en.toLowerCase())) {
+        targetGroup.words.push({ en, pos, cn });
+      }
+      pages[activePageIndex].words.push({ en, pos, cn, revealed: false, status: 0, unfamiliar: false, groupId: innerTargetGroupId });
+    }
+  } else {
+    pages[activePageIndex].words.push({ en, pos, cn, revealed: false, status: 0, unfamiliar: false });
+  }
+  saveToLocal(); renderWords(); renderSidebar(); hideWordEditModal();
+}
+
+function deleteSingleWord(wordIdx, event) {
+  event.stopPropagation();
+  const wordItem = pages[activePageIndex].words[wordIdx];
+  if (pages[activePageIndex].isClusterPage) {
+    if (confirm(`确定要把单词 "${wordItem.en}" 从当前易混群组中移除吗？(不会删除普通页里的该单词)`)) {
+      if (wordItem.groupId) {
+        let targetGroup = clusterGroups.find(g => g.id === wordItem.groupId);
+        if (targetGroup) {
+          targetGroup.words = targetGroup.words.filter(w => w.en.toLowerCase() !== wordItem.en.toLowerCase());
+        }
+      }
+      pages[activePageIndex].words.splice(wordIdx, 1);
+      saveToLocal(); renderWords(); renderSidebar();
+    }
+  } else {
+    if (confirm(`确定要从当前页删除单词 "${wordItem.en}" 吗？`)) {
+      pages[activePageIndex].words.splice(wordIdx, 1);
+      saveToLocal(); renderWords(); renderSidebar();
+    }
+  }
+}
+
+function deleteCurrentPage() {
+  if (confirm("确定删除本页吗？")) {
+    if (pages[activePageIndex].isClusterPage) {
+      clusterGroups = [];
+      localStorage.removeItem('tantan_v5_clusters');
+    }
+    pages.splice(activePageIndex, 1);
+    saveToLocal();
+    location.reload();
+  }
+}
+
+// ==================== 筛选 & 单词状态 ====================
+function setFilter(f) {
+  currentFilter = f;
+  localStorage.setItem('tantan_v4_filter', f);
+  document.querySelectorAll('.filter-tabs .tab').forEach(t => t.classList.remove('active'));
+  event.target.classList.add('active');
+  renderWords();
+}
+
+function setPosFilter(f) {
+  currentPosFilter = f;
+  localStorage.setItem('tantan_v4_posFilter', f);
+  document.querySelectorAll('.pos-tab').forEach(t => t.classList.remove('active'));
+  event.target.classList.add('active');
+  renderWords();
+}
+
+function toggleReveal(idx, el) {
+  const item = pages[activePageIndex].words[idx];
+  item.revealed = !item.revealed;
+  if (item.revealed) {
+    el.classList.add('reveal');
+    el.title = item.cn;
+  } else {
+    el.classList.remove('reveal');
+    el.removeAttribute('title');
+  }
+  // 点击显示中文时自动朗读英文单词
+  if (item.revealed && !isSpeakingAll) {
+    const card = el.closest('.word-card');
+    const speakBtn = card ? card.querySelector('.speak-btn') : null;
+    speakWord(item.en, speakBtn);
+  }
+  saveToLocal();
+}
+
+function setStatus(idx, status) {
+  const item = pages[activePageIndex].words[idx];
+  item.status = (item.status === status) ? 0 : status;
+  saveToLocal(); renderWords();
+}
+
+function toggleUnfamiliar(idx) {
+  const item = pages[activePageIndex].words[idx];
+  item.unfamiliar = !item.unfamiliar;
+  saveToLocal(); renderWords();
+}
+
+function shuffleCurrentPage() {
+  const currentPage = pages[activePageIndex];
+  if (currentPage.isClusterPage) {
+    let groupsMap = {};
+    currentPage.words.forEach(w => {
+      const gId = w.groupId || 'orphan';
+      if (!groupsMap[gId]) groupsMap[gId] = [];
+      groupsMap[gId].push(w);
+    });
+    for (let gId in groupsMap) { groupsMap[gId].sort(() => Math.random() - 0.5); }
+    let groupsArray = Object.values(groupsMap).sort(() => Math.random() - 0.5);
+    currentPage.words = groupsArray.flat();
+  } else {
+    currentPage.words.sort(() => Math.random() - 0.5);
+  }
+  currentPage.words.forEach(w => w.revealed = false);
+  renderWords();
+}
+
+// ==================== 渲染单词卡片 ====================
+function renderWords() {
+  const grid = document.getElementById('wordGrid');
+  grid.innerHTML = "";
+  const currentPage = pages[activePageIndex];
+  const words = currentPage.words;
+
+  // 统计
+  let countAll = words.length;
+  let countNeed = words.filter(w => w.status === 1).length;
+  let countDone = words.filter(w => w.status === 2).length;
+  let countUnfamiliar = words.filter(w => w.unfamiliar).length;
+
+  document.getElementById('count-all').innerText = countAll;
+  document.getElementById('count-need').innerText = countNeed;
+  document.getElementById('count-done').innerText = countDone;
+  document.getElementById('count-unfamiliar').innerText = countUnfamiliar;
+
+  document.getElementById('shuffleBtn').style.display = 'block';
+
+  if (currentPage.isClusterPage) {
+    document.getElementById('addSingleWordBtn').style.display = 'none';
+    document.getElementById('deletePageBtn').style.display = 'block';
+    grid.className = 'cluster-grid';
+
+    let groupContainers = {};
+    let groupOrder = [];
+    words.forEach((item, idx) => {
+      if (currentFilter === 'need' && item.status !== 1) return;
+      if (currentFilter === 'done' && item.status !== 2) return;
+      if (currentFilter === 'unfamiliar' && !item.unfamiliar) return;
+      if (currentPosFilter !== 'all' && item.pos !== currentPosFilter) return;
+
+      const gId = item.groupId || 'orphan';
+      if (!groupContainers[gId]) { groupContainers[gId] = []; groupOrder.push(gId); }
+      groupContainers[gId].push({ item, idx });
+    });
+
+    // 按组大小降序排列
+    groupOrder.sort((a, b) => groupContainers[b].length - groupContainers[a].length);
+
+    groupOrder.forEach(gId => {
+      const group = clusterGroups.find(g => g.id === gId);
+      const reason = (group && group.reason) ? group.reason : '编辑距离匹配';
+      const count = groupContainers[gId].length;
+
+      const outerBox = document.createElement('div');
+      outerBox.className = 'cluster-group-box';
+
+      // 标题栏
+      const header = document.createElement('div');
+      header.className = 'cluster-group-header';
+      header.innerHTML = `
+        <span class="cluster-group-reason">🔗 ${reason}</span>
+        <span class="cluster-group-count">${count} 词</span>
+        <span class="cluster-group-arrow">▼</span>
+      `;
+      header.onclick = () => {
+        outerBox.classList.toggle('collapsed');
+      };
+
+      // 单词列表容器
+      const body = document.createElement('div');
+      body.className = 'cluster-group-body';
+      groupContainers[gId].forEach(node => {
+        const card = createCardDOM(node.item, node.idx);
+        body.appendChild(card);
+      });
+
+      // 添加按钮
+      const addInsideBtn = document.createElement('div');
+      addInsideBtn.className = 'cluster-add-inside-btn';
+      addInsideBtn.innerText = '➕ 往组内吸纳单词';
+      addInsideBtn.onclick = (e) => { e.stopPropagation(); showWordEditModal(false, -1, gId); };
+      body.appendChild(addInsideBtn);
+
+      outerBox.appendChild(header);
+      outerBox.appendChild(body);
+      grid.appendChild(outerBox);
+    });
+  } else {
+    document.getElementById('addSingleWordBtn').style.display = 'block';
+    document.getElementById('deletePageBtn').style.display = 'block';
+    grid.className = 'word-grid';
+
+    words.forEach((item, idx) => {
+      if (currentFilter === 'need' && item.status !== 1) return;
+      if (currentFilter === 'done' && item.status !== 2) return;
+      if (currentFilter === 'unfamiliar' && !item.unfamiliar) return;
+      if (currentPosFilter !== 'all' && item.pos !== currentPosFilter) return;
+      const card = createCardDOM(item, idx);
+      grid.appendChild(card);
+    });
+  }
+}
+
+function createCardDOM(item, idx) {
+  const card = document.createElement('div');
+  card.className = 'word-card';
+  if (item.status === 1) card.classList.add('need-work');
+  if (item.status === 2) card.classList.add('mastered');
+  if (item.unfamiliar) card.classList.add('unfamiliar-marked');
+
+  card.ondblclick = (e) => { e.stopPropagation(); showWordEditModal(true, idx); };
+
+  const isCluster = pages[activePageIndex].isClusterPage;
+  const delTitle = isCluster ? "移出当前易混词组" : "删除该词";
+
+  card.innerHTML = `
+    <div class="word-delete-corner" onclick="deleteSingleWord(${idx}, event)" title="${delTitle}">×</div>
+    <div class="speak-btn" onclick="event.stopPropagation(); speakWord('${item.en.replace(/'/g, "\\'")}', this)" title="朗读单词">🔊</div>
+    <div class="word-en" title="${item.en}">${item.en}</div>
+    <div class="word-cn-box ${item.revealed ? 'reveal' : ''}" onclick="toggleReveal(${idx}, this)" ${item.revealed ? `title="${item.cn.replace(/"/g, '&quot;')}"` : ''}>
+      <span class="pos-tag">${item.pos}</span>
+      <span class="cn-text">${item.cn}</span>
+    </div>
+    <div class="word-actions">
+      <div class="star-btn ${item.unfamiliar ? 'active' : ''}" onclick="toggleUnfamiliar(${idx})" title="标记不熟悉">⭐</div>
+      <div class="status-btn btn-no ${item.status === 1 ? 'active' : ''}" onclick="setStatus(${idx}, 1)" title="需努力">❌</div>
+      <div class="status-btn btn-yes ${item.status === 2 ? 'active' : ''}" onclick="setStatus(${idx}, 2)" title="已掌握">✅</div>
+    </div>
+  `;
+  return card;
+}
+
+// ==================== 易混词聚类 (v2: 前缀/后缀优先 + 编辑距离辅助) ====================
+function getLevenshteinDistance(s1, s2) {
+  const m = s1.length, n = s2.length;
+  const dp = Array.from({ length: m + 1 }, () => Array(n + 1).fill(0));
+  for (let i = 0; i <= m; i++) dp[i][0] = i;
+  for (let j = 0; j <= n; j++) dp[0][j] = j;
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      if (s1[i - 1] === s2[j - 1]) dp[i][j] = dp[i - 1][j - 1];
+      else dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + 1);
+    }
+  }
+  return dp[m][n];
+}
+
+function clusterSimilarWords() {
+  // 收集所有非聚类页面的唯一单词
+  let allWordsMap = new Map();
+  pages.forEach(p => {
+    if (p.isClusterPage) return;
+    p.words.forEach(w => {
+      const key = w.en.toLowerCase().trim();
+      if (!allWordsMap.has(key)) allWordsMap.set(key, { en: w.en, pos: w.pos, cn: w.cn });
+    });
+  });
+  let allWords = Array.from(allWordsMap.values());
+  if (allWords.length < 2) { alert("单词太少，至少需要2个不同单词才能聚类。"); return; }
+
+  // 已聚类单词集合
+  let alreadyClusteredEn = new Set();
+  clusterGroups.forEach(g => {
+    g.words.forEach(w => alreadyClusteredEn.add(w.en.toLowerCase()));
+  });
+  let freshWords = allWords.filter(w => !alreadyClusteredEn.has(w.en.toLowerCase()));
+
+  let newGroups = [];
+  let assigned = new Set();
+
+  if (freshWords.length >= 2) {
+    // ===== 第1步：强前缀匹配 (前4字符相同 + 长度差≤2) =====
+    let prefixMap4 = {};
+    freshWords.forEach(w => {
+      if (assigned.has(w.en.toLowerCase())) return;
+      if (w.en.length < 4) return;
+      let prefix = w.en.toLowerCase().substring(0, 4);
+      if (!prefixMap4[prefix]) prefixMap4[prefix] = [];
+      prefixMap4[prefix].push(w);
+    });
+    for (let [prefix, words] of Object.entries(prefixMap4)) {
+      let unassigned = words.filter(w => !assigned.has(w.en.toLowerCase()));
+      if (unassigned.length < 2) continue;
+      // 按长度聚类，长度差>2的拆开
+      unassigned.sort((a, b) => a.en.length - b.en.length);
+      let subgroups = [];
+      let cur = [unassigned[0]];
+      for (let i = 1; i < unassigned.length; i++) {
+        if (unassigned[i].en.length - cur[0].en.length <= 2) {
+          cur.push(unassigned[i]);
+        } else {
+          if (cur.length >= 2) subgroups.push([...cur]);
+          cur = [unassigned[i]];
+        }
+      }
+      if (cur.length >= 2) subgroups.push([...cur]);
+      subgroups.forEach(g => {
+        newGroups.push({ reason: `前缀: ${prefix}···`, words: g });
+        g.forEach(w => assigned.add(w.en.toLowerCase()));
+      });
+    }
+
+    // ===== 第2步：中前缀匹配 (前3字符相同 + 编辑距离≤2) =====
+    let remaining2 = freshWords.filter(w => !assigned.has(w.en.toLowerCase()));
+    let prefixMap3 = {};
+    remaining2.forEach(w => {
+      if (w.en.length < 3) return;
+      let prefix = w.en.toLowerCase().substring(0, 3);
+      if (!prefixMap3[prefix]) prefixMap3[prefix] = [];
+      prefixMap3[prefix].push(w);
+    });
+    for (let [prefix, words] of Object.entries(prefixMap3)) {
+      let unassigned = words.filter(w => !assigned.has(w.en.toLowerCase()));
+      if (unassigned.length < 2) continue;
+      // 用编辑距离做二次过滤（两两之间至少有一对距离≤2）
+      let groups = [];
+      let visited = new Set();
+      for (let i = 0; i < unassigned.length; i++) {
+        if (visited.has(i)) continue;
+        let group = [unassigned[i]];
+        for (let j = i + 1; j < unassigned.length; j++) {
+          if (visited.has(j)) continue;
+          let dist = getLevenshteinDistance(
+            unassigned[i].en.toLowerCase(), unassigned[j].en.toLowerCase()
+          );
+          if (dist <= 2 && Math.abs(unassigned[i].en.length - unassigned[j].en.length) <= 2) {
+            group.push(unassigned[j]);
+            visited.add(j);
+          }
+        }
+        if (group.length >= 2) { groups.push(group); visited.add(i); }
+      }
+      groups.forEach(g => {
+        newGroups.push({ reason: `前缀: ${prefix}·· (相似)`, words: g });
+        g.forEach(w => assigned.add(w.en.toLowerCase()));
+      });
+    }
+
+    // ===== 第3步：后缀匹配 (后4字符相同 + 长度差≤1 + 编辑距离≤2) =====
+    let remaining3 = freshWords.filter(w => !assigned.has(w.en.toLowerCase()));
+    let suffixMap = {};
+    remaining3.forEach(w => {
+      if (w.en.length < 4) return;
+      let suffix = w.en.toLowerCase().substring(w.en.length - 4);
+      if (!suffixMap[suffix]) suffixMap[suffix] = [];
+      suffixMap[suffix].push(w);
+    });
+    for (let [suffix, words] of Object.entries(suffixMap)) {
+      let unassigned = words.filter(w => !assigned.has(w.en.toLowerCase()));
+      if (unassigned.length < 2) continue;
+      let groups = [];
+      let visited = new Set();
+      for (let i = 0; i < unassigned.length; i++) {
+        if (visited.has(i)) continue;
+        let group = [unassigned[i]];
+        for (let j = i + 1; j < unassigned.length; j++) {
+          if (visited.has(j)) continue;
+          if (Math.abs(unassigned[i].en.length - unassigned[j].en.length) <= 1) {
+            let dist = getLevenshteinDistance(
+              unassigned[i].en.toLowerCase(), unassigned[j].en.toLowerCase()
+            );
+            if (dist <= 2) { group.push(unassigned[j]); visited.add(j); }
+          }
+        }
+        if (group.length >= 2) { groups.push(group); visited.add(i); }
+      }
+      groups.forEach(g => {
+        newGroups.push({ reason: `后缀: ···${suffix}`, words: g });
+        g.forEach(w => assigned.add(w.en.toLowerCase()));
+      });
+    }
+
+    // ===== 第4步：编辑距离=1 收尾 =====
+    let remaining4 = freshWords.filter(w => !assigned.has(w.en.toLowerCase()));
+    if (remaining4.length >= 2) {
+      let editGroups = [];
+      let editVisited = new Set();
+      for (let i = 0; i < remaining4.length; i++) {
+        let w1 = remaining4[i];
+        if (editVisited.has(w1.en.toLowerCase())) continue;
+        let group = [w1];
+        for (let j = i + 1; j < remaining4.length; j++) {
+          let w2 = remaining4[j];
+          if (editVisited.has(w2.en.toLowerCase())) continue;
+          if (Math.abs(w1.en.length - w2.en.length) <= 1 && w1.en.length >= 3) {
+            let dist = getLevenshteinDistance(w1.en.toLowerCase(), w2.en.toLowerCase());
+            if (dist === 1) { group.push(w2); editVisited.add(w2.en.toLowerCase()); }
+          }
+        }
+        if (group.length >= 2) { editVisited.add(w1.en.toLowerCase()); editGroups.push({ reason: '仅差1字符', words: group }); }
+      }
+      newGroups.push(...editGroups);
+    }
+  }
+
+  // 合并到 clusterGroups
+  let nextId = clusterGroups.length ? Math.max(...clusterGroups.map(g => parseInt(g.id.split('_')[1]) || 0)) + 1 : 1;
+  newGroups.forEach(g => {
+    clusterGroups.push({ id: 'group_' + (nextId++), reason: g.reason, words: g.words });
+  });
+
+  clusterGroups = clusterGroups.filter(g => g.words && g.words.length > 0);
+
+  // 重建聚类页面
+  rebuildClusterPage();
+}
+
+function rebuildClusterPage() {
+  localStorage.setItem('tantan_v5_clusters', JSON.stringify(clusterGroups));
+  if (window.Backup) Backup.trigger();
+
+  let clusterWordsView = [];
+  let oldClusterPage = pages.find(p => p.isClusterPage);
+  let statusMemory = {};
+  if (oldClusterPage) {
+    oldClusterPage.words.forEach(w => {
+      statusMemory[w.en.toLowerCase()] = { status: w.status, revealed: w.revealed, unfamiliar: w.unfamiliar || false };
+    });
+  }
+
+  clusterGroups.forEach(g => {
+    g.words.forEach(staticW => {
+      let mem = statusMemory[staticW.en.toLowerCase()] || { status: 0, revealed: false, unfamiliar: false };
+      clusterWordsView.push({
+        en: staticW.en, pos: staticW.pos, cn: staticW.cn,
+        revealed: mem.revealed, status: mem.status,
+        unfamiliar: mem.unfamiliar,
+        groupId: g.id
+      });
+    });
+  });
+
+  pages = pages.filter(p => !p.isClusterPage);
+  if (clusterWordsView.length > 0) {
+    pages.push({
+      title: '🧩 智能聚类·易混词集',
+      folderId: '',
+      isClusterPage: true,
+      words: clusterWordsView
+    });
+  }
+  saveToLocal(); renderSidebar();
+  if (pages.length > 0) loadPage(pages.length - 1);
+}
+
+// ==================== 四选一检测 ====================
+function startQuiz(type) {
+  quizPool = [];
+  quizCount = 0;
+  if (quizAutoTimeout) clearTimeout(quizAutoTimeout);
+
+  if (type === 'page') {
+    if (activePageIndex === -1 || !pages[activePageIndex] || pages[activePageIndex].words.length === 0) {
+      alert("当前页面没有可以检测的单词！");
+      return;
+    }
+    document.getElementById('quizTitle').innerText = `本页检测: ${pages[activePageIndex].title}`;
+    quizPool = [...pages[activePageIndex].words];
+  } else {
+    document.getElementById('quizTitle').innerText = "全局随机检测 (所有页面)";
+    pages.forEach(p => { p.words.forEach(w => { quizPool.push(w); }); });
+    if (quizPool.length === 0) {
+      alert("当前系统内没有任何单词，快去新建单页吧！");
+      return;
+    }
+  }
+
+  document.getElementById('quizProgress').innerText = `已答: ${quizCount} 题`;
+  document.getElementById('quizModal').style.display = 'flex';
+  generateQuestion();
+}
+
+function hideQuizModal() {
+  document.getElementById('quizModal').style.display = 'none';
+  if (quizAutoTimeout) clearTimeout(quizAutoTimeout);
+  currentCorrectWord = null;
+}
+
+function generateQuestion() {
+  if (quizAutoTimeout) clearTimeout(quizAutoTimeout);
+
+  if (quizPool.length === 0) {
+    document.getElementById('quizWordEn').innerText = "🎉 完结！";
+    document.getElementById('quizWordPos').innerText = "";
+    document.getElementById('quizOptionsBox').innerHTML = "<p style='text-align:center;color:#10b981;font-weight:700;'>你已答完本次抽取的所有题目！</p>";
+    document.getElementById('quizFeedbackBox').innerText = "";
+    document.getElementById('quizNextBtn').disabled = true;
+    return;
+  }
+
+  document.getElementById('quizNextBtn').disabled = true;
+  document.getElementById('quizFeedbackBox').innerHTML = "";
+
+  const randomIndex = Math.floor(Math.random() * quizPool.length);
+  currentCorrectWord = quizPool.splice(randomIndex, 1)[0];
+
+  document.getElementById('quizWordEn').innerText = currentCorrectWord.en;
+  document.getElementById('quizWordPos').innerText = currentCorrectWord.pos;
+
+  let wrongCns = [];
+  pages.forEach(p => {
+    p.words.forEach(w => {
+      if (w.cn !== currentCorrectWord.cn && !wrongCns.includes(w.cn)) {
+        wrongCns.push(w.cn);
+      }
+    });
+  });
+  wrongCns.sort(() => Math.random() - 0.5);
+
+  while (wrongCns.length < 3) {
+    let fallback = fallbackCns[Math.floor(Math.random() * fallbackCns.length)];
+    if (fallback !== currentCorrectWord.cn && !wrongCns.includes(fallback)) {
+      wrongCns.push(fallback);
+    }
+  }
+
+  let finalOptions = [
+    { text: currentCorrectWord.cn, isCorrect: true },
+    { text: wrongCns[0], isCorrect: false },
+    { text: wrongCns[1], isCorrect: false },
+    { text: wrongCns[2], isCorrect: false }
+  ];
+  finalOptions.sort(() => Math.random() - 0.5);
+
+  const optionsBox = document.getElementById('quizOptionsBox');
+  optionsBox.innerHTML = "";
+  finalOptions.forEach((opt, idx) => {
+    const btn = document.createElement('button');
+    btn.className = "quiz-opt-btn";
+    btn.innerText = `${String.fromCharCode(65 + idx)}. ${opt.text}`;
+    btn.onclick = () => handleSelectOption(btn, opt.isCorrect);
+    optionsBox.appendChild(btn);
+  });
+}
+
+function handleSelectOption(selectedBtn, isCorrect) {
+  const allBtns = document.querySelectorAll('.quiz-opt-btn');
+  allBtns.forEach(btn => btn.disabled = true);
+  if (isCorrect) {
+    selectedBtn.classList.add('correct');
+    document.getElementById('quizFeedbackBox').innerHTML = "<span style='color:var(--success);'>✔ 回答正确！即将进入下一题... 🌟</span>";
+    quizAutoTimeout = setTimeout(() => { generateQuestion(); }, 800);
+  } else {
+    selectedBtn.classList.add('wrong');
+    document.getElementById('quizFeedbackBox').innerHTML = `<span style='color:var(--danger);'>✘ 答错了，正确答案是：${currentCorrectWord.cn}</span>`;
+    allBtns.forEach(btn => {
+      if (btn.innerText.includes(currentCorrectWord.cn)) { btn.classList.add('correct'); }
+    });
+  }
+
+  quizCount++;
+  document.getElementById('quizProgress').innerText = `已答: ${quizCount} 题`;
+  document.getElementById('quizNextBtn').disabled = false;
+}
+
+// ==================== 启动 ====================
+// 恢复循环朗读按钮状态
+const loopBtn = document.getElementById('loopSpeakBtn');
+if (loopBtn) {
+  loopBtn.classList.toggle('active', loopSpeakEnabled);
+  loopBtn.innerText = loopSpeakEnabled ? '🔁 循环中' : '🔁 循环朗读';
+}
+// 初始化中文语音下拉框（若语音列表尚未就绪，voiceschanged 事件会再次填充）
+if (speechSynthesis && speechSynthesis.getVoices().length > 0) {
+  populateZhVoiceSelect();
+}
+if (pages.length > 0) {
+  renderSidebar();
+  // 恢复到上次浏览的页面
+  if (activePageIndex >= 0 && activePageIndex < pages.length) {
+    loadPage(activePageIndex);
+  }
+}
+</script>
+<script>
+// ==================== 本地自动备份（backup.js）====================
+if (window.Backup) {
+  Backup.init({
+    storageKey: 'tantan_v4_data',
+    appName: '背单词',
+    getSnapshot: () => ({ pages, folders, clusterGroups, collapsedFolders, activePageIndex }),
+    applySnapshot: (data) => {
+      pages = Array.isArray(data.pages) ? data.pages : [];
+      folders = Array.isArray(data.folders) ? data.folders : [];
+      clusterGroups = Array.isArray(data.clusterGroups) ? data.clusterGroups : [];
+      collapsedFolders = (data.collapsedFolders && typeof data.collapsedFolders === 'object')
+        ? data.collapsedFolders : {};
+      activePageIndex = (typeof data.activePageIndex === 'number') ? data.activePageIndex : -1;
+      // 兼容旧数据字段
+      pages.forEach(p => {
+        if (p.folderId === undefined) p.folderId = "";
+        if (p.words) p.words.forEach(w => { if (w.unfamiliar === undefined) w.unfamiliar = false; });
+      });
+      if (pages.length > 0 && (activePageIndex < 0 || activePageIndex >= pages.length)) activePageIndex = 0;
+      saveToLocal();
+    },
+    render: () => {
+      renderSidebar();
+      if (pages.length > 0) {
+        if (typeof loadPage === 'function') loadPage(activePageIndex);
+        else renderWords();
+      }
+    }
+  });
+}
+</script>
+</body>
+</html>
