@@ -181,6 +181,8 @@
    * 2026-08 的数据丢失就是这么来的。所以启动时补一条提示。
    */
   function warnBackupOff() {
+    // 手机端不弹自动备份提示，避免每次打开都遮挡内容；💾 手动导出/导入仍可用
+    if (window.innerWidth <= 768) return;
     const tips = {
       'not-setup': '⚠️ 自动备份未开启：词库只存在浏览器里。点右下角 💾 选一个备份文件即可开启。',
       'denied': '⚠️ 备份权限已失效，自动备份已停止。点右下角 💾 →「选择 / 更换备份文件」恢复。',
@@ -290,6 +292,13 @@
         #bu-banner .bu-no{background:#334155;color:#e2e8f0;}
         #bu-toast{position:fixed;left:50%;bottom:80px;transform:translateX(-50%);z-index:99999;background:#0f172a;color:#e2e8f0;border:1px solid #334155;padding:9px 16px;border-radius:10px;font-size:13px;box-shadow:0 6px 18px rgba(0,0,0,.4);opacity:0;transition:opacity .3s;pointer-events:none;font-family:-apple-system,"Microsoft YaHei",sans-serif;}
         #bu-toast.show{opacity:1;}
+        @media (max-width:768px){
+          #bu-btn{right:12px;bottom:calc(12px + env(safe-area-inset-bottom));width:48px;height:48px;}
+          #bu-panel{left:8px;right:8px;bottom:calc(68px + env(safe-area-inset-bottom));width:auto;max-height:60vh;overflow-y:auto;font-size:14px;}
+          #bu-panel button{min-height:44px;font-size:14px;}
+          #bu-banner{left:8px;right:8px;transform:none;top:calc(8px + env(safe-area-inset-top));max-width:none;}
+          #bu-toast{left:8px;right:8px;transform:none;bottom:calc(70px + env(safe-area-inset-bottom));text-align:center;}
+        }
       </style>
       <button id="bu-btn" title="数据备份">💾</button>
       <div id="bu-panel">
