@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-17 21:03:04 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-17 20:39:30 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-17 21:03:04",
+    "updated":  "2026-12-17 20:39:30",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,6 +191,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4625337", "title":  "'I'm proud to make my first team debut'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625337/orian-goren-im-proud-to-make-my-first-team-debut", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/4d4732ea-0475-4866-806b-e5d4b3fb8948/WhatsApp-Image-2026-12-17-at-13.54.59-2-.jpeg" },
+            {
                 "id":  "4625253", "title":  "Pedri back with the group",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625253/pedri-back-with-the-group", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/cb67ff91-379e-4964-8ff7-871fb2a89553/WhatsApp-Image-2026-12-17-at-12.30.41-5-.jpeg" },
@@ -279,10 +283,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622184/22-man-squad-for-trip-to-malaga", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/b0ef7274-1db3-4956-a21b-2bb314f36d6b/image00007.jpeg" },
             {
-                "id":  "4622351", "title":  "'We want to keep our lead'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622351/hansi-flick-we-want-to-keep-our-eight-point-lead", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/fe5abc60-a789-45d8-9197-c37ebd280245/_MGA5834.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -290,6 +290,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4622351", "title":  "'We want to keep our lead'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622351/hansi-flick-we-want-to-keep-our-eight-point-lead", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/fe5abc60-a789-45d8-9197-c37ebd280245/_MGA5834.jpg" },
             {
                 "id":  "4622270", "title":  "Final session before trip to Malaga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622270/final-session-before-trip-to-malaga", "time":  "",
@@ -385,11 +389,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4618804", "title":  "Flick: 'I trust the team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/19421d61-94ee-49c0-9153-b204acaa1699/_MGA3243.jpg" },
-            {
-                "id":  "4618769", "title":  "Zaragoza in Copa del Rey",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618769/fc-barcelona-to-face-real-zaragoza-in-the-last-32", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/19421d61-94ee-49c0-9153-b204acaa1699/_MGA3243.jpg" }
         ]
     }
 };
