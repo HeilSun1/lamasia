@@ -1,13 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-18 10:32:56 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-18 22:40:46 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-18 10:32:56",
+    "updated":  "2026-12-18 22:40:46",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137612066", "title":  "Enzo y Luca Pérez Carrasco: los hermanos de moda en La Masia",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/enzo-luca-perez-carrasco-hermanos-137612066", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/361f0e61-6708-4588-aaaa-157b164f1788_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137518026", "title":  "Pau Bergés, el 'Gerard Martín' del Juvenil B que ya ha debutado con Belletti en el Barça Atlètic",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-berges-gerard-martin-juvenil-137518026", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/80d4d03b-2a81-419e-9929-1908a84d07b6_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137567623", "title":  "Ïu Martínez regresa al Juvenil A con un gran doblete y una goleada estelar",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-regresa-juvenil-gran-137567623", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccf91a2f-2d49-4f76-9a72-5c59cec4effe_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccf91a2f-2d49-4f76-9a72-5c59cec4effe_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137488888", "title":  "Del Zaragoza a La Masia: las 4 grandes joyas del Barça que llegaron del conjunto aragonés",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/zaragoza-masia-4-grandes-joyas-137488888", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136695544", "title":  "Noticias tranquilizadoras sobre Rodri",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/noticias-tranquilizadoras-rodri-136695544", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/52412df4-d4af-4a0d-9c32-39a31240271a_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" },
-        {
-            "id":  "136684214", "title":  "Hamza Abdelkarim se apunta a un derbi de filiales de altos vuelos",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-b-barca-atletic-hamza-abdelkarim-derbi-filiales-segunda-rfef-136684214", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/2a193341-61c7-442c-b8f9-88622fd209f5_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136593390", "title":  "Un combinado experimental del Barça cae en la Copa Catalunya contra el Can Vidalet",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/combinado-experimental-barca-cae-copa-136593390", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/246b69bc-63a2-4b1a-829b-56afd2260b2b_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/52412df4-d4af-4a0d-9c32-39a31240271a_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" }
     ]
 };

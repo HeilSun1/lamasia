@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-18 10:32:48 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-18 22:40:07 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-18 10:32:48",
+    "updated":  "2026-12-18 22:40:07",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,6 +191,22 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4625679", "title":  "Sporting Gijón in the Copa del Rey",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/8b9e0e5c-5d17-479a-b96d-39cce1d67deb/_MGA7887.jpg" },
+            {
+                "id":  "4625765", "title":  "'Pedri and Xavi Espart are available'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/18/1ca220ad-1a21-46d3-a0a2-d9f4aa6f5807/_MGA8502.jpg" },
+            {
+                "id":  "4625741", "title":  "Last session before Real Sociedad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625741/last-session-before-real-sociedad", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/18/10e4c005-cb5b-40ea-b8c0-d842819888e6/WhatsApp-Image-2026-12-18-at-12.56.56.jpeg" },
+            {
+                "id":  "4625410", "title":  "Fond memories of final games of the year",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625410/fond-memories-of-final-games-of-the-year", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2025/08/11/5221faa1-c0c8-4459-82a2-34fb25753815/Estudiantes-FCB1-2MundialdeClubs2009-2010_pic_fcb-estudiantes-finalmundial30.jpg" },
+            {
                 "id":  "4625337", "title":  "'I'm proud to make my first team debut'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625337/orian-goren-im-proud-to-make-my-first-team-debut", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/4d4732ea-0475-4866-806b-e5d4b3fb8948/WhatsApp-Image-2026-12-17-at-13.54.59-2-.jpeg" },
@@ -267,6 +283,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622835/hansi-flick-we-had-to-show-we-are-a-great-team", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/f96fe07a-4ee1-4e18-98df-355ebe20876c/_MGA6147.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4622836", "title":  "Fermín joins Raphinha and Lamine in making history",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622836/fermin-joins-raphinha-and-lamine-yamal-in-making-barca-history", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/688f5015-e220-4df5-bd02-b344a2a690e2/_MGA6229.jpg" },
@@ -282,14 +306,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4622184", "title":  "22 man squad for trip to Málaga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622184/22-man-squad-for-trip-to-malaga", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/b0ef7274-1db3-4956-a21b-2bb314f36d6b/image00007.jpeg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4622351", "title":  "'We want to keep our lead'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622351/hansi-flick-we-want-to-keep-our-eight-point-lead", "time":  "",
@@ -373,23 +389,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4619471", "title":  "Raphinha reaches 100 goals",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619471/raphinha-reaches-100-goals-for-barca", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/abc0fbbc-0323-4105-81ca-4449a89b6843/DAG-079-_M1A3597.jpg" },
-            {
-                "id":  "4618794", "title":  "The squad to face Celta",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618794/the-squad-to-face-celta", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/cc90787d-3660-48df-8ebd-0ed2438758ee/WhatsApp-Image-2026-12-04-at-13.58.17.jpeg" },
-            {
-                "id":  "4618752", "title":  "PREVIEW | Barça v Celta Vigo",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618752/preview-fc-barcelona-v-celta-vigo", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4618790", "title":  "Ready for another test in La Liga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618790/ready-for-another-test-in-la-liga", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/ed997035-bfcc-4cc8-b558-5ffcb9eba7c5/WhatsApp-Image-2026-12-04-at-13.58.04.jpeg" },
-            {
-                "id":  "4618804", "title":  "Flick: 'I trust the team'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4618804/hansi-flick-i-trust-the-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/04/19421d61-94ee-49c0-9153-b204acaa1699/_MGA3243.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/abc0fbbc-0323-4105-81ca-4449a89b6843/DAG-079-_M1A3597.jpg" }
         ]
     }
 };

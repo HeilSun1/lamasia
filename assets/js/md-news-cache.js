@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-18 10:32:57 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-18 22:40:50 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-18 10:32:57",
+    "updated":  "2026-12-18 22:40:50",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264638/tres-exbarcelonistas-sporting-debuto-flick.html", "title":  "Los tres exbarcelonistas del Sporting: uno debutó con Flick",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264638/tres-exbarcelonistas-sporting-debuto-flick.html", "time":  "2026-12-18 22:15",
+            "tag":  "Exblaugranas en acción", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/01/28/697a603fc6be2.r_d.1943-1063-0.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264495/cubarsi-ofrecera-aficion-golden-boy-mes-premi-mes-club.html", "title":  "Cubarsí ofrecerá a la afición el Golden Boy, 'més que un premi' para el 'més que un club'",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264495/cubarsi-ofrecera-aficion-golden-boy-mes-premi-mes-club.html", "time":  "2026-12-18 15:43",
+            "tag":  "Homenaje en Camp Nou", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/14/6b20502fa3e14.r_d.653-559-8000.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html", "title":  "Marc Márquez hará el saque de honor en el Barça-Real Sociedad",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261217/1004264283/marc-marquez-hara-saque-honor-barca-real-sociedad.html", "time":  "2026-12-17 23:22",
@@ -195,14 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251671/ebrima-calidad-pocos-jugadores-le-he-visto.html", "title":  "\"Ebrima tiene una calidad que he visto en pocos jugadores\"",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251671/ebrima-calidad-pocos-jugadores-le-he-visto.html", "time":  "2026-11-16 22:40",
-            "tag":  "Entrevista exclusiva", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/27/6ae11df78c7c8.r_d.1498-813-4000.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/baloncesto/acb/20261116/1004251520/abdu-kone-debutante-barca-he-visto-mis-companeros-celebraban-me-hecho-ilusion.html", "title":  "Abdu Kone, debutante con el Barça: \"Cuando he visto que mis compañeros lo celebraban, me ha hecho mucha ilusión\"",
-            "url":  "https://www.mundodeportivo.com/baloncesto/acb/20261116/1004251520/abdu-kone-debutante-barca-he-visto-mis-companeros-celebraban-me-hecho-ilusion.html", "time":  "2026-11-16 17:25",
-            "tag":  "Joven promesa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/16/6afb0eaf08ea3.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261115/1004251332/alex-valle-me-encanta-flick-entrenador.html", "title":  "Álex Valle: \"Me encanta Flick como entrenador\"",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261115/1004251332/alex-valle-me-encanta-flick-entrenador.html", "time":  "2026-11-16 02:23",
-            "tag":  "Fútbol Europeo", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2025/08/28/68af93996d781.r_d.1605-890-0.jpeg" }
+            "tag":  "Entrevista exclusiva", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/27/6ae11df78c7c8.r_d.1498-813-4000.jpeg" }
     ]
 };
