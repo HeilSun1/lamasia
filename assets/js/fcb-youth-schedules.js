@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-19 22:25；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-19 19:55；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-19 22:25:52",
+    "updated":  "2026-12-19 19:55:43",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -853,9 +853,9 @@ window.LAMASIA_SCHEDULES = {
                                        "away":  "FC Barcelona A",
                                        "homeId":  "11187",
                                        "awayId":  "11111",
-                                       "hs":  "",
-                                       "as":  "",
-                                       "status":  "Not started",
+                                       "hs":  "2",
+                                       "as":  "4",
+                                       "status":  "Ended",
                                        "code":  "0",
                                        "isHome":  false,
                                        "venue":  "Jaume Tubau"
@@ -1997,9 +1997,9 @@ window.LAMASIA_SCHEDULES = {
                                          "away":  "FC Barcelona A",
                                          "homeId":  "11217",
                                          "awayId":  "11113",
-                                         "hs":  "",
-                                         "as":  "",
-                                         "status":  "Not started",
+                                         "hs":  "1",
+                                         "as":  "1",
+                                         "status":  "Ended",
                                          "code":  "0",
                                          "isHome":  false,
                                          "venue":  "Escuelas Deportivas Buen Pastor"
@@ -2569,9 +2569,9 @@ window.LAMASIA_SCHEDULES = {
                                            "away":  "Atletic Sant Just A",
                                            "homeId":  "11114",
                                            "awayId":  "13791",
-                                           "hs":  "",
-                                           "as":  "",
-                                           "status":  "Not started",
+                                           "hs":  "6",
+                                           "as":  "0",
+                                           "status":  "Ended",
                                            "code":  "0",
                                            "isHome":  true,
                                            "venue":  "Ciutat Esportiva Joan Gamper"

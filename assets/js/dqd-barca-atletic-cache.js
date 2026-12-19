@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-19 22:22 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-19 19:53 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-19 22:22:40",
+    "updated":  "2026-12-19 19:53:40",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -2118,7 +2118,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
                                                                   "nationality_name":  "西班牙",
                                                                   "other_logo":  [
-
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
                                                                                  ],
                                                                   "person_en_name":  "Pedro Rodríguez",
                                                                   "person_id":  "50855329",
@@ -2460,7 +2460,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
                                                                   "nationality_name":  "西班牙",
                                                                   "other_logo":  [
-
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
                                                                                  ],
                                                                   "person_en_name":  "Guillem Víctor",
                                                                   "person_id":  "50991083",
@@ -2995,10 +2995,10 @@ window.DQD_BARCA_ATLETIC = {
                },
     "injuries_map":  {
                          "50991083":  {
-                                          "date_until":  "2026.11.24",
+                                          "date_until":  "2026.11.20",
                                           "date_from":  "2026.11.10",
                                           "injury":  "腘绳肌拉伤",
-                                          "days":  "16",
+                                          "days":  "12",
                                           "status":  "ok",
                                           "games_missed":  "1"
                                       },
@@ -3027,12 +3027,12 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "4"
                                       },
                          "50855329":  {
-                                          "date_until":  "2026.12.11",
-                                          "date_from":  "2026.12.05",
-                                          "injury":  "肌肉问题",
-                                          "days":  "8",
+                                          "date_until":  "2026.05.13",
+                                          "date_from":  "2026.03.14",
+                                          "injury":  "腹股沟损伤",
+                                          "days":  "62",
                                           "status":  "ok",
-                                          "games_missed":  "1"
+                                          "games_missed":  ""
                                       },
                          "50855023":  {
                                           "date_until":  "2026.10.27",

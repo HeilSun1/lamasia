@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-19 22:26:09 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-19 19:54:10 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-19 22:26:09",
+    "updated":  "2026-12-19 19:54:10",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137673246", "title":  "Bisiwu y Orian Goren, refuerzos de lujo a la espera de Álex Campos",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/jesse-bisiwu-orian-goren-refuerzos-barca-atletic-calamocha-segunda-rfef-137673246", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/17d118b1-ba9a-4eba-83bb-6c9d14d74bed_16-9-discover-aspect-ratio_default_1547095.webp" },
         {
             "id":  "137612066", "title":  "Enzo y Luca Pérez Carrasco: los hermanos de moda en La Masia",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/enzo-luca-perez-carrasco-hermanos-137612066", "time":  "",
@@ -11,7 +15,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137518026", "title":  "Pau Bergés, el 'Gerard Martín' del Juvenil B que ya ha debutado con Belletti en el Barça Atlètic",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-berges-gerard-martin-juvenil-137518026", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/80d4d03b-2a81-419e-9929-1908a84d07b6_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/80d4d03b-2a81-419e-9929-1908a84d07b6_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137567623", "title":  "Ïu Martínez regresa al Juvenil A con un gran doblete y una goleada estelar",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-regresa-juvenil-gran-137567623", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136696117", "title":  "Hafiz Gariba y Caicedo se caen en el Barça Atlètic",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hafiz-gariba-caicedo-caen-barca-136696117", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48e368cf-a54f-4921-864e-7d9ec390f333_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" },
-        {
-            "id":  "136695544", "title":  "Noticias tranquilizadoras sobre Rodri",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/noticias-tranquilizadoras-rodri-136695544", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/52412df4-d4af-4a0d-9c32-39a31240271a_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48e368cf-a54f-4921-864e-7d9ec390f333_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" }
     ]
 };
