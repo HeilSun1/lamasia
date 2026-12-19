@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-19 10:40:25 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-19 22:26:00 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-19 10:40:25",
+    "updated":  "2026-12-19 22:26:00",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -191,6 +191,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4625710", "title":  "Two new faces in the squad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/19/d4b7ab4f-befc-4f22-b72c-ad9723db9caf/_MGA8324.jpg" },
+            {
+                "id":  "4625210", "title":  "PREVIEW | Barça v Real Sociedad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/d38f8f59-1794-4076-9e06-c261baf2e11d/_MGA3706.jpg" },
+            {
                 "id":  "4625679", "title":  "Sporting Gijón in the Copa del Rey",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/8b9e0e5c-5d17-479a-b96d-39cce1d67deb/_MGA7887.jpg" },
@@ -279,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623014/flick-44-from-44-in-the-league", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/13/53b06059-c9bc-45ac-8b4b-cd6362990b3b/_MGA6143.jpg" },
             {
-                "id":  "4622835", "title":  "'We had to show we are a great team'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622835/hansi-flick-we-had-to-show-we-are-a-great-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/f96fe07a-4ee1-4e18-98df-355ebe20876c/_MGA6147.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -290,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4622835", "title":  "'We had to show we are a great team'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622835/hansi-flick-we-had-to-show-we-are-a-great-team", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/f96fe07a-4ee1-4e18-98df-355ebe20876c/_MGA6147.jpg" },
             {
                 "id":  "4622836", "title":  "Fermín joins Raphinha and Lamine in making history",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622836/fermin-joins-raphinha-and-lamine-yamal-in-making-barca-history", "time":  "",
@@ -381,15 +389,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4619651", "title":  "Gavi always gives",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619651/gavi-always-gives", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4619417", "title":  "Barça 4-1 Celta: Relentless leaders",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619417/fc-barcelona-4-1-celta-vigo-relentless-leaders", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/d65beffe-d13d-481e-92dd-ce8b3ec9d5b0/_MGA3706.jpg" },
-            {
-                "id":  "4619471", "title":  "Raphinha reaches 100 goals",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4619471/raphinha-reaches-100-goals-for-barca", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/abc0fbbc-0323-4105-81ca-4449a89b6843/DAG-079-_M1A3597.jpg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };

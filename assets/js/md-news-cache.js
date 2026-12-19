@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-19 10:40:34 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-19 22:26:13 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-19 10:40:34",
+    "updated":  "2026-12-19 22:26:13",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/20261219/1004264846/juan-carlos-ex-jugador-masia-ludopata-intente-suicidarme-tres-veces.html", "title":  "Juan Carlos, ex jugador de La Masia y ludópata: \"Intenté suicidarme tres veces\"",
+            "url":  "https://www.mundodeportivo.com/futbol/20261219/1004264846/juan-carlos-ex-jugador-masia-ludopata-intente-suicidarme-tres-veces.html", "time":  "2026-12-19 15:11",
+            "tag":  "Ex futbolista", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/19/6b262c51000e2.r_d.349-144-23622.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20261219/1004264707/gol-leo-messi-escudo.html", "title":  "El gol de Leo Messi con el escudo",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/barca-goles/20261219/1004264707/gol-leo-messi-escudo.html", "time":  "2026-12-19 12:15",
+            "tag":  "Histórica victoria", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2018/02/25/60e7f6c094bdb.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264638/tres-exbarcelonistas-sporting-debuto-flick.html", "title":  "Los tres exbarcelonistas del Sporting: uno debutó con Flick",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261218/1004264638/tres-exbarcelonistas-sporting-debuto-flick.html", "time":  "2026-12-18 22:15",
@@ -195,14 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252247/belletti-he-estudiado-psicoanalisis.html", "title":  "Belletti: \"He estudiado mucho psicoanálisis\"",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252247/belletti-he-estudiado-psicoanalisis.html", "time":  "2026-11-18 13:05",
-            "tag":  "Liderazgo azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/17/6afcd050c9c57.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251830/pol-planas-posa-entrenador-dinamo-zagreb-b.html", "title":  "Pol Planas ya posa como entrenador del Dinamo de Zagreb B",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251830/pol-planas-posa-entrenador-dinamo-zagreb-b.html", "time":  "2026-11-17 04:07",
-            "tag":  "Fútbol europeo", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/16/6afb61fe4f179.r_d.866-410-9259.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251671/ebrima-calidad-pocos-jugadores-le-he-visto.html", "title":  "\"Ebrima tiene una calidad que he visto en pocos jugadores\"",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261116/1004251671/ebrima-calidad-pocos-jugadores-le-he-visto.html", "time":  "2026-11-16 22:40",
-            "tag":  "Entrevista exclusiva", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/10/27/6ae11df78c7c8.r_d.1498-813-4000.jpeg" }
+            "tag":  "Liderazgo azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/17/6afcd050c9c57.jpeg" }
     ]
 };

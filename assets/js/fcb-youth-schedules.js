@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-19 10:40；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-19 22:25；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-19 10:40:24",
+    "updated":  "2026-12-19 22:25:52",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -1425,9 +1425,9 @@ window.LAMASIA_SCHEDULES = {
                                          "away":  "Quart A",
                                          "homeId":  "11112",
                                          "awayId":  "15559",
-                                         "hs":  "",
-                                         "as":  "",
-                                         "status":  "Not started",
+                                         "hs":  "15",
+                                         "as":  "1",
+                                         "status":  "Ended",
                                          "code":  "0",
                                          "isHome":  true,
                                          "venue":  "Ciutat Esportiva Joan Gamper"
@@ -3746,7 +3746,7 @@ window.LAMASIA_SCHEDULES = {
                                           "round":  "15",
                                           "start":  "1800183600",
                                           "date":  "2027-01-17",
-                                          "tbd":  true,
+                                          "tbd":  false,
                                           "home":  "FC Barcelona B",
                                           "away":  "Gimnastic Tarragona",
                                           "homeId":  "11110",
