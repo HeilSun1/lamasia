@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-18 22:37 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-19 10:38 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-18 22:37:06",
+    "updated":  "2026-12-19 10:38:49",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",

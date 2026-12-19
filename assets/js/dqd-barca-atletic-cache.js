@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-18 20:38 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-19 10:38 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-18 20:38:08",
+    "updated":  "2026-12-19 10:38:08",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1649,17 +1649,7 @@ window.DQD_BARCA_ATLETIC = {
                              }
             },
     "injuries_list":  [
-                          {
-                              "person_id":  "51234912",
-                              "name":  "霍苏埃-凯塞多",
-                              "en":  "Josué Caicedo",
-                              "photo":  "assets/img/players/dqd/51234912.jpg",
-                              "injury":  "腘绳肌损伤",
-                              "date_from":  "2026.11.21",
-                              "date_until":  "2026.12.18",
-                              "days":  "29",
-                              "games_missed":  "4"
-                          }
+
                       ],
     "roster":  {
                    "code":  0,
@@ -3121,7 +3111,7 @@ window.DQD_BARCA_ATLETIC = {
                                           "date_from":  "2026.11.21",
                                           "injury":  "腘绳肌损伤",
                                           "days":  "29",
-                                          "status":  "out",
+                                          "status":  "ok",
                                           "games_missed":  "4"
                                       },
                          "50818134":  {
