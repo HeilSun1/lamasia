@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-20 10:41:26 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-20 21:01:03 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-20 10:41:26",
+    "updated":  "2026-12-20 21:01:03",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6771266", "title":  "阿莱士-坎波斯未获出场机会，赛后赶赴客场驰援巴萨竞技",
+            "url":  "https://www.dongqiudi.com/articles/6771266.html", "time":  "2026-12-20 20:11",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5D/BC/280x210/crop/-/rBUBsmsnxfiAXQMuAAHU36y6OzU167.jpg" },
+        {
+            "id":  "6771066", "title":  "每体：巴萨青训人才涌现，离队球员多数未证明自己",
+            "url":  "https://www.dongqiudi.com/articles/6771066.html", "time":  "2026-12-20 18:23",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/41/1C/280x210/crop/-/rBXRDGsnq2CAJdQDAACQXmM5nms806.jpg" },
         {
             "id":  "6766752", "title":  "埃布里马・通卡拉：拉玛西亚新瑰宝，亚马尔之后最耀眼天才！",
             "url":  "https://www.dongqiudi.com/articles/6766752.html", "time":  "2026-12-19 09:25",
@@ -195,14 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6677377", "title":  "每体：哈姆扎将增援巴萨预备队，而坎波斯将因防线缺人留一队",
             "url":  "https://www.dongqiudi.com/articles/6677377.html", "time":  "2026-11-21 19:20",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/06/48/280x210/crop/-/rBXRn2sBTmSAJMLyAACuVSrcQno748.jpg" },
-        {
-            "id":  "6674103", "title":  "恩里克：曾差点放弃执教巴萨B队，凌晨想不干了八点又改主意",
-            "url":  "https://www.dongqiudi.com/articles/6674103.html", "time":  "2026-11-21 03:05",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/04/F3/280x210/crop/-/rBXRn2sAeR6AP77eAAICR-s8TsI460.jpg" },
-        {
-            "id":  "6673775", "title":  "任意球破门并非即兴发挥，通卡拉：花了两三天时间练习任意球",
-            "url":  "https://www.dongqiudi.com/articles/6673775.html", "time":  "2026-11-21 01:36",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/05/18/280x210/crop/-/rBXRDGsAhAKAN8dEAAMa4vAQLEE854.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/06/48/280x210/crop/-/rBXRn2sBTmSAJMLyAACuVSrcQno748.jpg" }
     ]
 };

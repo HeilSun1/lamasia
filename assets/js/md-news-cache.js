@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-20 10:43:18 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-20 21:03:18 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-20 10:43:18",
+    "updated":  "2026-12-20 21:03:18",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265061/notable-exigencia.html", "title":  "Notable y más exigencia",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265061/notable-exigencia.html", "time":  "2026-12-20 14:00",
+            "tag":  "Barça 2026", "img":  "" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/20261219/1004264846/juan-carlos-ex-jugador-masia-ludopata-intente-suicidarme-tres-veces.html", "title":  "Juan Carlos, ex jugador de La Masia y ludópata: \"Intenté suicidarme tres veces\"",
             "url":  "https://www.mundodeportivo.com/futbol/20261219/1004264846/juan-carlos-ex-jugador-masia-ludopata-intente-suicidarme-tres-veces.html", "time":  "2026-12-19 15:11",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/futbol-catala/20261118/1004252554/jaume-jardi-quiero-dejar-huella-real-zaragoza.html", "title":  "Jaume Jardí: \"Quiero dejar huella en el Real Zaragoza\"",
             "url":  "https://www.mundodeportivo.com/futbol/futbol-catala/20261118/1004252554/jaume-jardi-quiero-dejar-huella-real-zaragoza.html", "time":  "2026-11-18 19:33",
-            "tag":  "Fútbol español", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/18/6afd8bf21c0f1.r_d.661-455-9070.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252247/belletti-he-estudiado-psicoanalisis.html", "title":  "Belletti: \"He estudiado mucho psicoanálisis\"",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261118/1004252247/belletti-he-estudiado-psicoanalisis.html", "time":  "2026-11-18 13:05",
-            "tag":  "Liderazgo azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/17/6afcd050c9c57.jpeg" }
+            "tag":  "Fútbol español", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/18/6afd8bf21c0f1.r_d.661-455-9070.jpeg" }
     ]
 };

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-20 10:43；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-20 21:02；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-20 10:43:08",
+    "updated":  "2026-12-20 21:02:53",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -3713,9 +3713,9 @@ window.LAMASIA_SCHEDULES = {
                                           "away":  "Sabadell B",
                                           "homeId":  "11110",
                                           "awayId":  "14554",
-                                          "hs":  "",
-                                          "as":  "",
-                                          "status":  "Not started",
+                                          "hs":  "2",
+                                          "as":  "1",
+                                          "status":  "Ended",
                                           "code":  "0",
                                           "isHome":  true,
                                           "venue":  "Ciutat Esportiva Joan Gamper"
