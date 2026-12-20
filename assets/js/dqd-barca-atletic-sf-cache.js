@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-19 22:23 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-20 10:41 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-19 22:23:13",
+    "updated":  "2026-12-20 10:41:25",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -61,7 +61,7 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                                        "reason":  "Cruciate Ligament Injury",
                                        "reasonEn":  "Cruciate Ligament Injury",
                                        "status":  "out",
-                                       "expected":  "2026年12月"
+                                       "expected":  "2027年1月"
                                    }
                     },
                     {
@@ -178,7 +178,7 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "nation":  "Israel",
                         "photo":  "https://img.sofascore.com/api/v1/player/1973312/image",
                         "age":  "17岁",
-                        "birthday":  "2009-03-06",
+                        "birthday":  "2009-03-03",
                         "foot":  "右脚",
                         "height":  "178",
                         "value":  "54万",
