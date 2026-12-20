@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-20 21:02:56 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-20 20:11:30 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-20 21:02:56",
+    "updated":  "2026-12-20 20:11:30",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
+            {
+                "id":  "4626576", "title":  "Industrious victory to end the year (0-1)",
+                "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4626576/calamocha-0-1-barca-atletic-industrious-victory-to-end-the-year", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/20/b181d95c-3096-49e5-9b66-719c14d969ec/WhatsApp-Image-2026-12-20-at-16.42.14.jpeg" },
             {
                 "id":  "4623133", "title":  "Barça Atlètic 2-2 Reus FC Reddis: Draw at home",
                 "url":  "https://www.fcbarcelona.com/en/football/barca-b/news/4623133/barca-atletic-2-2-reus-fc-reddis-draw-at-home", "time":  "",
@@ -191,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4626540", "title":  "Barça's 2026 in stats",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626540/fc-barcelonas-2026-in-stats", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4626511", "title":  "Record number of wins in a year",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626511/record-number-of-wins-in-a-year", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/20/091f15e7-96d9-47e3-a660-7b3e4439a618/_MGA9093_1.jpg" },
@@ -279,16 +287,16 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624041/the-squad-for-zaragoza", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/78e01a2c-9b02-41f4-a646-5950d8fd3ee8/WhatsApp-Image-2026-12-14-at-12.48.02-3-.jpeg" },
             {
-                "id":  "4623103", "title":  "When and where to watch Zaragoza v Barça",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
             {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4623103", "title":  "When and where to watch Zaragoza v Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4623446", "title":  "PREVIEW | Zaragoza v Barça",
@@ -385,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4620178", "title":  "'City are a great team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620178/hansi-flick-defines-manchester-city-as-a-great-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/0f85d528-b667-4c9c-9614-f4cb00ba61c3/_MGA4443.jpg" },
-            {
-                "id":  "4620148", "title":  "All set for visit of Manchester City",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620148/all-set-for-visit-of-manchester-city", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/049e4d04-3208-40a2-9917-b4f4140101ee/WhatsApp-Image-2026-12-07-at-13.06.32-2-.jpeg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/0f85d528-b667-4c9c-9614-f4cb00ba61c3/_MGA4443.jpg" }
         ]
     }
 };

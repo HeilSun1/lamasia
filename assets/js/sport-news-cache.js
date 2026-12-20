@@ -1,17 +1,29 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-20 21:03:15 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-20 20:11:31 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-20 21:03:15",
+    "updated":  "2026-12-20 20:11:31",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137691737", "title":  "Ignasi Quer rescata al Barça Atlètic en el feudo del colista",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ignasi-quer-rescata-barca-atletic-colista-calamocha-137691737", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3d6e8c9c-62e9-4074-a931-8afa01834bde_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137688141", "title":  "Bisiwu, Orien Goren y Álex Campos, al rescate del Barça Atlètic",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/calamocha-barca-atletic-directo-hoy-vivo-segunda-rfef-bisiwu-goren-137688141", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/17d118b1-ba9a-4eba-83bb-6c9d14d74bed_16-9-discover-aspect-ratio_default_1547095.webp" },
+        {
+            "id":  "137687052", "title":  "El miniderbi fue perico y la liga se aleja para el Barça",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/miniderbi-perico-liga-aleja-barca-137687052", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ceb7b151-156e-493f-8698-b9480ea52273_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
             "id":  "137673246", "title":  "Bisiwu y Orian Goren, refuerzos de lujo a la espera de Álex Campos",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/jesse-bisiwu-orian-goren-refuerzos-barca-atletic-calamocha-segunda-rfef-137673246", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/17d118b1-ba9a-4eba-83bb-6c9d14d74bed_16-9-discover-aspect-ratio_default_1547095.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/17d118b1-ba9a-4eba-83bb-6c9d14d74bed_16-9-discover-aspect-ratio_640w_1547095.webp" },
         {
             "id":  "137612066", "title":  "Enzo y Luca Pérez Carrasco: los hermanos de moda en La Masia",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/enzo-luca-perez-carrasco-hermanos-137612066", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/361f0e61-6708-4588-aaaa-157b164f1788_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/361f0e61-6708-4588-aaaa-157b164f1788_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137518026", "title":  "Pau Bergés, el 'Gerard Martín' del Juvenil B que ya ha debutado con Belletti en el Barça Atlètic",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-berges-gerard-martin-juvenil-137518026", "time":  "",
@@ -191,18 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136702143", "title":  "Un Orian Goren imperial no basta en un miniderbi accidentado e imprevisible",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/orian-goren-imperial-basta-miniderbi-136702143", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e0ecc22d-3994-47de-ba32-ab63cf974341_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136701333", "title":  "El Barça Atlètic deja escapar una oportunidad de oro ante un Espanyol B con nueve",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-barca-atletic-directo-partido-136701333", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/6dad66ac-7a94-4a43-9a3f-cf7ace57f2ec_16-9-discover-aspect-ratio_640w_0_x640y284.webp" },
-        {
-            "id":  "136698377", "title":  "Un eléctrico Ajay Tavares endulza el debut de Albert Peris en el Juvenil A del Barça",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/electrico-ajay-tavares-endulza-debut-136698377", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4a49ce89-2940-4bfb-9340-9d36451c687e_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136696117", "title":  "Hafiz Gariba y Caicedo se caen en el Barça Atlètic",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hafiz-gariba-caicedo-caen-barca-136696117", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48e368cf-a54f-4921-864e-7d9ec390f333_16-9-discover-aspect-ratio_640w_0_x1000y444.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e0ecc22d-3994-47de-ba32-ab63cf974341_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

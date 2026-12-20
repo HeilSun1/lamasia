@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-20 21:02；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-20 20:13；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-20 21:02:53",
+    "updated":  "2026-12-20 20:13:04",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -319,9 +319,9 @@ window.LAMASIA_SCHEDULES = {
                                           "away":  "FC Barcelona",
                                           "homeId":  "8472",
                                           "awayId":  "8470",
-                                          "hs":  "",
-                                          "as":  "",
-                                          "status":  "Not started",
+                                          "hs":  "2",
+                                          "as":  "0",
+                                          "status":  "Ended",
                                           "code":  "0",
                                           "isHome":  false,
                                           "venue":  "Ciudad Deportiva San Adriá"
