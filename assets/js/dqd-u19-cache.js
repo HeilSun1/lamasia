@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-21 10:56 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-21 21:01 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-21 10:56:52",
+    "updated":  "2026-12-21 21:01:37",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -210,21 +210,6 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Roberto Tomás",
-                        "id":  "2607839",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "Barcelona U19",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2607839/image",
-                        "age":  "17岁",
-                        "birthday":  "2009-02-20",
-                        "foot":  "右脚",
-                        "height":  "176",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Michał Żuk",
                         "id":  "2128103",
                         "pos":  "M",
@@ -371,21 +356,6 @@ window.DQD_U19_CACHE = {
                         "birthday":  "2009-01-30",
                         "foot":  "左脚",
                         "height":  "188",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
-                        "name":  "Raúl Expósito",
-                        "id":  "2607840",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona U19",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2607840/image",
-                        "age":  "17岁",
-                        "birthday":  "2009-04-26",
-                        "foot":  "右脚",
-                        "height":  "174",
                         "value":  "",
                         "injury":  null
                     },
@@ -999,6 +969,21 @@ window.DQD_U19_CACHE = {
                         "home":  "Huesca U19",
                         "away":  "Barcelona U19",
                         "homeId":  "333452",
+                        "awayId":  "90128",
+                        "hs":  "",
+                        "as":  "",
+                        "status":  "Not started",
+                        "code":  "0",
+                        "isHome":  false
+                    },
+                    {
+                        "id":  "17823247",
+                        "comp":  "西班牙青年杯",
+                        "round":  "6",
+                        "start":  "1800205200",
+                        "home":  "Real Betis U19",
+                        "away":  "Barcelona U19",
+                        "homeId":  "275789",
                         "awayId":  "90128",
                         "hs":  "",
                         "as":  "",

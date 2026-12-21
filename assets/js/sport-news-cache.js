@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-21 10:57:54 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-21 21:03:04 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-21 10:57:54",
+    "updated":  "2026-12-21 21:03:04",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137707025", "title":  "El camino del Barça en la Copa del Rey Juvenil 2027: reedición de la última final y posible Clásico en octavos",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/camino-barca-copa-rey-juvenil-137707025", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e4ca9943-5449-4600-8212-6d100e875280_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
         {
             "id":  "137691737", "title":  "Ignasi Quer rescata al Barça Atlètic en el feudo del colista",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ignasi-quer-rescata-barca-atletic-colista-calamocha-137691737", "time":  "",
@@ -11,7 +15,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137688141", "title":  "Bisiwu, Orien Goren y Álex Campos, al rescate del Barça Atlètic",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/calamocha-barca-atletic-directo-hoy-vivo-segunda-rfef-bisiwu-goren-137688141", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/17d118b1-ba9a-4eba-83bb-6c9d14d74bed_16-9-discover-aspect-ratio_default_1547095.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/17d118b1-ba9a-4eba-83bb-6c9d14d74bed_16-9-discover-aspect-ratio_640w_1547095.webp" },
         {
             "id":  "137687052", "title":  "El miniderbi fue perico y la liga se aleja para el Barça",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/miniderbi-perico-liga-aleja-barca-137687052", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136699803", "title":  "El libro que cambió a Luis Enrique... y del que renegó cuando le tocó ser resultadista",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/libro-cambio-luis-enrique-renego-136699803", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8fd138d2-4a13-4abb-8fe7-f26f238fbc31_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136702143", "title":  "Un Orian Goren imperial no basta en un miniderbi accidentado e imprevisible",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/orian-goren-imperial-basta-miniderbi-136702143", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e0ecc22d-3994-47de-ba32-ab63cf974341_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8fd138d2-4a13-4abb-8fe7-f26f238fbc31_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

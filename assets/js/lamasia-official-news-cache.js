@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-21 10:57:50 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-21 21:02:59 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-21 10:57:50",
+    "updated":  "2026-12-21 21:02:59",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4626947", "title":  "2026: Raphinha's year",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/21/ffd601c2-3136-4b12-94fe-53adb0ccd0d8/_MGA8983.jpg" },
+            {
                 "id":  "4626540", "title":  "Barça's 2026 in stats",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626540/fc-barcelonas-2026-in-stats", "time":  "",
                 "tag":  "", "img":  "" },
@@ -283,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624465/orian-goren-makes-fc-barcelona-debut", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/e57876ec-109d-4dcb-9e33-677db3f6c59d/_MGA7797.jpg" },
             {
-                "id":  "4624041", "title":  "The squad for Zaragoza",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624041/the-squad-for-zaragoza", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/78e01a2c-9b02-41f4-a646-5950d8fd3ee8/WhatsApp-Image-2026-12-14-at-12.48.02-3-.jpeg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4624041", "title":  "The squad for Zaragoza",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624041/the-squad-for-zaragoza", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/78e01a2c-9b02-41f4-a646-5950d8fd3ee8/WhatsApp-Image-2026-12-14-at-12.48.02-3-.jpeg" },
             {
                 "id":  "4623103", "title":  "When and where to watch Zaragoza v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623103/when-and-where-to-watch-zaragoza-v-fc-barcelona", "time":  "",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4620188", "title":  "Enzo Maresca: 'It will be a nice game'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620188/enzo-maresca-it-will-be-a-nice-game", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4620178", "title":  "'City are a great team'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620178/hansi-flick-defines-manchester-city-as-a-great-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/0f85d528-b667-4c9c-9614-f4cb00ba61c3/_MGA4443.jpg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };

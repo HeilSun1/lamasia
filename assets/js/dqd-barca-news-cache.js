@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-21 10:56:28 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-21 21:01:02 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-21 10:56:28",
+    "updated":  "2026-12-21 21:01:02",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6773484", "title":  "乌雷尼亚改踢伪九号大放异彩，萨拉戈萨5-0大胜大力神",
+            "url":  "https://www.dongqiudi.com/articles/6773484.html", "time":  "2026-12-21 13:21",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5E/26/280x210/crop/-/rBUBsmsot1mATqLeAAIyrftF9T8137.jpg" },
         {
             "id":  "6772298", "title":  "巴萨竞技战报 20261221",
             "url":  "https://www.dongqiudi.com/articles/6772298.html", "time":  "2026-12-21 01:36",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6679570", "title":  "巴萨竞技战报 20261122",
             "url":  "https://www.dongqiudi.com/articles/6679570.html", "time":  "2026-11-22 03:09",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/5A/280x210/crop/-/rBXRDGsB68qACA8BAAMR3S2ObCw644.jpg" },
-        {
-            "id":  "6679518", "title":  "西班牙人B队0-0巴塞罗那竞技，两队破门乏术遭西协乙3连平",
-            "url":  "https://www.dongqiudi.com/articles/6679518.html", "time":  "2026-11-22 02:54",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/5A/280x210/crop/-/rBXRn2sB9fOAAL6mAAF_mRdgDUI011.png" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/5A/280x210/crop/-/rBXRDGsB68qACA8BAAMR3S2ObCw644.jpg" }
     ]
 };

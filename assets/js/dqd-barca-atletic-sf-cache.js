@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-21 10:56 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-21 21:01 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-21 10:56:28",
+    "updated":  "2026-12-21 21:01:02",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -250,6 +250,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "injury":  null
                     },
                     {
+                        "name":  "Roberto Tomás",
+                        "id":  "2607839",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2607839/image",
+                        "age":  "17岁",
+                        "birthday":  "2009-02-20",
+                        "foot":  "右脚",
+                        "height":  "176",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
                         "name":  "Pedro Villar",
                         "id":  "2076883",
                         "pos":  "M",
@@ -472,6 +487,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "左脚",
                         "height":  "179",
                         "value":  "3万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Raúl Expósito",
+                        "id":  "2607840",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2607840/image",
+                        "age":  "17岁",
+                        "birthday":  "2009-04-26",
+                        "foot":  "右脚",
+                        "height":  "174",
+                        "value":  "",
                         "injury":  null
                     },
                     {

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-21 10:57 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-21 21:02 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-12-21 10:57:38",
+    "updated":  "2026-12-21 21:02:38",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
@@ -345,6 +345,21 @@ window.DQD_U16_CACHE = {
                         "injury":  null
                     },
                     {
+                        "name":  "Iker Nsang",
+                        "id":  "2864256",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "Barcelona U16",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2864256/image",
+                        "age":  "15岁",
+                        "birthday":  "2011-01-01",
+                        "foot":  "",
+                        "height":  "",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
                         "name":  "Iker  García",
                         "id":  "2768921",
                         "pos":  "M",
@@ -382,21 +397,6 @@ window.DQD_U16_CACHE = {
                         "team":  "Barcelona U16",
                         "nation":  "Spain",
                         "photo":  "https://img.sofascore.com/api/v1/player/2864210/image",
-                        "age":  "15岁",
-                        "birthday":  "2011-01-01",
-                        "foot":  "",
-                        "height":  "",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
-                        "name":  "Iker Nsang",
-                        "id":  "2864256",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "Barcelona U16",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2864256/image",
                         "age":  "15岁",
                         "birthday":  "2011-01-01",
                         "foot":  "",
