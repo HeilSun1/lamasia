@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-21 21:01:02 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-21 23:07:15 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-21 21:01:02",
+    "updated":  "2026-12-21 23:07:15",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6774459", "title":  "每体：什琴斯尼或迎巴萨告别季，伊克尔-罗德里格斯有望接班",
+            "url":  "https://www.dongqiudi.com/articles/6774459.html", "time":  "2026-12-22 00:16",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5E/5D/280x210/crop/-/rBUBsmspUFWAS9Z1AAOK2yaGOAc352.jpg" },
         {
             "id":  "6773484", "title":  "乌雷尼亚改踢伪九号大放异彩，萨拉戈萨5-0大胜大力神",
             "url":  "https://www.dongqiudi.com/articles/6773484.html", "time":  "2026-12-21 13:21",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6680358", "title":  "巴萨竞技主帅：埃布里马才16岁，我们对他的培养非常从容",
             "url":  "https://www.dongqiudi.com/articles/6680358.html", "time":  "2026-11-22 07:52",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/08/280x210/crop/-/rBXRn2sBzqKAUc-kAAFYy1fkCMA513.jpg" },
-        {
-            "id":  "6679570", "title":  "巴萨竞技战报 20261122",
-            "url":  "https://www.dongqiudi.com/articles/6679570.html", "time":  "2026-11-22 03:09",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/5A/280x210/crop/-/rBXRDGsB68qACA8BAAMR3S2ObCw644.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/08/280x210/crop/-/rBXRn2sBzqKAUc-kAAFYy1fkCMA513.jpg" }
     ]
 };

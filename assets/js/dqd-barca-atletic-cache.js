@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-21 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-21 23:07 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-21 21:00:31",
+    "updated":  "2026-12-21 23:07:12",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1391,13 +1391,13 @@ window.DQD_BARCA_ATLETIC = {
                                  "height":  "189",
                                  "birth":  "1988-07-16"
                              },
-                "51096555":  {
-                                 "nation":  "加纳",
-                                 "contract":  "2027-06-30",
-                                 "foot":  "左脚",
-                                 "weight":  "",
-                                 "height":  "187",
-                                 "birth":  "2007-01-09"
+                "50002741":  {
+                                 "nation":  "巴西",
+                                 "contract":  "",
+                                 "foot":  "右脚",
+                                 "weight":  "76",
+                                 "height":  "179",
+                                 "birth":  "1976-06-20"
                              },
                 "50817432":  {
                                  "nation":  "乌拉圭",
@@ -1414,6 +1414,14 @@ window.DQD_BARCA_ATLETIC = {
                                  "weight":  "",
                                  "height":  "185",
                                  "birth":  "2008-01-05"
+                             },
+                "51096555":  {
+                                 "nation":  "加纳",
+                                 "contract":  "2027-06-30",
+                                 "foot":  "左脚",
+                                 "weight":  "",
+                                 "height":  "187",
+                                 "birth":  "2007-01-09"
                              },
                 "51003962":  {
                                  "nation":  "西班牙",
@@ -1583,6 +1591,14 @@ window.DQD_BARCA_ATLETIC = {
                                  "height":  "175",
                                  "birth":  "2008-01-20"
                              },
+                "51126194":  {
+                                 "nation":  "埃及",
+                                 "contract":  "2030-06-30",
+                                 "foot":  "左右脚",
+                                 "weight":  "75",
+                                 "height":  "185",
+                                 "birth":  "2008-01-01"
+                             },
                 "51017492":  {
                                  "nation":  "西班牙",
                                  "contract":  "2029-06-30",
@@ -1615,14 +1631,6 @@ window.DQD_BARCA_ATLETIC = {
                                  "height":  "183",
                                  "birth":  "2009-01-26"
                              },
-                "50002741":  {
-                                 "nation":  "巴西",
-                                 "contract":  "",
-                                 "foot":  "右脚",
-                                 "weight":  "76",
-                                 "height":  "179",
-                                 "birth":  "1976-06-20"
-                             },
                 "51199202":  {
                                  "nation":  "西班牙",
                                  "contract":  "",
@@ -1649,7 +1657,28 @@ window.DQD_BARCA_ATLETIC = {
                              }
             },
     "injuries_list":  [
-
+                          {
+                              "person_id":  "50855329",
+                              "name":  "佩德罗-罗德里格斯",
+                              "en":  "Pedro Rodríguez",
+                              "photo":  "assets/img/players/dqd/50855329.jpg",
+                              "injury":  "肌肉问题",
+                              "date_from":  "2026.12.05",
+                              "date_until":  "2026.12.21",
+                              "days":  "18",
+                              "games_missed":  "2"
+                          },
+                          {
+                              "person_id":  "50991083",
+                              "name":  "吉列姆-维克托",
+                              "en":  "Guillem Víctor",
+                              "photo":  "assets/img/players/dqd/50991083.jpg",
+                              "injury":  "腹股沟损伤",
+                              "date_from":  "2026.12.19",
+                              "date_until":  "2026.12.21",
+                              "days":  "4",
+                              "games_missed":  ""
+                          }
                       ],
     "roster":  {
                    "code":  0,
@@ -2000,6 +2029,39 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "type":  "attacker",
                                                                   "weekly_salary":  "",
                                                                   "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/AB/36/rBUBsmbZX5mAD48fAAAXc7hoskQ171.jpg"
+                                                              },
+                                                              {
+                                                                  "age":  "18岁",
+                                                                  "captain_logo":  "",
+                                                                  "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/75/ChOxM1xC2FSAG-vgAAAEuBDOMI0727.png",
+                                                                  "nationality_name":  "埃及",
+                                                                  "other_logo":  [
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
+                                                                                 ],
+                                                                  "person_en_name":  "Hamza Abdelkarim",
+                                                                  "person_id":  "51126194",
+                                                                  "person_logo":  "assets/img/players/dqd/51126194.jpg",
+                                                                  "person_name":  "哈姆扎-阿卜杜勒卡里姆",
+                                                                  "scheme":  "dongqiudi:///player/51126194",
+                                                                  "shirtnumber":  "19",
+                                                                  "statistic":  [
+                                                                                    {
+                                                                                        "出场":  "1"
+                                                                                    },
+                                                                                    {
+                                                                                        "进球":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "助攻":  "0"
+                                                                                    },
+                                                                                    {
+                                                                                        "身价(欧)":  "1000万"
+                                                                                    }
+                                                                                ],
+                                                                  "transfer_data":  null,
+                                                                  "type":  "attacker",
+                                                                  "weekly_salary":  "",
+                                                                  "person_logo_url":  "https://sd.qunliao.info/fastdfs8/M00/4E/D1/rBXRn2qbdgCAdOVPAAAdDSskiSs174.jpg"
                                                               },
                                                               {
                                                                   "age":  "20岁",
@@ -2995,12 +3057,12 @@ window.DQD_BARCA_ATLETIC = {
                },
     "injuries_map":  {
                          "50991083":  {
-                                          "date_until":  "2026.11.20",
-                                          "date_from":  "2026.11.10",
-                                          "injury":  "腘绳肌拉伤",
-                                          "days":  "12",
-                                          "status":  "ok",
-                                          "games_missed":  "1"
+                                          "date_until":  "2026.12.21",
+                                          "date_from":  "2026.12.19",
+                                          "injury":  "腹股沟损伤",
+                                          "days":  "4",
+                                          "status":  "out",
+                                          "games_missed":  ""
                                       },
                          "51009730":  {
                                           "date_until":  "2026.04.19",
@@ -3027,12 +3089,12 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "4"
                                       },
                          "50855329":  {
-                                          "date_until":  "2026.05.13",
-                                          "date_from":  "2026.03.14",
-                                          "injury":  "腹股沟损伤",
-                                          "days":  "62",
-                                          "status":  "ok",
-                                          "games_missed":  ""
+                                          "date_until":  "2026.12.21",
+                                          "date_from":  "2026.12.05",
+                                          "injury":  "肌肉问题",
+                                          "days":  "18",
+                                          "status":  "out",
+                                          "games_missed":  "2"
                                       },
                          "50855023":  {
                                           "date_until":  "2026.10.27",
@@ -3089,6 +3151,14 @@ window.DQD_BARCA_ATLETIC = {
                                           "days":  "8",
                                           "status":  "ok",
                                           "games_missed":  "1"
+                                      },
+                         "51126194":  {
+                                          "date_until":  "2026.11.30",
+                                          "date_from":  "2026.11.18",
+                                          "injury":  "拉伤",
+                                          "days":  "14",
+                                          "status":  "ok",
+                                          "games_missed":  "3"
                                       },
                          "50919246":  {
                                           "date_until":  "2026.10.31",

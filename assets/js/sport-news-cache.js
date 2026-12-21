@@ -1,17 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-21 21:03:04 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-21 23:07:39 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-21 21:03:04",
+    "updated":  "2026-12-21 23:07:39",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137729380", "title":  "Cita tradicional de Laporta con los deportistas de la cantera del Barça: \"Sois el presente y el futuro del club\"",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cita-tradicional-laporta-deportistas-cantera-137729380", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8237bc52-3e60-4871-b3a7-f5217a965227_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137719314", "title":  "Ayoub Hilali, el cohete mágico que lidera el último 11 ideal de La Masia del 2026",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ayoub-hilali-cohete-magico-lidera-137719314", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/999fc60c-ff3d-4651-bbba-c51bee2b653f_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137707025", "title":  "El camino del Barça en la Copa del Rey Juvenil 2027: reedición de la última final y posible Clásico en octavos",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/camino-barca-copa-rey-juvenil-137707025", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e4ca9943-5449-4600-8212-6d100e875280_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/e4ca9943-5449-4600-8212-6d100e875280_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137691737", "title":  "Ignasi Quer rescata al Barça Atlètic en el feudo del colista",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ignasi-quer-rescata-barca-atletic-colista-calamocha-137691737", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3d6e8c9c-62e9-4074-a931-8afa01834bde_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3d6e8c9c-62e9-4074-a931-8afa01834bde_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137688141", "title":  "Bisiwu, Orien Goren y Álex Campos, al rescate del Barça Atlètic",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/calamocha-barca-atletic-directo-hoy-vivo-segunda-rfef-bisiwu-goren-137688141", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136597934", "title":  "Marc Pedraza, exjugador de La Masia: \"Messi era una locura, y Take Kubo es lo más parecido a él que he visto\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/marc-pedraza-exjugador-masia-messi-136597934", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8d00ee4a-55e9-4414-ad2f-15498837ad32_16-9-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136726521", "title":  "Enzo Pérez desata la locura. Tres goles del '6' más prometedor de La Masia contra su exequipo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/enzo-perez-desata-locura-tres-136726521", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/7214ea6d-a388-42aa-b0f2-4f9f03a480ce_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136699803", "title":  "El libro que cambió a Luis Enrique... y del que renegó cuando le tocó ser resultadista",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/libro-cambio-luis-enrique-renego-136699803", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8fd138d2-4a13-4abb-8fe7-f26f238fbc31_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8d00ee4a-55e9-4414-ad2f-15498837ad32_16-9-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

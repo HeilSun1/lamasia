@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-21 21:02:59 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-21 23:07:38 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-21 21:02:59",
+    "updated":  "2026-12-21 23:07:38",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -197,7 +197,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4626947", "title":  "2026: Raphinha's year",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/21/ffd601c2-3136-4b12-94fe-53adb0ccd0d8/_MGA8983.jpg" },
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/21/a6ca2bdd-921f-4c5e-9874-931cfde6ffdc/_MGA8983.jpg" },
             {
                 "id":  "4626540", "title":  "Barça's 2026 in stats",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626540/fc-barcelonas-2026-in-stats", "time":  "",
