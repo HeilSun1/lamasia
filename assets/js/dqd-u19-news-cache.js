@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-20 20:11:26 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-21 10:56:52 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-20 20:11:26",
+    "updated":  "2026-12-21 10:56:52",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6772298", "title":  "巴萨竞技战报 20261221",
+            "url":  "https://www.dongqiudi.com/articles/6772298.html", "time":  "2026-12-21 01:36",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5D/ED/280x210/crop/-/rBUBsmsoEEGAGZOcAALh2VayEoI749.jpg" },
         {
             "id":  "6762638", "title":  "合影留念，通卡拉等7名西班牙U17球员回归拉玛西亚",
             "url":  "https://www.dongqiudi.com/articles/6762638.html", "time":  "2026-12-17 12:42",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6188074", "title":  "世体：很多欧洲顶级俱乐部有意通卡拉，他决心在巴萨取得成功",
             "url":  "https://www.dongqiudi.com/articles/6188074.html", "time":  "2026-08-17 18:10",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/F0/280x210/crop/-/rBXRDGqC3hiAFLSPAAEH-XEpVyc799.jpg" },
-        {
-            "id":  "6187254", "title":  "每体：18岁中场佩德罗-罗德里格斯与巴萨续约进展顺利",
-            "url":  "https://www.dongqiudi.com/articles/6187254.html", "time":  "2026-08-17 15:14",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/84/280x210/crop/-/rBXRDGqCtBiASM8lAAHSQPXSe6Q020.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/F0/280x210/crop/-/rBXRDGqC3hiAFLSPAAEH-XEpVyc799.jpg" }
     ]
 };

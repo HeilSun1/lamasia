@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_youtube.ps1 更新于 2026-12-20 21:04 数据源：YouTube 搜索/RSS + B站 UP 空间 + 微博 */
+/* 自动生成，请勿手动编辑 —— 由 update_youtube.ps1 更新于 2026-12-21 10:58 数据源：YouTube 搜索/RSS + B站 UP 空间 + 微博 */
 window.DQD_VIDEOS_CACHE = {
-    "updated":  "2026-12-20 21:04:19",
+    "updated":  "2026-12-21 10:58:38",
     "searchedMatches":  [
                             "sfb:16655584",
                             "sfb:16674111",
@@ -38,6 +38,7 @@ window.DQD_VIDEOS_CACHE = {
                             "sofascore:16540336",
                             "sofascore:16540394",
                             "sofascore:16540455",
+                            "sofascore:16540513",
                             "sofascore:16792416",
                             "sofascore:16792525",
                             "sofascore:16834498",
@@ -967,6 +968,23 @@ window.DQD_VIDEOS_CACHE = {
                                                                  {
                                                                      "date":  "2026-11-14",
                                                                      "opp":  "",
+                                                                     "label":  "11-14 · 个人集锦",
+                                                                     "matchKey":  "",
+                                                                     "videos":  [
+                                                                                    {
+                                                                                        "videoId":  "1034:5365253890834466",
+                                                                                        "title":  "昊炎一条龙破门！本赛季个人第5粒进球来了！巴萨上半场1:0领先！ 董路的微博视频",
+                                                                                        "channel":  "董路微博",
+                                                                                        "channelId":  "",
+                                                                                        "published":  "2026-11-14",
+                                                                                        "durationSec":  "0:40",
+                                                                                        "site":  "weibo"
+                                                                                    }
+                                                                                ]
+                                                                 },
+                                                                 {
+                                                                     "date":  "2026-11-14",
+                                                                     "opp":  "",
                                                                      "label":  "11-14 · 集锦",
                                                                      "matchKey":  "",
                                                                      "videos":  [
@@ -979,23 +997,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "durationSec":  "26",
                                                                                         "site":  "bili",
                                                                                         "pic":  "https://i2.hdslb.com/bfs/archive/a193c695b620da1c179369acc686df66423a887a.jpg"
-                                                                                    }
-                                                                                ]
-                                                                 },
-                                                                 {
-                                                                     "date":  "2026-11-14",
-                                                                     "opp":  "",
-                                                                     "label":  "11-14 · 个人集锦",
-                                                                     "matchKey":  "",
-                                                                     "videos":  [
-                                                                                    {
-                                                                                        "videoId":  "1034:5365253890834466",
-                                                                                        "title":  "昊炎一条龙破门！本赛季个人第5粒进球来了！巴萨上半场1:0领先！ 董路的微博视频",
-                                                                                        "channel":  "董路微博",
-                                                                                        "channelId":  "",
-                                                                                        "published":  "2026-11-14",
-                                                                                        "durationSec":  "0:40",
-                                                                                        "site":  "weibo"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1188,22 +1189,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                      },
                                                                      {
                                                                          "date":  "2026-12-13",
-                                                                         "opp":  "Reus FC",
-                                                                         "label":  "vs Reus FC · 12-13",
-                                                                         "matchKey":  "sfb:16742177",
-                                                                         "videos":  [
-                                                                                        {
-                                                                                            "videoId":  "pTV_cTaMDxY",
-                                                                                            "title":  "Ajay Tavares Barca Atletic Debut vs Reus FC",
-                                                                                            "channel":  "ArsenKveFCB",
-                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                            "published":  "2026-12-13",
-                                                                                            "durationSec":  ""
-                                                                                        }
-                                                                                    ]
-                                                                     },
-                                                                     {
-                                                                         "date":  "2026-12-13",
                                                                          "opp":  "",
                                                                          "label":  "12-13 · 集锦",
                                                                          "matchKey":  "",
@@ -1217,6 +1202,22 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "durationSec":  "31",
                                                                                             "site":  "bili",
                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg"
+                                                                                        }
+                                                                                    ]
+                                                                     },
+                                                                     {
+                                                                         "date":  "2026-12-13",
+                                                                         "opp":  "Reus FC",
+                                                                         "label":  "vs Reus FC · 12-13",
+                                                                         "matchKey":  "sfb:16742177",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "pTV_cTaMDxY",
+                                                                                            "title":  "Ajay Tavares Barca Atletic Debut vs Reus FC",
+                                                                                            "channel":  "ArsenKveFCB",
+                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                            "published":  "2026-12-13",
+                                                                                            "durationSec":  ""
                                                                                         }
                                                                                     ]
                                                                      },
@@ -1240,24 +1241,6 @@ window.DQD_VIDEOS_CACHE = {
                                  "local:juvenil-a:babakourouma":  [
                                                                       {
                                                                           "date":  "2026-11-24",
-                                                                          "opp":  "",
-                                                                          "label":  "11-24 · 个人集锦",
-                                                                          "matchKey":  "",
-                                                                          "videos":  [
-                                                                                         {
-                                                                                             "videoId":  "BV1tvyZz6EbX",
-                                                                                             "title":  "巴巴库鲁马对阵斐济U17个人集锦",
-                                                                                             "channel":  "Leo-Sana",
-                                                                                             "channelId":  "",
-                                                                                             "published":  "2026-11-24",
-                                                                                             "durationSec":  "147",
-                                                                                             "site":  "bili",
-                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/86ea55bae629f2451ddd98c0319b2c382bb21782.jpg"
-                                                                                         }
-                                                                                     ]
-                                                                      },
-                                                                      {
-                                                                          "date":  "2026-11-24",
                                                                           "opp":  "斐济u17",
                                                                           "label":  "vs 斐济u17 · 11-24",
                                                                           "matchKey":  "",
@@ -1275,18 +1258,20 @@ window.DQD_VIDEOS_CACHE = {
                                                                                      ]
                                                                       },
                                                                       {
-                                                                          "date":  "2026-11-03",
-                                                                          "opp":  "Aston Villa U19",
-                                                                          "label":  "vs Aston Villa U19 · 11-03",
-                                                                          "matchKey":  "sofascore:17063030",
+                                                                          "date":  "2026-11-24",
+                                                                          "opp":  "",
+                                                                          "label":  "11-24 · 个人集锦",
+                                                                          "matchKey":  "",
                                                                           "videos":  [
                                                                                          {
-                                                                                             "videoId":  "NkPSPWf5dyE",
-                                                                                             "title":  "Baba Kourouma vs Aston Villa U19",
-                                                                                             "channel":  "ArsenKveFCB",
-                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                             "published":  "2026-11-03",
-                                                                                             "durationSec":  ""
+                                                                                             "videoId":  "BV1tvyZz6EbX",
+                                                                                             "title":  "巴巴库鲁马对阵斐济U17个人集锦",
+                                                                                             "channel":  "Leo-Sana",
+                                                                                             "channelId":  "",
+                                                                                             "published":  "2026-11-24",
+                                                                                             "durationSec":  "147",
+                                                                                             "site":  "bili",
+                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/86ea55bae629f2451ddd98c0319b2c382bb21782.jpg"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1309,20 +1294,18 @@ window.DQD_VIDEOS_CACHE = {
                                                                                      ]
                                                                       },
                                                                       {
-                                                                          "date":  "2026-10-11",
-                                                                          "opp":  "",
-                                                                          "label":  "10-11 · 季前赛/友谊赛",
-                                                                          "matchKey":  "",
+                                                                          "date":  "2026-11-03",
+                                                                          "opp":  "Aston Villa U19",
+                                                                          "label":  "vs Aston Villa U19 · 11-03",
+                                                                          "matchKey":  "sofascore:17063030",
                                                                           "videos":  [
                                                                                          {
-                                                                                             "videoId":  "BV18hpJ6AEvG",
-                                                                                             "title":  "拉玛西亚左中卫 Juvenil A 巴巴 本场集锦",
-                                                                                             "channel":  "13站一直吞我評論",
-                                                                                             "channelId":  "",
-                                                                                             "published":  "2026-10-11",
-                                                                                             "durationSec":  "154",
-                                                                                             "site":  "bili",
-                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/fb4c0969cc812ba5b7149e150036c1d0cbaa6f23.jpg"
+                                                                                             "videoId":  "NkPSPWf5dyE",
+                                                                                             "title":  "Baba Kourouma vs Aston Villa U19",
+                                                                                             "channel":  "ArsenKveFCB",
+                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                             "published":  "2026-11-03",
+                                                                                             "durationSec":  ""
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1339,6 +1322,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                              "published":  "2026-10-11",
                                                                                              "durationSec":  ""
+                                                                                         }
+                                                                                     ]
+                                                                      },
+                                                                      {
+                                                                          "date":  "2026-10-11",
+                                                                          "opp":  "",
+                                                                          "label":  "10-11 · 季前赛/友谊赛",
+                                                                          "matchKey":  "",
+                                                                          "videos":  [
+                                                                                         {
+                                                                                             "videoId":  "BV18hpJ6AEvG",
+                                                                                             "title":  "拉玛西亚左中卫 Juvenil A 巴巴 本场集锦",
+                                                                                             "channel":  "13站一直吞我評論",
+                                                                                             "channelId":  "",
+                                                                                             "published":  "2026-10-11",
+                                                                                             "durationSec":  "154",
+                                                                                             "site":  "bili",
+                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/fb4c0969cc812ba5b7149e150036c1d0cbaa6f23.jpg"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1426,24 +1427,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                     },
                                                                     {
                                                                         "date":  "2026-12-03",
-                                                                        "opp":  "",
-                                                                        "label":  "12-03 · 集锦",
-                                                                        "matchKey":  "",
-                                                                        "videos":  [
-                                                                                       {
-                                                                                           "videoId":  "BV1E5k1zUECQ",
-                                                                                           "title":  "伊乌传中 通卡拉火箭头槌",
-                                                                                           "channel":  "口菐",
-                                                                                           "channelId":  "",
-                                                                                           "published":  "2026-12-03",
-                                                                                           "durationSec":  "61",
-                                                                                           "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/0278fe2797c43c6ffc0588f37a6a586093181707.jpg"
-                                                                                       }
-                                                                                   ]
-                                                                    },
-                                                                    {
-                                                                        "date":  "2026-12-03",
                                                                         "opp":  "乌兹别克斯坦 U17 世少赛 本场集锦",
                                                                         "label":  "vs 乌兹别克斯坦 U17 世少赛 本场集锦 · 12-03",
                                                                         "matchKey":  "",
@@ -1457,6 +1440,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "durationSec":  "151",
                                                                                            "site":  "bili",
                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/1ab9902592f294ad46b8a61bcc9f730070bf0c29.jpg"
+                                                                                       }
+                                                                                   ]
+                                                                    },
+                                                                    {
+                                                                        "date":  "2026-12-03",
+                                                                        "opp":  "",
+                                                                        "label":  "12-03 · 集锦",
+                                                                        "matchKey":  "",
+                                                                        "videos":  [
+                                                                                       {
+                                                                                           "videoId":  "BV1E5k1zUECQ",
+                                                                                           "title":  "伊乌传中 通卡拉火箭头槌",
+                                                                                           "channel":  "口菐",
+                                                                                           "channelId":  "",
+                                                                                           "published":  "2026-12-03",
+                                                                                           "durationSec":  "61",
+                                                                                           "site":  "bili",
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/0278fe2797c43c6ffc0588f37a6a586093181707.jpg"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1664,6 +1665,42 @@ window.DQD_VIDEOS_CACHE = {
                                                                        }
                                                                    ],
                                  "local:juvenil-a:sergimayans":  [
+                                                                     {
+                                                                         "date":  "2026-12-20",
+                                                                         "opp":  "卡拉莫查",
+                                                                         "label":  "vs 卡拉莫查 · 12-20",
+                                                                         "matchKey":  "",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "BV1dmU9zSEoM",
+                                                                                            "title":  "马扬斯VS卡拉莫查",
+                                                                                            "channel":  "口菐",
+                                                                                            "channelId":  "",
+                                                                                            "published":  "2026-12-20",
+                                                                                            "durationSec":  "206",
+                                                                                            "site":  "bili",
+                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/6fb73356b9e0d60a3c18740e8bb777cd2a474cef.jpg"
+                                                                                        }
+                                                                                    ]
+                                                                     },
+                                                                     {
+                                                                         "date":  "2026-12-20",
+                                                                         "opp":  "",
+                                                                         "label":  "12-20 · 个人集锦",
+                                                                         "matchKey":  "",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "BV1pjUozBEGr",
+                                                                                            "title":  "马扬斯对阵卡莫拉查个人集锦",
+                                                                                            "channel":  "Leo-Sana",
+                                                                                            "channelId":  "",
+                                                                                            "published":  "2026-12-20",
+                                                                                            "durationSec":  "225",
+                                                                                            "site":  "bili",
+                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/6c4af6d54d0c453823421648d74e676ecee3e290.jpg"
+                                                                                        }
+                                                                                    ]
+                                                                     },
                                                                      {
                                                                          "date":  "2026-11-27",
                                                                          "opp":  "摩洛哥 U17 世少赛 本场集锦",
@@ -1891,6 +1928,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                      {
                                                                          "date":  "2026-09-08",
                                                                          "opp":  "",
+                                                                         "label":  "09-08 · 个人集锦",
+                                                                         "matchKey":  "",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "BV1yKYJ61EJN",
+                                                                                            "title":  "伊斯梅尔·齐亚尼 | Juvenil A | 个人精彩集锦",
+                                                                                            "channel":  "静静很甜美",
+                                                                                            "channelId":  "",
+                                                                                            "published":  "2026-09-08",
+                                                                                            "durationSec":  "355",
+                                                                                            "site":  "bili",
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/dcaf4254764cce405cd6a15c7df694f6d76bec4b.jpg"
+                                                                                        }
+                                                                                    ]
+                                                                     },
+                                                                     {
+                                                                         "date":  "2026-09-08",
+                                                                         "opp":  "",
                                                                          "label":  "09-08 · 集锦",
                                                                          "matchKey":  "",
                                                                          "videos":  [
@@ -1911,24 +1966,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                             "published":  "2026-09-08",
                                                                                             "durationSec":  ""
-                                                                                        }
-                                                                                    ]
-                                                                     },
-                                                                     {
-                                                                         "date":  "2026-09-08",
-                                                                         "opp":  "",
-                                                                         "label":  "09-08 · 个人集锦",
-                                                                         "matchKey":  "",
-                                                                         "videos":  [
-                                                                                        {
-                                                                                            "videoId":  "BV1yKYJ61EJN",
-                                                                                            "title":  "伊斯梅尔·齐亚尼 | Juvenil A | 个人精彩集锦",
-                                                                                            "channel":  "静静很甜美",
-                                                                                            "channelId":  "",
-                                                                                            "published":  "2026-09-08",
-                                                                                            "durationSec":  "355",
-                                                                                            "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/dcaf4254764cce405cd6a15c7df694f6d76bec4b.jpg"
                                                                                         }
                                                                                     ]
                                                                      }
@@ -1972,22 +2009,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                     },
                                                                     {
                                                                         "date":  "2026-10-03",
-                                                                        "opp":  "UE Olot",
-                                                                        "label":  "vs UE Olot · 10-03",
-                                                                        "matchKey":  "",
-                                                                        "videos":  [
-                                                                                       {
-                                                                                           "videoId":  "7muT5baINFU",
-                                                                                           "title":  "Noah Garcia vs UE Olot",
-                                                                                           "channel":  "ArsenKveFCB",
-                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                           "published":  "2026-10-03",
-                                                                                           "durationSec":  ""
-                                                                                       }
-                                                                                   ]
-                                                                    },
-                                                                    {
-                                                                        "date":  "2026-10-03",
                                                                         "opp":  "",
                                                                         "label":  "10-03 · 季前赛/友谊赛",
                                                                         "matchKey":  "",
@@ -2001,6 +2022,22 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "durationSec":  "151",
                                                                                            "site":  "bili",
                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/e9cee9dc83bfe9faec28653ebea4ec9879389a6b.jpg"
+                                                                                       }
+                                                                                   ]
+                                                                    },
+                                                                    {
+                                                                        "date":  "2026-10-03",
+                                                                        "opp":  "UE Olot",
+                                                                        "label":  "vs UE Olot · 10-03",
+                                                                        "matchKey":  "",
+                                                                        "videos":  [
+                                                                                       {
+                                                                                           "videoId":  "7muT5baINFU",
+                                                                                           "title":  "Noah Garcia vs UE Olot",
+                                                                                           "channel":  "ArsenKveFCB",
+                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                           "published":  "2026-10-03",
+                                                                                           "durationSec":  ""
                                                                                        }
                                                                                    ]
                                                                     },
@@ -2066,6 +2103,22 @@ window.DQD_VIDEOS_CACHE = {
                                                                    },
                                                                    {
                                                                        "date":  "2026-09-27",
+                                                                       "opp":  "Ff Reus",
+                                                                       "label":  "vs Ff Reus · 09-27",
+                                                                       "matchKey":  "",
+                                                                       "videos":  [
+                                                                                      {
+                                                                                          "videoId":  "Ci-nblE4MLY",
+                                                                                          "title":  "Pau Berges vs FF Reus",
+                                                                                          "channel":  "ArsenKveFCB",
+                                                                                          "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                          "published":  "2026-09-27",
+                                                                                          "durationSec":  ""
+                                                                                      }
+                                                                                  ]
+                                                                   },
+                                                                   {
+                                                                       "date":  "2026-09-27",
                                                                        "opp":  "",
                                                                        "label":  "09-27 · 季前赛/友谊赛",
                                                                        "matchKey":  "",
@@ -2079,22 +2132,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "durationSec":  "152",
                                                                                           "site":  "bili",
                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/b456960a5beb637e9c318faa9ac0ed730cd32791.jpg"
-                                                                                      }
-                                                                                  ]
-                                                                   },
-                                                                   {
-                                                                       "date":  "2026-09-27",
-                                                                       "opp":  "Ff Reus",
-                                                                       "label":  "vs Ff Reus · 09-27",
-                                                                       "matchKey":  "",
-                                                                       "videos":  [
-                                                                                      {
-                                                                                          "videoId":  "Ci-nblE4MLY",
-                                                                                          "title":  "Pau Berges vs FF Reus",
-                                                                                          "channel":  "ArsenKveFCB",
-                                                                                          "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                          "published":  "2026-09-27",
-                                                                                          "durationSec":  ""
                                                                                       }
                                                                                   ]
                                                                    }
@@ -2138,22 +2175,6 @@ window.DQD_VIDEOS_CACHE = {
                                                       },
                                                       {
                                                           "date":  "2026-12-05",
-                                                          "opp":  "CD Ebro",
-                                                          "label":  "vs CD Ebro · 12-05",
-                                                          "matchKey":  "sfb:16741918",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "evwvMNQ0jtg",
-                                                                             "title":  "Aziz vs CD Ebro",
-                                                                             "channel":  "ArsenKveFCB",
-                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                             "published":  "2026-12-05",
-                                                                             "durationSec":  ""
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-05",
                                                           "opp":  "",
                                                           "label":  "12-05 · 个人集锦",
                                                           "matchKey":  "",
@@ -2171,20 +2192,18 @@ window.DQD_VIDEOS_CACHE = {
                                                                      ]
                                                       },
                                                       {
-                                                          "date":  "2026-11-28",
-                                                          "opp":  "",
-                                                          "label":  "11-28 · 集锦",
-                                                          "matchKey":  "",
+                                                          "date":  "2026-12-05",
+                                                          "opp":  "CD Ebro",
+                                                          "label":  "vs CD Ebro · 12-05",
+                                                          "matchKey":  "sfb:16741918",
                                                           "videos":  [
                                                                          {
-                                                                             "videoId":  "BV1cV13zAEDx",
-                                                                             "title":  "阿齐兹内切一条龙+希斯陶单刀破门",
-                                                                             "channel":  "口菐",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-28",
-                                                                             "durationSec":  "51",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/c3095d3553d0adf3aa3d3577d868997337c4dfb6.jpg"
+                                                                             "videoId":  "evwvMNQ0jtg",
+                                                                             "title":  "Aziz vs CD Ebro",
+                                                                             "channel":  "ArsenKveFCB",
+                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                             "published":  "2026-12-05",
+                                                                             "durationSec":  ""
                                                                          }
                                                                      ]
                                                       },
@@ -2203,6 +2222,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "durationSec":  "196",
                                                                              "site":  "bili",
                                                                              "pic":  "https://i1.hdslb.com/bfs/archive/1b7ff858e41c0c7b0fbab7ea825ddd792086f068.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-28",
+                                                          "opp":  "",
+                                                          "label":  "11-28 · 集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1cV13zAEDx",
+                                                                             "title":  "阿齐兹内切一条龙+希斯陶单刀破门",
+                                                                             "channel":  "口菐",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-28",
+                                                                             "durationSec":  "51",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/c3095d3553d0adf3aa3d3577d868997337c4dfb6.jpg"
                                                                          }
                                                                      ]
                                                       },
@@ -2278,6 +2315,40 @@ window.DQD_VIDEOS_CACHE = {
                                                       }
                                                   ],
                                  "sf:b:1506988":  [
+                                                      {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "Calamocha",
+                                                          "label":  "vs Calamocha · 12-20",
+                                                          "matchKey":  "sfb:16845000",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "yXIdJgP2g-Q",
+                                                                             "title":  "Jesse Bisiwu Assist vs Calamocha",
+                                                                             "channel":  "ArsenKveFCB",
+                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  ""
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "",
+                                                          "label":  "12-20 · 个人集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV16BU9zdErm",
+                                                                             "title":  "比西武对阵卡拉莫查个人集锦",
+                                                                             "channel":  "Leo-Sana",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  "230",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/344c023342c31e02da34f49de2327ffa56beae33.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
                                                       {
                                                           "date":  "2026-12-06",
                                                           "opp":  "",
@@ -2494,24 +2565,6 @@ window.DQD_VIDEOS_CACHE = {
                                  "sf:b:1798716":  [
                                                       {
                                                           "date":  "2026-11-15",
-                                                          "opp":  "",
-                                                          "label":  "11-15 · 集锦",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV1Bnss6AEiB",
-                                                                             "title":  "昂斯坦在巴萨竞技的首秀",
-                                                                             "channel":  "Leo-Sana",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-15",
-                                                                             "durationSec":  "209",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/770c4c94aa3dcee3d82b8b58807387942d62b612.jpg"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-11-15",
                                                           "opp":  "赫罗纳b队",
                                                           "label":  "vs 赫罗纳b队 · 11-15",
                                                           "matchKey":  "",
@@ -2525,6 +2578,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "durationSec":  "209",
                                                                              "site":  "bili",
                                                                              "pic":  "https://i2.hdslb.com/bfs/archive/ca608bfc8eef6ab7a4a1abc134dd46c01fba1868.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-15",
+                                                          "opp":  "",
+                                                          "label":  "11-15 · 集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1Bnss6AEiB",
+                                                                             "title":  "昂斯坦在巴萨竞技的首秀",
+                                                                             "channel":  "Leo-Sana",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-15",
+                                                                             "durationSec":  "209",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/770c4c94aa3dcee3d82b8b58807387942d62b612.jpg"
                                                                          }
                                                                      ]
                                                       }
@@ -2551,24 +2622,6 @@ window.DQD_VIDEOS_CACHE = {
                                                       {
                                                           "date":  "2026-11-22",
                                                           "opp":  "",
-                                                          "label":  "11-22 · 季前赛/友谊赛",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV1SXyVzJEPR",
-                                                                             "title":  "巴萨 B 队中卫 坎波斯 本场集锦",
-                                                                             "channel":  "13站一直吞我評論",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-22",
-                                                                             "durationSec":  "284",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/05ded53712badfa517468f48862b6862381ec954.jpg"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-11-22",
-                                                          "opp":  "",
                                                           "label":  "11-22 · 个人集锦",
                                                           "matchKey":  "",
                                                           "videos":  [
@@ -2581,6 +2634,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "durationSec":  "284",
                                                                              "site":  "bili",
                                                                              "pic":  "https://i2.hdslb.com/bfs/archive/2b0b9b2e7b824364c024adab8e08690851f24d22.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-22",
+                                                          "opp":  "",
+                                                          "label":  "11-22 · 季前赛/友谊赛",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1SXyVzJEPR",
+                                                                             "title":  "巴萨 B 队中卫 坎波斯 本场集锦",
+                                                                             "channel":  "13站一直吞我評論",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-22",
+                                                                             "durationSec":  "284",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/05ded53712badfa517468f48862b6862381ec954.jpg"
                                                                          }
                                                                      ]
                                                       },
@@ -2773,6 +2844,40 @@ window.DQD_VIDEOS_CACHE = {
                                                   ],
                                  "sf:b:1973312":  [
                                                       {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "Calamocha",
+                                                          "label":  "vs Calamocha · 12-20",
+                                                          "matchKey":  "sfb:16845000",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "qHzDbX6DZBQ",
+                                                                             "title":  "Orian Goren vs Calamocha",
+                                                                             "channel":  "ArsenKveFCB",
+                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  ""
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "",
+                                                          "label":  "12-20 · 个人集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1C8U9zwEtN",
+                                                                             "title":  "格伦对阵卡拉莫查个人集锦",
+                                                                             "channel":  "Leo-Sana",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  "182",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/b939054c7ba5d5e1063eb47f0110b5bbfe238929.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
                                                           "date":  "2026-12-14",
                                                           "opp":  "",
                                                           "label":  "12-14 · 个人集锦",
@@ -2880,24 +2985,6 @@ window.DQD_VIDEOS_CACHE = {
                                  "sf:b:2076869":  [
                                                       {
                                                           "date":  "2026-11-15",
-                                                          "opp":  "",
-                                                          "label":  "11-15 · 个人集锦",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV1fEss6YEn5",
-                                                                             "title":  "又是一场个人表现非常好的比赛，加里巴对阵赫罗纳个人集锦",
-                                                                             "channel":  "Leo-Sana",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-15",
-                                                                             "durationSec":  "293",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/1312abe814a31265962d0edee9cae07f6de6d95c.jpg"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-11-15",
                                                           "opp":  "赫罗纳b队",
                                                           "label":  "vs 赫罗纳b队 · 11-15",
                                                           "matchKey":  "sfb:16742262",
@@ -2919,6 +3006,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-15",
                                                                              "durationSec":  ""
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-15",
+                                                          "opp":  "",
+                                                          "label":  "11-15 · 个人集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1fEss6YEn5",
+                                                                             "title":  "又是一场个人表现非常好的比赛，加里巴对阵赫罗纳个人集锦",
+                                                                             "channel":  "Leo-Sana",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-15",
+                                                                             "durationSec":  "293",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/1312abe814a31265962d0edee9cae07f6de6d95c.jpg"
                                                                          }
                                                                      ]
                                                       },
@@ -3317,6 +3422,24 @@ window.DQD_VIDEOS_CACHE = {
                                                   ],
                                  "sf:b:2268815":  [
                                                       {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "卡拉莫查",
+                                                          "label":  "vs 卡拉莫查 · 12-20",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1aoU9zCEwh",
+                                                                             "title":  "冈萨雷斯VS卡拉莫查",
+                                                                             "channel":  "口菐",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  "109",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/bdcd84399de06bc47f16ddc9783588ad3618e1d3.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
                                                           "date":  "2026-12-14",
                                                           "opp":  "",
                                                           "label":  "12-14 · 季前赛/友谊赛",
@@ -3382,24 +3505,6 @@ window.DQD_VIDEOS_CACHE = {
                                                       },
                                                       {
                                                           "date":  "2026-12-06",
-                                                          "opp":  "",
-                                                          "label":  "12-06 · 季前赛/友谊赛",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV12ZCTzZEtH",
-                                                                             "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
-                                                                             "channel":  "13站一直吞我評論",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-12-06",
-                                                                             "durationSec":  "145",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/15262eda87b41b314201e140e667261f9c5e3bb4.jpg"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-06",
                                                           "opp":  "埃布罗",
                                                           "label":  "vs 埃布罗 · 12-06",
                                                           "matchKey":  "",
@@ -3413,6 +3518,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "durationSec":  "145",
                                                                              "site":  "bili",
                                                                              "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-12-06",
+                                                          "opp":  "",
+                                                          "label":  "12-06 · 季前赛/友谊赛",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV12ZCTzZEtH",
+                                                                             "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
+                                                                             "channel":  "13站一直吞我評論",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-12-06",
+                                                                             "durationSec":  "145",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/15262eda87b41b314201e140e667261f9c5e3bb4.jpg"
                                                                          }
                                                                      ]
                                                       },
@@ -3915,6 +4038,32 @@ window.DQD_VIDEOS_CACHE = {
                                                     ],
                                  "sf:u19:2604387":  [
                                                         {
+                                                            "date":  "2026-12-20",
+                                                            "opp":  "Calamocha",
+                                                            "label":  "vs Calamocha · 12-20",
+                                                            "matchKey":  "sfb:16845000",
+                                                            "videos":  [
+                                                                           {
+                                                                               "videoId":  "bVSUiHw_4rY",
+                                                                               "title":  "Alex Gonzalez vs Calamocha",
+                                                                               "channel":  "ArsenKveFCB",
+                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                               "published":  "2026-12-20",
+                                                                               "durationSec":  ""
+                                                                           },
+                                                                           {
+                                                                               "videoId":  "BV1aoU9zCEwh",
+                                                                               "title":  "冈萨雷斯VS卡拉莫查",
+                                                                               "channel":  "口菐",
+                                                                               "channelId":  "",
+                                                                               "published":  "2026-12-20",
+                                                                               "durationSec":  "109",
+                                                                               "site":  "bili",
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/bdcd84399de06bc47f16ddc9783588ad3618e1d3.jpg"
+                                                                           }
+                                                                       ]
+                                                        },
+                                                        {
                                                             "date":  "2026-12-14",
                                                             "opp":  "",
                                                             "label":  "12-14 · 季前赛/友谊赛",
@@ -3996,24 +4145,6 @@ window.DQD_VIDEOS_CACHE = {
                                                         },
                                                         {
                                                             "date":  "2026-12-06",
-                                                            "opp":  "埃布罗",
-                                                            "label":  "vs 埃布罗 · 12-06",
-                                                            "matchKey":  "",
-                                                            "videos":  [
-                                                                           {
-                                                                               "videoId":  "BV15CCTzuEoS",
-                                                                               "title":  "冈萨雷斯VS埃布罗",
-                                                                               "channel":  "口菐",
-                                                                               "channelId":  "",
-                                                                               "published":  "2026-12-06",
-                                                                               "durationSec":  "145",
-                                                                               "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg"
-                                                                           }
-                                                                       ]
-                                                        },
-                                                        {
-                                                            "date":  "2026-12-06",
                                                             "opp":  "",
                                                             "label":  "12-06 · 季前赛/友谊赛",
                                                             "matchKey":  "",
@@ -4031,6 +4162,24 @@ window.DQD_VIDEOS_CACHE = {
                                                                        ]
                                                         },
                                                         {
+                                                            "date":  "2026-12-06",
+                                                            "opp":  "埃布罗",
+                                                            "label":  "vs 埃布罗 · 12-06",
+                                                            "matchKey":  "",
+                                                            "videos":  [
+                                                                           {
+                                                                               "videoId":  "BV15CCTzuEoS",
+                                                                               "title":  "冈萨雷斯VS埃布罗",
+                                                                               "channel":  "口菐",
+                                                                               "channelId":  "",
+                                                                               "published":  "2026-12-06",
+                                                                               "durationSec":  "145",
+                                                                               "site":  "bili",
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg"
+                                                                           }
+                                                                       ]
+                                                        },
+                                                        {
                                                             "date":  "2026-12-05",
                                                             "opp":  "CD Ebro",
                                                             "label":  "vs CD Ebro · 12-05",
@@ -4043,24 +4192,6 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-12-05",
                                                                                "durationSec":  ""
-                                                                           }
-                                                                       ]
-                                                        },
-                                                        {
-                                                            "date":  "2026-11-29",
-                                                            "opp":  "",
-                                                            "label":  "11-29 · 季前赛/友谊赛",
-                                                            "matchKey":  "",
-                                                            "videos":  [
-                                                                           {
-                                                                               "videoId":  "BV1zw15zTEKr",
-                                                                               "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
-                                                                               "channel":  "13站一直吞我評論",
-                                                                               "channelId":  "",
-                                                                               "published":  "2026-11-29",
-                                                                               "durationSec":  "165",
-                                                                               "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/5e968e8708cb50789f2417299bb9284dc45ce934.jpg"
                                                                            }
                                                                        ]
                                                         },
@@ -4083,20 +4214,20 @@ window.DQD_VIDEOS_CACHE = {
                                                                        ]
                                                         },
                                                         {
-                                                            "date":  "2026-11-15",
+                                                            "date":  "2026-11-29",
                                                             "opp":  "",
-                                                            "label":  "11-15 · 季前赛/友谊赛",
+                                                            "label":  "11-29 · 季前赛/友谊赛",
                                                             "matchKey":  "",
                                                             "videos":  [
                                                                            {
-                                                                               "videoId":  "BV1fMsn69EBg",
+                                                                               "videoId":  "BV1zw15zTEKr",
                                                                                "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
                                                                                "channel":  "13站一直吞我評論",
                                                                                "channelId":  "",
-                                                                               "published":  "2026-11-15",
-                                                                               "durationSec":  "260",
+                                                                               "published":  "2026-11-29",
+                                                                               "durationSec":  "165",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/bd5fc58c5a4eaade1f212e5a1e62c064780db8b0.jpg"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/5e968e8708cb50789f2417299bb9284dc45ce934.jpg"
                                                                            }
                                                                        ]
                                                         }
