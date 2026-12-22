@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-21 23:07:39 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-22 10:48:48 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-21 23:07:39",
+    "updated":  "2026-12-22 10:48:48",
     "source":  "sport",
     "count":  50,
     "news":  [
