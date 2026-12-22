@@ -2,12 +2,25 @@
    运行器 → 本机的中间产物，不要在任何 HTML 中引用。 */
 window.DQD_VIDEOS_YT_SHARD = {
     "version":  1,
-    "updated":  "2026-12-22 10:49:57",
+    "updated":  "2026-12-22 21:36:32",
     "probeOk":  true,
     "searched":  [
 
                  ],
     "items":  [
-
+                  {
+                      "at":  "2026-12-22",
+                      "src":  "yt-rss",
+                      "t":  "match",
+                      "k":  "sofascore:17063031",
+                      "v":  {
+                                "videoId":  "oUIQmvbcLWQ",
+                                "title":  "FULL MATCH: Barcelona U19 vs Manchester City U19 | 2026/2027 | English Commentary",
+                                "channel":  "ArsenKveFCB",
+                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                "published":  "2026-12-08",
+                                "durationSec":  ""
+                            }
+                  }
               ]
 };

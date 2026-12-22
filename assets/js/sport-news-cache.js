@@ -1,17 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-22 21:03:11 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-22 21:34:41 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-22 21:03:11",
+    "updated":  "2026-12-22 21:34:41",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137719921", "title":  "¿Qué le pasa al Juvenil A del Barça? Las respuestas a una situación extraña",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/le-pasa-juvenil-barca-respuestas-137719921", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b10d040f-fb4b-42cf-b251-a1ed3d2023ae_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137719894", "title":  "Héctor Asumu, la bestia de La Masia que sigue dando que hablar",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hector-asumu-bestia-masia-sigue-137719894", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0bc40ffd-18eb-4516-b971-afa8eb224870_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
             "id":  "137729380", "title":  "Cita tradicional de Laporta con los deportistas de la cantera del Barça: \"Sois el presente y el futuro del club\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cita-tradicional-laporta-deportistas-cantera-137729380", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8237bc52-3e60-4871-b3a7-f5217a965227_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8237bc52-3e60-4871-b3a7-f5217a965227_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137719314", "title":  "Ayoub Hilali, el cohete mágico que lidera el último 11 ideal de La Masia del 2026",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ayoub-hilali-cohete-magico-lidera-137719314", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/999fc60c-ff3d-4651-bbba-c51bee2b653f_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/999fc60c-ff3d-4651-bbba-c51bee2b653f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137707025", "title":  "El camino del Barça en la Copa del Rey Juvenil 2027: reedición de la última final y posible Clásico en octavos",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/camino-barca-copa-rey-juvenil-137707025", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136825963", "title":  "Dónde ver el Sabah - FC Barcelona de la Youth League por TV y en directo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ver-sabah-fc-barcelona-youth-136825963", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4dc53a0c-3284-42c8-ab1c-210832c00cc8_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136804486", "title":  "Pedro, Gistau y Joni, las armas del Barça en el estreno de Albert Peris en Youth League",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-horario-ver-136804486", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/3638dbb6-3a91-43ac-9e52-13449924c753_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136597934", "title":  "Marc Pedraza, exjugador de La Masia: \"Messi era una locura, y Take Kubo es lo más parecido a él que he visto\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/marc-pedraza-exjugador-masia-messi-136597934", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/8d00ee4a-55e9-4414-ad2f-15498837ad32_16-9-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4dc53a0c-3284-42c8-ab1c-210832c00cc8_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

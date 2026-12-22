@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-22 21:03:03 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-22 21:34:39 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-22 21:03:03",
+    "updated":  "2026-12-22 21:34:39",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4627338", "title":  "Leading the league at the winter break bodes well",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4626947", "title":  "2026: Raphinha's year",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626947/2026-raphinhas-year", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/21/a6ca2bdd-921f-4c5e-9874-931cfde6ffdc/_MGA8983.jpg" },
@@ -283,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623603/barca-equal-longest-winning-streak-under-flick", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/dd934aaf-6985-49ac-8c19-90defa835d95/_MGA3537.jpg" },
             {
-                "id":  "4624465", "title":  "Orian Goren makes FC Barcelona debut",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624465/orian-goren-makes-fc-barcelona-debut", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/e57876ec-109d-4dcb-9e33-677db3f6c59d/_MGA7797.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4624465", "title":  "Orian Goren makes FC Barcelona debut",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624465/orian-goren-makes-fc-barcelona-debut", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/e57876ec-109d-4dcb-9e33-677db3f6c59d/_MGA7797.jpg" },
             {
                 "id":  "4624041", "title":  "The squad for Zaragoza",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624041/the-squad-for-zaragoza", "time":  "",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4620062", "title":  "PREVIEW | Barça v Man City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620062/preview-fc-barcelona-v-manchester-city", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/b6044509-9723-4d88-9abc-89848ab6bae3/photo_5816869651919607145_w.jpg" },
-            {
-                "id":  "4620188", "title":  "Enzo Maresca: 'It will be a nice game'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620188/enzo-maresca-it-will-be-a-nice-game", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/b6044509-9723-4d88-9abc-89848ab6bae3/photo_5816869651919607145_w.jpg" }
         ]
     }
 };
