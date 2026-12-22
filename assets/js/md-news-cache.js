@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-22 10:48:49 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-22 21:03:13 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-22 10:48:49",
+    "updated":  "2026-12-22 21:03:13",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265814/barca-blindara-tres-joyas-mundial-sub-17.html", "title":  "El Barça ya se ha movido para blindar a otras tres de sus joyas del Mundial Sub-17",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265814/barca-blindara-tres-joyas-mundial-sub-17.html", "time":  "2026-12-22 16:00",
+            "tag":  "Talentos emergentes", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/12/16/6b231363eb5fe.r_d.1476-1366-4000.jpeg" },
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265774/patri-barca-club-mi-vida.html", "title":  "Patri: \"El Barça es el club de mi vida\"",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261222/1004265774/patri-barca-club-mi-vida.html", "time":  "2026-12-22 14:00",
+            "tag":  "Año de Éxitos", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/12/21/6b298a62e08d8.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265061/notable-exigencia.html", "title":  "Notable y más exigencia",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261220/1004265061/notable-exigencia.html", "time":  "2026-12-20 14:00",
@@ -195,14 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261120/1004253543/xavi-espart-abuelo-orgulloso-cadete-acepto-lateral.html", "title":  "Xavi Espart y el abuelo orgulloso de aquel cadete que aceptó ser lateral",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261120/1004253543/xavi-espart-abuelo-orgulloso-cadete-acepto-lateral.html", "time":  "2026-11-21 05:10",
-            "tag":  "Generación dorada", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b005a629b9c1.r_d.1517-1097-4000.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/futbol-catala/20261119/1004252543/dejar-masia-duro-barca-me-real-madrid.html", "title":  "\"Dejar La Masia fue muy duro. Soy del Barça y me fui al Real Madrid\"",
-            "url":  "https://www.mundodeportivo.com/futbol/futbol-catala/20261119/1004252543/dejar-masia-duro-barca-me-real-madrid.html", "time":  "2026-11-19 14:00",
-            "tag":  "Futbolista destacado", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/19/6afeb8c066682.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/futbol-catala/20261118/1004252554/jaume-jardi-quiero-dejar-huella-real-zaragoza.html", "title":  "Jaume Jardí: \"Quiero dejar huella en el Real Zaragoza\"",
-            "url":  "https://www.mundodeportivo.com/futbol/futbol-catala/20261118/1004252554/jaume-jardi-quiero-dejar-huella-real-zaragoza.html", "time":  "2026-11-18 19:33",
-            "tag":  "Fútbol español", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/18/6afd8bf21c0f1.r_d.661-455-9070.jpeg" }
+            "tag":  "Generación dorada", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/20/6b005a629b9c1.r_d.1517-1097-4000.jpeg" }
     ]
 };

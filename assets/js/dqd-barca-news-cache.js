@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-22 10:47:20 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-22 21:01:11 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-22 10:47:20",
+    "updated":  "2026-12-22 21:01:11",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6776074", "title":  "世体：巴萨拟续约佩斯克尔、马扬斯和伊乌-马丁内斯三名小将",
+            "url":  "https://www.dongqiudi.com/articles/6776074.html", "time":  "2026-12-22 16:10",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5E/9D/280x210/crop/-/rBUBsmsqMFWAcKERAABRVjSXkkQ887.jpg" },
         {
             "id":  "6774459", "title":  "每体：什琴斯尼或迎巴萨告别季，伊克尔-罗德里格斯有望接班",
             "url":  "https://www.dongqiudi.com/articles/6774459.html", "time":  "2026-12-22 00:16",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6681160", "title":  "伤病猛如虎！巴萨竞技球员恰托维奇在客场对阵西班牙...",
             "url":  "https://www.dongqiudi.com/articles/6681160.html", "time":  "2026-11-22 11:26",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/22/ba77a9058bb07a582c675a1bf6ac6ac8JDnojA_smart.mp4?vframe/jpg/offset/1/w/300/h/400" },
-        {
-            "id":  "6680358", "title":  "巴萨竞技主帅：埃布里马才16岁，我们对他的培养非常从容",
-            "url":  "https://www.dongqiudi.com/articles/6680358.html", "time":  "2026-11-22 07:52",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/07/08/280x210/crop/-/rBXRn2sBzqKAUc-kAAFYy1fkCMA513.jpg" }
+            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/22/ba77a9058bb07a582c675a1bf6ac6ac8JDnojA_smart.mp4?vframe/jpg/offset/1/w/300/h/400" }
     ]
 };

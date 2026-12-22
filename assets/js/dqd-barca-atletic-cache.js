@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-22 10:46 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-22 21:00 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-22 10:46:53",
+    "updated":  "2026-12-22 21:00:42",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1359,13 +1359,13 @@ window.DQD_BARCA_ATLETIC = {
                                  "height":  "178",
                                  "birth":  "2007-09-24"
                              },
-                "51210430":  {
+                "50935584":  {
                                  "nation":  "西班牙",
                                  "contract":  "2028-06-30",
                                  "foot":  "右脚",
                                  "weight":  "",
-                                 "height":  "179",
-                                 "birth":  "2007-02-02"
+                                 "height":  "178",
+                                 "birth":  "2007-07-21"
                              },
                 "50991083":  {
                                  "nation":  "西班牙",
@@ -1391,13 +1391,13 @@ window.DQD_BARCA_ATLETIC = {
                                  "height":  "189",
                                  "birth":  "1988-07-16"
                              },
-                "51096555":  {
-                                 "nation":  "加纳",
-                                 "contract":  "2027-06-30",
-                                 "foot":  "左脚",
-                                 "weight":  "",
-                                 "height":  "187",
-                                 "birth":  "2007-01-09"
+                "50002741":  {
+                                 "nation":  "巴西",
+                                 "contract":  "",
+                                 "foot":  "右脚",
+                                 "weight":  "76",
+                                 "height":  "179",
+                                 "birth":  "1976-06-20"
                              },
                 "50817432":  {
                                  "nation":  "乌拉圭",
@@ -1414,6 +1414,14 @@ window.DQD_BARCA_ATLETIC = {
                                  "weight":  "",
                                  "height":  "185",
                                  "birth":  "2008-01-05"
+                             },
+                "51096555":  {
+                                 "nation":  "加纳",
+                                 "contract":  "2027-06-30",
+                                 "foot":  "左脚",
+                                 "weight":  "",
+                                 "height":  "187",
+                                 "birth":  "2007-01-09"
                              },
                 "51003962":  {
                                  "nation":  "西班牙",
@@ -1502,6 +1510,14 @@ window.DQD_BARCA_ATLETIC = {
                                  "weight":  "69",
                                  "height":  "185",
                                  "birth":  "2008-01-22"
+                             },
+                "51210430":  {
+                                 "nation":  "西班牙",
+                                 "contract":  "2028-06-30",
+                                 "foot":  "右脚",
+                                 "weight":  "",
+                                 "height":  "179",
+                                 "birth":  "2007-02-02"
                              },
                 "50874600":  {
                                  "nation":  "西班牙",
@@ -1614,14 +1630,6 @@ window.DQD_BARCA_ATLETIC = {
                                  "weight":  "",
                                  "height":  "183",
                                  "birth":  "2009-01-26"
-                             },
-                "50002741":  {
-                                 "nation":  "巴西",
-                                 "contract":  "",
-                                 "foot":  "右脚",
-                                 "weight":  "76",
-                                 "height":  "179",
-                                 "birth":  "1976-06-20"
                              },
                 "51199202":  {
                                  "nation":  "西班牙",
@@ -1894,7 +1902,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "5万"
+                                                                                        "身价(欧)":  "20万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -1927,7 +1935,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "5万"
+                                                                                        "身价(欧)":  "50万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -1993,7 +2001,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "5万"
+                                                                                        "身价(欧)":  "50万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2137,7 +2145,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "50万"
+                                                                                        "身价(欧)":  "100万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2203,7 +2211,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "400万"
+                                                                                        "身价(欧)":  "300万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2302,7 +2310,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "500万"
+                                                                                        "身价(欧)":  "2000万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2400,7 +2408,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "-"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "200万"
+                                                                                        "身价(欧)":  "100万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2479,7 +2487,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "5万"
+                                                                                        "身价(欧)":  "20万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2545,7 +2553,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "50万"
+                                                                                        "身价(欧)":  "200万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2808,7 +2816,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "-"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "65万"
+                                                                                        "身价(欧)":  "50万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2854,7 +2862,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "解围":  "23"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "10万"
+                                                                                        "身价(欧)":  "30万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
