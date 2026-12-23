@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-23 09:39 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-23 21:00 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-23 09:39:17",
+    "updated":  "2026-12-23 21:00:58",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -945,7 +945,7 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "id":  "16742407",
                         "comp":  "西协乙",
                         "round":  "18",
-                        "start":  "1800201600",
+                        "start":  "1800203400",
                         "home":  "SD Logroñés",
                         "away":  "Barcelona Atlètic",
                         "homeId":  "77267",
@@ -990,7 +990,7 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "id":  "16742683",
                         "comp":  "西协乙",
                         "round":  "21",
-                        "start":  "1801929600",
+                        "start":  "1802016000",
                         "home":  "Barcelona Atlètic",
                         "away":  "Unión Deportiva Barbastro",
                         "homeId":  "24343",

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-23 09:40:45 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-23 21:02:40 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-23 09:40:45",
+    "updated":  "2026-12-23 21:02:40",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266327/oficial-marc-bernal-renueva-2031.html", "title":  "Oficial: Marc Bernal renueva hasta 2031",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266327/oficial-marc-bernal-renueva-2031.html", "time":  "2026-12-23 19:48",
+            "tag":  "Acuerdo renovado", "img":  "https://imagenes2.mundodeportivo.com/files/image_1920_1080/files/fp/uploads/2026/12/12/6b1db91800855.r_d.2129-1071-7284.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266019/deseos-laporta-2027-esto-siga-liga-champions.html", "title":  "Los deseos de Laporta para 2027: \"Que esto siga con otra Liga y la Champions\"",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266019/deseos-laporta-2027-esto-siga-liga-champions.html", "time":  "2026-12-23 07:30",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004254914/dos-canteranos-barca-pasaron-sabah.html", "title":  "Los dos trotamundos con pasado en el Barça que jugaron en el Sabah: uno fue viral",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004254914/dos-canteranos-barca-pasaron-sabah.html", "time":  "2026-11-24 21:16",
-            "tag":  "Pasado azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b058d6e6ef63.r_d.226-194-19324.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261121/1004253457/fricando-espart.html", "title":  "Fricandó Espart",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261121/1004253457/fricando-espart.html", "time":  "2026-11-21 14:00",
-            "tag":  "Futuro del Barça", "img":  "" }
+            "tag":  "Pasado azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b058d6e6ef63.r_d.226-194-19324.jpeg" }
     ]
 };

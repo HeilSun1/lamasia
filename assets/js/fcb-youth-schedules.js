@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-23 09:40；数据源：FC Barcelona 官网赛事接口 */
+/* 自动生成，请勿手动编辑 —— 由 scripts/update_fcb_youth_schedules.ps1 更新于 2026-12-23 21:02；数据源：FC Barcelona 官网赛事接口 */
 window.LAMASIA_SCHEDULES = {
-    "updated":  "2026-12-23 09:40:38",
+    "updated":  "2026-12-23 21:02:26",
     "source":  "fcbarcelona",
     "teams":  {
                   "juvenil-a":  {
@@ -333,7 +333,7 @@ window.LAMASIA_SCHEDULES = {
                                           "round":  "16",
                                           "start":  "1799578800",
                                           "date":  "2027-01-10",
-                                          "tbd":  true,
+                                          "tbd":  false,
                                           "home":  "Huesca",
                                           "away":  "FC Barcelona",
                                           "homeId":  "9862",
@@ -1437,7 +1437,7 @@ window.LAMASIA_SCHEDULES = {
                                          "comp":  "加泰优选联赛 Cadete G1",
                                          "compEn":  "Preferente Catalana Cadete G.1",
                                          "round":  "14",
-                                         "start":  "1799577000",
+                                         "start":  "1799571000",
                                          "date":  "2027-01-10",
                                          "tbd":  false,
                                          "home":  "Fundació Cornellá A",

@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-23 09:40:40 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-23 21:02:31 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-23 09:40:40",
+    "updated":  "2026-12-23 21:02:31",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4627647", "title":  "Agreement to extend Marc Bernal's contract",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/6adc4d00-0a5b-4104-ab04-1adb989b7605/photo_5863970217497664105_w.jpg" },
+            {
                 "id":  "4627338", "title":  "Leading the league at the winter break bodes well",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well", "time":  "",
                 "tag":  "", "img":  "" },
@@ -283,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624414/real-zaragoza-0-3-fc-barcelona-into-the-last-16", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/ad6e232f-2b14-4f19-b46f-e702a4006d89/_MGA7745.jpg" },
             {
-                "id":  "4623603", "title":  "Equal longest winning streak under Flick",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623603/barca-equal-longest-winning-streak-under-flick", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/dd934aaf-6985-49ac-8c19-90defa835d95/_MGA3537.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4623603", "title":  "Equal longest winning streak under Flick",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623603/barca-equal-longest-winning-streak-under-flick", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/14/dd934aaf-6985-49ac-8c19-90defa835d95/_MGA3537.jpg" },
             {
                 "id":  "4624465", "title":  "Orian Goren makes FC Barcelona debut",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624465/orian-goren-makes-fc-barcelona-debut", "time":  "",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4620134", "title":  "Squad to face Man City",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620134/squad-to-face-manchester-city", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/0fc15825-b033-44be-8431-c8dbead19dce/_MGA3998_1.jpg" },
-            {
-                "id":  "4620062", "title":  "PREVIEW | Barça v Man City",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620062/preview-fc-barcelona-v-manchester-city", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/07/b6044509-9723-4d88-9abc-89848ab6bae3/photo_5816869651919607145_w.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/0fc15825-b033-44be-8431-c8dbead19dce/_MGA3998_1.jpg" }
         ]
     }
 };

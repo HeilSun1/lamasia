@@ -1,9 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-23 09:39:18 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-23 21:00:58 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-23 09:39:18",
+    "updated":  "2026-12-23 21:00:58",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6779116", "title":  "每体：巴萨竞技后卫凯塞多已完全康复，球队考虑行使买断权",
+            "url":  "https://www.dongqiudi.com/articles/6779116.html", "time":  "2026-12-23 20:44",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F2/57/280x210/crop/-/rBUC6GsrwiGAFC_LAAH86l98Vec892.jpg" },
+        {
+            "id":  "6779030", "title":  "每体：弗里克计划让16岁小将埃布里马-通卡拉随一线队训练",
+            "url":  "https://www.dongqiudi.com/articles/6779030.html", "time":  "2026-12-23 20:08",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F2/53/280x210/crop/-/rBUC6GsruHeAEJFwAAMt1FtKEwE880.jpg" },
+        {
+            "id":  "6778345", "title":  "世体：肖恩-克鲁伊维特旧伤复发，预计再缺阵两个月",
+            "url":  "https://www.dongqiudi.com/articles/6778345.html", "time":  "2026-12-23 13:38",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F2/36/280x210/crop/-/rBUC6GsrXh6AWb69AAGtsOjNpmA857.jpg" },
         {
             "id":  "6776074", "title":  "世体：巴萨拟续约佩斯克尔、马扬斯和伊乌-马丁内斯三名小将",
             "url":  "https://www.dongqiudi.com/articles/6776074.html", "time":  "2026-12-22 16:10",
@@ -191,18 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6687097", "title":  "巴萨欧冠大名单：拉菲尼亚领衔，亚马尔、罗德里等人缺阵",
             "url":  "https://www.dongqiudi.com/articles/6687097.html", "time":  "2026-11-23 20:01",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0A/D1/280x210/crop/-/rBXRDGsEKliAPdlRAATe77YUn2o064.jpg" },
-        {
-            "id":  "6686290", "title":  "布斯克茨：最让我共鸣的教练榜样是恩里克；很喜欢科莫",
-            "url":  "https://www.dongqiudi.com/articles/6686290.html", "time":  "2026-11-23 15:16",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/BD/38/280x210/crop/-/rBXRDGrTxvWAIo0IAADi55PQ-Oo009.jpg" },
-        {
-            "id":  "6682155", "title":  "每体：巴萨小将哈姆扎因轻微不适，缺席周末的两场比赛",
-            "url":  "https://www.dongqiudi.com/articles/6682155.html", "time":  "2026-11-22 17:15",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/08/90/280x210/crop/-/rBXRDGsCsquAV8isAACmqw9_JHw098.jpg" },
-        {
-            "id":  "6681160", "title":  "伤病猛如虎！巴萨竞技球员恰托维奇在客场对阵西班牙...",
-            "url":  "https://www.dongqiudi.com/articles/6681160.html", "time":  "2026-11-22 11:26",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/22/ba77a9058bb07a582c675a1bf6ac6ac8JDnojA_smart.mp4?vframe/jpg/offset/1/w/300/h/400" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0A/D1/280x210/crop/-/rBXRDGsEKliAPdlRAATe77YUn2o064.jpg" }
     ]
 };
