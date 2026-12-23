@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-23 21:00:58 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-23 21:24:10 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-23 21:00:58",
+    "updated":  "2026-12-23 21:24:10",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6780203", "title":  "每体：续约小将诺莫科是巴萨冬窗的优先工作之一",
+            "url":  "https://www.dongqiudi.com/articles/6780203.html", "time":  "2026-12-24 05:01",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/49/AC/280x210/crop/-/rBXRDGssNnaAXyRBAAE_7jkNw28736.jpg" },
+        {
+            "id":  "6779777", "title":  "记者：摩洛哥小将希达维只想加盟巴萨，准备拒绝其他球队报价",
+            "url":  "https://www.dongqiudi.com/articles/6779777.html", "time":  "2026-12-24 01:58",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/49/53/280x210/crop/-/rBXRDGssC6aAW-6oAAESEQcJJB4254.jpg" },
         {
             "id":  "6779116", "title":  "每体：巴萨竞技后卫凯塞多已完全康复，球队考虑行使买断权",
             "url":  "https://www.dongqiudi.com/articles/6779116.html", "time":  "2026-12-23 20:44",
@@ -195,14 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6688478", "title":  "巴萨官方：B队前锋恰托维奇左腓骨骨折，周二将接受手术",
             "url":  "https://www.dongqiudi.com/articles/6688478.html", "time":  "2026-11-24 03:19",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0B/45/280x210/crop/-/rBXRn2sEjNKAV5_pAAJApR1BUto996.jpg" },
-        {
-            "id":  "6687584", "title":  "每体：比西武入选欧冠名单是重要一步，但能否出场仍有待观察",
-            "url":  "https://www.dongqiudi.com/articles/6687584.html", "time":  "2026-11-23 22:29",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/93/08/280x210/crop/-/rBXRDGq9ZgOAfItBAAFREAIJXrU760.jpg" },
-        {
-            "id":  "6687097", "title":  "巴萨欧冠大名单：拉菲尼亚领衔，亚马尔、罗德里等人缺阵",
-            "url":  "https://www.dongqiudi.com/articles/6687097.html", "time":  "2026-11-23 20:01",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0A/D1/280x210/crop/-/rBXRDGsEKliAPdlRAATe77YUn2o064.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0B/45/280x210/crop/-/rBXRn2sEjNKAV5_pAAJApR1BUto996.jpg" }
     ]
 };
