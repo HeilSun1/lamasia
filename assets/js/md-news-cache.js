@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-24 10:29:14 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-24 21:02:49 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-24 10:29:14",
+    "updated":  "2026-12-24 21:02:49",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266292/xavi-espart-navidad-familia-barca-cuna.html", "title":  "Xavi Espart: la Navidad, la familia y el Barça desde antes de la cuna",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266292/xavi-espart-navidad-familia-barca-cuna.html", "time":  "2026-12-24 14:00",
+            "tag":  "Promesa del Barça", "img":  "https://imagenes2.mundodeportivo.com/files/article_main_microformat/uploads/2026/12/23/6b2bbaf0cba09.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266327/oficial-marc-bernal-renueva-2031.html", "title":  "Oficial: Marc Bernal renueva hasta 2031",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261223/1004266327/oficial-marc-bernal-renueva-2031.html", "time":  "2026-12-23 19:48",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004255028/albert-peris-nuevo-entrenador-juvenil-ojos-microscopicos.html", "title":  "Albert Peris, el nuevo entrenador del Juvenil A que tiene \"ojos microscópicos\"",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004255028/albert-peris-nuevo-entrenador-juvenil-ojos-microscopicos.html", "time":  "2026-11-25 03:01",
-            "tag":  "Nuevo entrenador", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/24/6b05cac816da8.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004254914/dos-canteranos-barca-pasaron-sabah.html", "title":  "Los dos trotamundos con pasado en el Barça que jugaron en el Sabah: uno fue viral",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004254914/dos-canteranos-barca-pasaron-sabah.html", "time":  "2026-11-24 21:16",
-            "tag":  "Pasado azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b058d6e6ef63.r_d.226-194-19324.jpeg" }
+            "tag":  "Nuevo entrenador", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/24/6b05cac816da8.jpeg" }
     ]
 };

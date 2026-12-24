@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-24 10:27 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-24 21:00 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-24 10:27:21",
+    "updated":  "2026-12-24 21:00:37",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -2067,7 +2067,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "-"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "2.5万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2178,7 +2178,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "5万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2277,7 +2277,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "2.5万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2376,7 +2376,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "-"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "10万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2619,7 +2619,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "5万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2652,7 +2652,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "0"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "2.5万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,
@@ -2784,7 +2784,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                                         "助攻":  "-"
                                                                                     },
                                                                                     {
-                                                                                        "身价(欧)":  "-"
+                                                                                        "身价(欧)":  "300万"
                                                                                     }
                                                                                 ],
                                                                   "transfer_data":  null,

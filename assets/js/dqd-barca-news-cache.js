@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-24 10:27:46 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-24 21:01:05 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-24 10:27:46",
+    "updated":  "2026-12-24 21:01:05",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6781089", "title":  "罗马诺：埃弗顿4500万欧报价苏亚雷斯遭拒，曼联仍在追马特塔",
+            "url":  "https://www.dongqiudi.com/articles/6781089.html", "time":  "2026-12-24 17:39",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/5F/6F/280x210/crop/-/rBUBsmss2-SAHliVAAC8mQbmutA883.jpg" },
         {
             "id":  "6780203", "title":  "每体：续约小将诺莫科是巴萨冬窗的优先工作之一",
             "url":  "https://www.dongqiudi.com/articles/6780203.html", "time":  "2026-12-24 05:01",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6690308", "title":  "马斯切拉诺：在巴萨改踢中卫是最好的决定，否则我待不了多久",
             "url":  "https://www.dongqiudi.com/articles/6690308.html", "time":  "2026-11-24 15:13",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0B/88/280x210/crop/-/rBXRDGsEqbmAJQm7AAEFA_PTDIk551.jpg" },
-        {
-            "id":  "6688478", "title":  "巴萨官方：B队前锋恰托维奇左腓骨骨折，周二将接受手术",
-            "url":  "https://www.dongqiudi.com/articles/6688478.html", "time":  "2026-11-24 03:19",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0B/45/280x210/crop/-/rBXRn2sEjNKAV5_pAAJApR1BUto996.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0B/88/280x210/crop/-/rBXRDGsEqbmAJQm7AAEFA_PTDIk551.jpg" }
     ]
 };

@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-24 10:27 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-24 21:01 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-24 10:27:45",
+    "updated":  "2026-12-24 21:01:04",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -400,21 +400,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "injury":  null
                     },
                     {
-                        "name":  "Patricio Pacifico",
-                        "id":  "1482410",
-                        "pos":  "D",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "Uruguay",
-                        "photo":  "https://img.sofascore.com/api/v1/player/1482410/image",
-                        "age":  "20岁",
-                        "birthday":  "2006-04-08",
-                        "foot":  "左脚",
-                        "height":  "187",
-                        "value":  "68万",
-                        "injury":  null
-                    },
-                    {
                         "name":  "Josue Caicedo",
                         "id":  "2219071",
                         "pos":  "D",
@@ -427,6 +412,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "左脚",
                         "height":  "176",
                         "value":  "28万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Patricio Pacifico",
+                        "id":  "1482410",
+                        "pos":  "D",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Uruguay",
+                        "photo":  "https://img.sofascore.com/api/v1/player/1482410/image",
+                        "age":  "20岁",
+                        "birthday":  "2006-04-08",
+                        "foot":  "左脚",
+                        "height":  "187",
+                        "value":  "68万",
                         "injury":  null
                     },
                     {

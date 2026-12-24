@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-24 10:29:11 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-24 21:02:36 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-24 10:29:11",
+    "updated":  "2026-12-24 21:02:36",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,9 +195,21 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4627723", "title":  "Football the Patri and Rodri way",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/acd69fa4-9294-4d78-ad12-495b91021035/rodri-patri1.jpg" },
+            {
+                "id":  "4627767", "title":  "Lamine Yamal: An unforgettable 2026",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627767/lamine-yamal-an-unforgettable-2026", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/02d9ff3a-1fd3-4ec0-9f78-5206b3ff24bb/_MGA8585_1.jpg" },
+            {
                 "id":  "4627647", "title":  "Agreement to extend Marc Bernal's contract",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627647/agreement-to-extend-marc-bernals-contract", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/6adc4d00-0a5b-4104-ab04-1adb989b7605/photo_5863970217497664105_w.jpg" },
+            {
+                "id":  "4627471", "title":  "Even better year for Fermín",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627471/even-better-year-for-fermin", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/22/ea9bd81c-6bc9-4f63-b584-1818cdf58ab9/_MGA8871.jpg" },
             {
                 "id":  "4627338", "title":  "Leading the league at the winter break bodes well",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627338/leading-the-league-at-the-winter-break-bodes-well", "time":  "",
@@ -275,6 +287,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624736/another-la-masia-graduate-debuts-under-flick", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/fd05aaef-7293-4ddd-9b6d-2be3ecc61397/_MGA7864.jpg" },
             {
+                "id":  "4561492", "title":  "10 things about Rodri",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
+            {
+                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4624690", "title":  "João Cancelo and his three assist record",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624690/joao-cancelo-and-his-three-assist-record", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/82f1e737-3649-4236-856d-46d1b9243318/_MGA7736.jpg" },
@@ -286,14 +306,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4624414", "title":  "Zaragoza 0-3 Barça: Into the last 16",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624414/real-zaragoza-0-3-fc-barcelona-into-the-last-16", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/ad6e232f-2b14-4f19-b46f-e702a4006d89/_MGA7745.jpg" },
-            {
-                "id":  "4561492", "title":  "10 things about Rodri",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
-            {
-                "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
-                "tag":  "", "img":  "" },
             {
                 "id":  "4623603", "title":  "Equal longest winning streak under Flick",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623603/barca-equal-longest-winning-streak-under-flick", "time":  "",
@@ -381,19 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4620786", "title":  "Hansi Flick: 'I am proud of the team'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620786/hansi-flick-i-am-proud-of-the-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/4ab7b0a6-9e98-4a07-9627-7e381bac7662/_MGA5191.jpg" },
-            {
-                "id":  "4620783", "title":  "Barça top current Champions League table",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620783/barca-top-current-champions-league-table", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5abb54fb-dad0-480f-9258-17dab23bdab1/_MGA8950.jpg" },
-            {
-                "id":  "4620669", "title":  "Barça 2-1 Manchester City: Table-toppers",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620669/fc-barcelona-2-1-manchester-city-table-toppers", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/3d675b58-2a0e-4754-96fe-0ff9df772760/_MGA8961.jpg" },
-            {
-                "id":  "4620134", "title":  "Squad to face Man City",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620134/squad-to-face-manchester-city", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/0fc15825-b033-44be-8431-c8dbead19dce/_MGA3998_1.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/4ab7b0a6-9e98-4a07-9627-7e381bac7662/_MGA5191.jpg" }
         ]
     }
 };
