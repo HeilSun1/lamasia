@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-24 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-24 21:21 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-24 21:00:37",
+    "updated":  "2026-12-24 21:21:14",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1657,7 +1657,17 @@ window.DQD_BARCA_ATLETIC = {
                              }
             },
     "injuries_list":  [
-
+                          {
+                              "person_id":  "50924320",
+                              "name":  "肖恩-克鲁伊维特",
+                              "en":  "Shane Kluivert",
+                              "photo":  "assets/img/players/dqd/50924320.jpg",
+                              "injury":  "腘绳肌损伤",
+                              "date_from":  "2026.10.25",
+                              "date_until":  "2026.12.24",
+                              "days":  "62",
+                              "games_missed":  "9"
+                          }
                       ],
     "roster":  {
                    "code":  0,
@@ -1718,7 +1728,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "person_logo_url":  "https://sd.qunliao.info/fastdfs7/M00/AF/55/rBUC6GbZH1GAIN19AAAZCDptxJg411.jpg"
                                                               },
                                                               {
-                                                                  "age":  "32岁",
+                                                                  "age":  "33岁",
                                                                   "captain_logo":  "",
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
                                                                   "nationality_name":  "西班牙",
@@ -3035,13 +3045,13 @@ window.DQD_BARCA_ATLETIC = {
                                ]
                },
     "injuries_map":  {
-                         "50991083":  {
-                                          "date_until":  "2026.12.21",
-                                          "date_from":  "2026.12.19",
-                                          "injury":  "腹股沟损伤",
-                                          "days":  "4",
-                                          "status":  "ok",
-                                          "games_missed":  ""
+                         "50924320":  {
+                                          "date_until":  "2026.12.24",
+                                          "date_from":  "2026.10.25",
+                                          "injury":  "腘绳肌损伤",
+                                          "days":  "62",
+                                          "status":  "out",
+                                          "games_missed":  "9"
                                       },
                          "51009730":  {
                                           "date_until":  "2026.04.19",
@@ -3104,6 +3114,14 @@ window.DQD_BARCA_ATLETIC = {
                                           "date_from":  "2025.09.02",
                                           "injury":  "肩部受伤",
                                           "days":  "182",
+                                          "status":  "ok",
+                                          "games_missed":  ""
+                                      },
+                         "50991083":  {
+                                          "date_until":  "2026.12.21",
+                                          "date_from":  "2026.12.19",
+                                          "injury":  "腹股沟损伤",
+                                          "days":  "4",
                                           "status":  "ok",
                                           "games_missed":  ""
                                       },
