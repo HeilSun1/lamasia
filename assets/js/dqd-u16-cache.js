@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-24 21:02 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-25 21:02 数据源：Sofascore */
 window.DQD_U16_CACHE = {
-    "updated":  "2026-12-24 21:02:19",
+    "updated":  "2026-12-25 21:02:13",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U16",
@@ -159,21 +159,6 @@ window.DQD_U16_CACHE = {
                         "photo":  "https://img.sofascore.com/api/v1/player/2533246/image",
                         "age":  "15岁",
                         "birthday":  "2011-01-01",
-                        "foot":  "",
-                        "height":  "",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
-                        "name":  "Pau Miguel Mateos Ruido",
-                        "id":  "2768916",
-                        "pos":  "F",
-                        "shirt":  "",
-                        "team":  "Barcelona U16",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2768916/image",
-                        "age":  "16岁",
-                        "birthday":  "2010-07-29",
                         "foot":  "",
                         "height":  "",
                         "value":  "",
