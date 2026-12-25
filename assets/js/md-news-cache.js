@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-24 21:21:41 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-25 21:23:37 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-24 21:21:41",
+    "updated":  "2026-12-25 21:23:37",
     "source":  "md",
     "count":  50,
     "news":  [
