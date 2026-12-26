@@ -1,8 +1,12 @@
 {
-    "runId":  "20261225-210002",
-    "runStartedUtc":  "2026-12-25T13:00:02.8669486Z",
-    "lastRunStatus":  "degraded",
-    "exitCode":  2,
+    "schema":  1,
+    "runId":  "20261226-100252",
+    "runStartedUtc":  "2026-12-26T02:02:52.9179780Z",
+    "runFinishedUtc":  "2026-12-26T02:07:05.6202476Z",
+    "lastSuccessUtc":  "2026-12-25T21:25:29.1875963Z",
+    "lastRunSource":  "local",
+    "lastRunStatus":  "ok",
+    "exitCode":  0,
     "consecutiveFailures":  0,
     "blocked":  false,
     "blockedSinceUtc":  null,
@@ -10,19 +14,14 @@
 
                      ],
     "failedScripts":  [
-                          "update_sport_news.ps1"
+
                       ],
     "staleCaches":  [
-                        "assets/js/sport-news-cache.js",
-                        "assets/js/md-news-cache.js"
+
                     ],
     "healed":  [
 
                ],
     "staleHours":  36,
-    "hardStaleHours":  72,
-    "lastSuccessUtc":  "2026-12-25T21:25:29.1875963Z",
-    "lastRunSource":  "runner",
-    "runFinishedUtc":  "2026-12-25T21:25:29.1875963Z",
-    "schema":  1
+    "hardStaleHours":  72
 }
