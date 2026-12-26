@@ -1721,6 +1721,49 @@ foreach ($k in @($outFeed.Keys | Sort-Object)) {
   $gs = @($gs | Sort-Object -Property @{ Expression = { $_["date"] }; Descending = $true } | Select-Object -First $MaxFeedGroupsPerPlayer)
   if ($gs.Count) { $core.feed.players[$k] = @($gs) }
 }
+# ── 首次入库日期 firstSeen ──
+# 红点按「网站第一次收到这条视频」判断（发现往往比发布晚 1-3 天），旧缓存里有的保留原值。
+$fsToday = (Get-Date).ToString('yyyy-MM-dd')
+$fsMap = @{}
+if (Test-Path $OutFile) {
+  try {
+    $prevForFs = Read-CacheJs $OutFile
+    if ($prevForFs) {
+      $fsOld = @()
+      if ($prevForFs.feed -and $prevForFs.feed.players) {
+        foreach ($pp in $prevForFs.feed.players.PSObject.Properties) {
+          foreach ($grp in @($pp.Value)) { $fsOld += @($grp.videos) }
+        }
+      }
+      foreach ($bucket in @($prevForFs.players, $prevForFs.matches)) {
+        if ($bucket) { foreach ($pp in $bucket.PSObject.Properties) { $fsOld += @($pp.Value) } }
+      }
+      foreach ($v in $fsOld) {
+        $vid = [string]$v.videoId
+        if (-not $vid) { continue }
+        if ($null -ne $v.PSObject.Properties['firstSeen']) {
+          $f = [string]$v.firstSeen
+          if ($f) { $fsMap[$vid] = $f }
+        }
+      }
+    }
+  } catch { }
+}
+function Set-VideoFirstSeen($v) {
+  if (-not $v) { return }
+  $vid = [string]$v.videoId
+  if (-not $vid) { return }
+  $f = if ($fsMap.ContainsKey($vid)) { $fsMap[$vid] } else { $fsToday }
+  Add-Member -InputObject $v -NotePropertyName firstSeen -NotePropertyValue $f -Force
+}
+foreach ($pp in @($core.feed.players.Keys)) {
+  foreach ($grp in @($core.feed.players[$pp])) {
+    foreach ($v in @($grp['videos'])) { Set-VideoFirstSeen $v }
+  }
+}
+foreach ($pp in @($core.players.Keys)) { foreach ($v in @($core.players[$pp])) { Set-VideoFirstSeen $v } }
+foreach ($pp in @($core.matches.Keys)) { foreach ($v in @($core.matches[$pp])) { Set-VideoFirstSeen $v } }
+
 $coreJson = $core | ConvertTo-Json -Depth 10
 
 # 与旧缓存的核心数据比较（忽略 updated 时间戳），内容没变就不写，避免每日空 diff

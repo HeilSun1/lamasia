@@ -345,7 +345,7 @@
   }
   function hasNewVideos(p) {
     return p.groups.some(function (g) {
-      return g.videos.some(function (v) { return window.VideosUI && window.VideosUI.vidIsNew(v.published, v.videoId); });
+      return g.videos.some(function (v) { return window.VideosUI && window.VideosUI.vidIsNew(v.published, v.videoId, v.firstSeen); });
     });
   }
   function initialsOf(name) {
@@ -357,7 +357,7 @@
   // 球员行下的比赛分组（沿用原来的折叠样式）
   function groupFoldsHtml(p) {
     return p.groups.map(function (g) {
-      var gNew = g.videos.some(function (v) { return window.VideosUI && window.VideosUI.vidIsNew(v.published, v.videoId); });
+      var gNew = g.videos.some(function (v) { return window.VideosUI && window.VideosUI.vidIsNew(v.published, v.videoId, v.firstSeen); });
       return '<details class="md-vids-fold hl-match"' + (gNew ? ' data-gnew="1"' : "") + ">" +
         "<summary>" + (gNew ? '<span class="vg-dot" aria-label="有新集锦"></span>' : "") + esc(g.label) +
           ' <span class="vid-count">' + g.videos.length + "</span></summary>" +

@@ -86,6 +86,7 @@
         site: (base && base.site) || a.site || "yt",   // "yt" / "bili"
         pic: (base && base.pic) || a.pic || "",   // 手动 pin 可以带封面
         matchKey: (base && base.matchKey) || a.matchKey || "",  // 属于哪场比赛（爬虫标注），空 = 非赛程
+        firstSeen: (base && base.firstSeen) || a.firstSeen || "",  // 网站第一次收到这条视频的日期
         label: (base && base.label) || "",            // 手动 pin 时给的分组名
         date: (base && base.date) || ""               // 手动 pin 时给的 MM-DD
       });
@@ -125,6 +126,7 @@
           durationSec: v.durationSec || "",
           site: v.site || "yt",
           pic: v.pic || "",
+          firstSeen: v.firstSeen || "",
           matchKey: v.matchKey || g.matchKey || ""   // 分组级 matchKey 是爬虫算的，视频级优先
         });
       });
@@ -160,7 +162,7 @@
     return {
       videoId: v.videoId, title: v.title || "", channel: v.channel || "",
       published: v.published || "", durationSec: v.durationSec || "",
-      site: v.site || "yt", pic: v.pic || "", matchKey: v.matchKey || ""
+      site: v.site || "yt", pic: v.pic || "", matchKey: v.matchKey || "", firstSeen: v.firstSeen || ""
     };
   }
 
@@ -244,13 +246,17 @@
   function vSave() {
     try { localStorage.setItem(VIDREAD_KEY, JSON.stringify({ seen: vSeen })); } catch (e) {}
   }
-  function vIsNew(published, videoId) {
+  /* 红点：优先看「网站第一次收到这条视频」的日期（firstSeen，7 天窗口），
+     老数据没有 firstSeen 才退回发布日期（1 天窗口）。发布者上传往往早于我们发现。 */
+  function vIsNew(published, videoId, firstSeen) {
     if (!videoId || vSeen[videoId]) return false;
-    var m = String(published || "").match(/(\d{4})-(\d{2})-(\d{2})/);
+    var src = firstSeen || published;
+    var m = String(src || "").match(/(\d{4})-(\d{2})-(\d{2})/);
     if (!m) return false;
     var d = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
     var diff = Math.round((new Date() - d) / 86400000);
-    return diff >= 0 && diff <= 1;
+    var win = firstSeen ? 7 : 1;
+    return diff >= 0 && diff <= win;
   }
   function vDismiss(videoId) {
     if (!videoId || vSeen[videoId]) return;
@@ -362,7 +368,7 @@
     var thumb = (isBili || isWb) ? (v.pic || "") : YT_THUMB.replace("{id}", id);
     var watch = (isWb ? WEIBO_WATCH : (isBili ? BILI_WATCH : YT_WATCH)).replace("{id}", id);
     var badge = isBili ? '<span class="vid-badge bili">B站</span>' : (isWb ? '<span class="vid-badge wb">微博</span>' : '<span class="vid-badge">YT</span>');
-    var dotHtml = vIsNew(v.published, v.videoId) ? '<span class="vid-dot" aria-label="新更新"></span>' : "";
+    var dotHtml = vIsNew(v.published, v.videoId, v.firstSeen) ? '<span class="vid-dot" aria-label="新更新"></span>' : "";
     var thumbHtml = thumb
       ? '<img src="' + esc(thumb) + '" alt="' + esc(v.title || "") + '" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display=\'none\';this.parentElement.classList.add(\'noimg\')">'
       : '<span class="vid-noimg">▶</span>';
