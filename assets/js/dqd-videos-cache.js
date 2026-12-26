@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_youtube.ps1 更新于 2026-12-26 10:06 数据源：YouTube 搜索/RSS + B站 UP 空间 + 微博 */
+/* 自动生成，请勿手动编辑 —— 由 update_youtube.ps1 更新于 2026-12-26 21:04 数据源：YouTube 搜索/RSS + B站 UP 空间 + 微博 */
 window.DQD_VIDEOS_CACHE = {
-    "updated":  "2026-12-26 10:06:39",
+    "updated":  "2026-12-26 21:04:57",
     "searchedMatches":  [
                             "sfb:16655584",
                             "sfb:16674111",
@@ -59,8 +59,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Furbolvibes",
                                              "channelId":  "",
                                              "published":  "2026-09-04",
-                                             "durationSec":  "225",
-                                         "firstSeen":  "2026-09-12"
+                                             "durationSec":  "225",
+                                             "firstSeen":  "2026-09-12"
                                          },
                                          {
                                              "videoId":  "8A5W7Yx3aY0",
@@ -68,8 +68,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-09-03",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-09-13"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-09-13"
                                          },
                                          {
                                              "videoId":  "0nMu1yMHuNY",
@@ -77,8 +77,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-09-02",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-09-13"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-09-13"
                                          }
                                      ],
                     "sfb:16674111":  [
@@ -88,8 +88,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Blaugrana_Forever22",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "7059",
-                                         "firstSeen":  "2026-12-01"
+                                             "durationSec":  "7059",
+                                             "firstSeen":  "2026-12-01"
                                          },
                                          {
                                              "videoId":  "HJuBcJb9tc0",
@@ -97,8 +97,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Punto Deportivo TV",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "2415",
-                                         "firstSeen":  "2026-12-01"
+                                             "durationSec":  "2415",
+                                             "firstSeen":  "2026-12-01"
                                          }
                                      ],
                     "sfb:16696837":  [
@@ -108,8 +108,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "",
                                              "published":  "2026-08-06",
-                                             "durationSec":  "6412",
-                                         "firstSeen":  "2026-08-20"
+                                             "durationSec":  "6412",
+                                             "firstSeen":  "2026-08-20"
                                          },
                                          {
                                              "videoId":  "zw6c7QSbUtA",
@@ -117,8 +117,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "NewsHoundLive",
                                              "channelId":  "",
                                              "published":  "2026-08-06",
-                                             "durationSec":  "1495",
-                                         "firstSeen":  "2026-08-20"
+                                             "durationSec":  "1495",
+                                             "firstSeen":  "2026-08-20"
                                          },
                                          {
                                              "videoId":  "BV1MzuU65Eec",
@@ -128,8 +128,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "published":  "2026-08-09",
                                              "durationSec":  "138",
                                              "site":  "bili",
-                                             "pic":  "https://i1.hdslb.com/bfs/archive/c6e8867cd291b390946bc7f61991b48035ba7054.jpg",
-                                         "firstSeen":  "2026-08-22"
+                                             "pic":  "https://i1.hdslb.com/bfs/archive/c6e8867cd291b390946bc7f61991b48035ba7054.jpg",
+                                             "firstSeen":  "2026-08-22"
                                          }
                                      ],
                     "sfb:16741813":  [
@@ -139,8 +139,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-10-04",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-10-06"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-10-06"
                                          },
                                          {
                                              "videoId":  "hqRRcOuHKM0",
@@ -148,8 +148,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Barca Nation",
                                              "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                              "published":  "2026-10-04",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-10-06"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-10-06"
                                          }
                                      ],
                     "sfb:16741931":  [
@@ -161,8 +161,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "published":  "2026-09-13",
                                              "durationSec":  "165",
                                              "site":  "bili",
-                                             "pic":  "https://i2.hdslb.com/bfs/archive/686976c7776b652158267647b7093bbfe8068ffb.jpg",
-                                         "firstSeen":  "2026-09-13"
+                                             "pic":  "https://i2.hdslb.com/bfs/archive/686976c7776b652158267647b7093bbfe8068ffb.jpg",
+                                             "firstSeen":  "2026-09-13"
                                          },
                                          {
                                              "videoId":  "yaAacjPYB_o",
@@ -170,8 +170,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-09-13",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-09-14"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-09-14"
                                          }
                                      ],
                     "sfb:16741973":  [
@@ -181,8 +181,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Mauricio Prialé",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "835",
-                                         "firstSeen":  "2026-10-12"
+                                             "durationSec":  "835",
+                                             "firstSeen":  "2026-10-12"
                                          },
                                          {
                                              "videoId":  "9_l-sX2n51w",
@@ -190,8 +190,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "FCB Canteranos",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "552",
-                                         "firstSeen":  "2026-10-12"
+                                             "durationSec":  "552",
+                                             "firstSeen":  "2026-10-12"
                                          },
                                          {
                                              "videoId":  "ocK2bVR0bnw",
@@ -199,8 +199,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Real Federación Española Fútbol",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "195",
-                                         "firstSeen":  "2026-10-12"
+                                             "durationSec":  "195",
+                                             "firstSeen":  "2026-10-12"
                                          }
                                      ],
                     "sfb:16741974":  [
@@ -210,8 +210,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "346",
-                                         "firstSeen":  "2026-10-27"
+                                             "durationSec":  "346",
+                                             "firstSeen":  "2026-10-27"
                                          },
                                          {
                                              "videoId":  "Rt93wj8REG0",
@@ -219,8 +219,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "109",
-                                         "firstSeen":  "2026-10-27"
+                                             "durationSec":  "109",
+                                             "firstSeen":  "2026-10-27"
                                          },
                                          {
                                              "videoId":  "sSx5Ueq1B3A",
@@ -228,8 +228,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-10-25",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-10-27"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-10-27"
                                          }
                                      ],
                     "sfb:16741983":  [
@@ -239,8 +239,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Canal Taronja Central",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "100",
-                                         "firstSeen":  "2026-11-10"
+                                             "durationSec":  "100",
+                                             "firstSeen":  "2026-11-10"
                                          },
                                          {
                                              "videoId":  "c2XsurhgwxU",
@@ -248,8 +248,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ELS TOTCAMPISTES",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "814",
-                                         "firstSeen":  "2026-11-10"
+                                             "durationSec":  "814",
+                                             "firstSeen":  "2026-11-10"
                                          },
                                          {
                                              "videoId":  "5ofzXB9_cA4",
@@ -257,8 +257,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-11-08",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-11-11"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-11-11"
                                          }
                                      ],
                     "sfb:16742219":  [
@@ -268,8 +268,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-10-31",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-11-03"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-11-03"
                                          },
                                          {
                                              "videoId":  "ttz23PRsd84",
@@ -277,8 +277,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-10-31",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-11-03"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-11-03"
                                          }
                                      ],
                     "sfb:16742262":  [
@@ -288,8 +288,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "FC Barcelona",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "6900",
-                                         "firstSeen":  "2026-11-16"
+                                             "durationSec":  "6900",
+                                             "firstSeen":  "2026-11-16"
                                          },
                                          {
                                              "videoId":  "7AUMOojMp20",
@@ -297,8 +297,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-11-15",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-11-16"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-11-16"
                                          },
                                          {
                                              "videoId":  "cgfbd7pEsEs",
@@ -306,8 +306,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-11-14",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-11-16"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-11-16"
                                          }
                                      ],
                     "sfb:16742273":  [
@@ -317,8 +317,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-10-17",
-                                             "durationSec":  "",
-                                         "firstSeen":  "2026-10-21"
+                                             "durationSec":  "",
+                                             "firstSeen":  "2026-10-21"
                                          }
                                      ],
                     "sfb:16742389":  [
@@ -328,8 +328,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "FC Barcelona",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "151",
-                                         "firstSeen":  "2026-11-23"
+                                             "durationSec":  "151",
+                                             "firstSeen":  "2026-11-23"
                                          },
                                          {
                                              "videoId":  "nB2Aqlbtc-M",
@@ -337,8 +337,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "FC Barcelona",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "7040",
-                                         "firstSeen":  "2026-11-23"
+                                             "durationSec":  "7040",
+                                             "firstSeen":  "2026-11-23"
                                          },
                                          {
                                              "videoId":  "HpGcBFIiZYY",
@@ -346,8 +346,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "ArsenKveFCB",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "246",
-                                         "firstSeen":  "2026-11-23"
+                                             "durationSec":  "246",
+                                             "firstSeen":  "2026-11-23"
                                          }
                                      ],
                     "sfb:16832369":  [
@@ -357,8 +357,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "CE L\u0027Hospitalet",
                                              "channelId":  "",
                                              "published":  "2026-08-17",
-                                             "durationSec":  "235",
-                                         "firstSeen":  "2026-08-20"
+                                             "durationSec":  "235",
+                                             "firstSeen":  "2026-08-20"
                                          }
                                      ],
                     "sfb:16845000":  [
@@ -368,8 +368,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Falcowall",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "6157",
-                                         "firstSeen":  "2026-12-22"
+                                             "durationSec":  "6157",
+                                             "firstSeen":  "2026-12-22"
                                          }
                                      ],
                     "sfb:16866862":  [
@@ -379,8 +379,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "FC Barcelona",
                                              "channelId":  "",
                                              "published":  "2026-07-30",
-                                             "durationSec":  "121",
-                                         "firstSeen":  "2026-08-20"
+                                             "durationSec":  "121",
+                                             "firstSeen":  "2026-08-20"
                                          },
                                          {
                                              "videoId":  "l_QEkeC1KJA",
@@ -388,8 +388,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Elite XI",
                                              "channelId":  "",
                                              "published":  "2026-07-30",
-                                             "durationSec":  "103",
-                                         "firstSeen":  "2026-08-20"
+                                             "durationSec":  "103",
+                                             "firstSeen":  "2026-08-20"
                                          },
                                          {
                                              "videoId":  "WbP4hvDJ3Pw",
@@ -397,8 +397,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Sebisaac HD",
                                              "channelId":  "",
                                              "published":  "2026-07-30",
-                                             "durationSec":  "157",
-                                         "firstSeen":  "2026-08-20"
+                                             "durationSec":  "157",
+                                             "firstSeen":  "2026-08-20"
                                          }
                                      ],
                     "sfb:17584385":  [
@@ -408,8 +408,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Federació Catalana de Futbol",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "204",
-                                         "firstSeen":  "2026-11-20"
+                                             "durationSec":  "204",
+                                             "firstSeen":  "2026-11-20"
                                          },
                                          {
                                              "videoId":  "MmGyt-ToT-g",
@@ -417,8 +417,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channel":  "Federació Catalana de Futbol",
                                              "channelId":  "",
                                              "published":  "",
-                                             "durationSec":  "217",
-                                         "firstSeen":  "2026-11-20"
+                                             "durationSec":  "217",
+                                             "firstSeen":  "2026-11-20"
                                          }
                                      ],
                     "sofascore:16539731":  [
@@ -428,8 +428,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Coleman Glen",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "0",
-                                               "firstSeen":  "2026-09-15"
+                                                   "durationSec":  "0",
+                                                   "firstSeen":  "2026-09-15"
                                                },
                                                {
                                                    "videoId":  "yYtYg7gBTNQ",
@@ -437,8 +437,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "British Elite Scout",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "167",
-                                               "firstSeen":  "2026-09-15"
+                                                   "durationSec":  "167",
+                                                   "firstSeen":  "2026-09-15"
                                                }
                                            ],
                     "sofascore:16539799":  [
@@ -448,8 +448,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Bobby Tran",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "0",
-                                               "firstSeen":  "2026-09-21"
+                                                   "durationSec":  "0",
+                                                   "firstSeen":  "2026-09-21"
                                                },
                                                {
                                                    "videoId":  "7OXeGeMq238",
@@ -457,8 +457,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "High School Football ch2",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "0",
-                                               "firstSeen":  "2026-09-21"
+                                                   "durationSec":  "0",
+                                                   "firstSeen":  "2026-09-21"
                                                }
                                            ],
                     "sofascore:16539859":  [
@@ -468,8 +468,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "RàdioSabadell",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "231",
-                                               "firstSeen":  "2026-10-06"
+                                                   "durationSec":  "231",
+                                                   "firstSeen":  "2026-10-06"
                                                }
                                            ],
                     "sofascore:16539917":  [
@@ -479,8 +479,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barca Nation",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "129",
-                                               "firstSeen":  "2026-10-12"
+                                                   "durationSec":  "129",
+                                                   "firstSeen":  "2026-10-12"
                                                },
                                                {
                                                    "videoId":  "u3IjZcj_z2Q",
@@ -488,8 +488,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barca Nation",
                                                    "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                                    "published":  "2026-10-13",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-10-15"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-10-15"
                                                }
                                            ],
                     "sofascore:16539977":  [
@@ -499,8 +499,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barca Nation",
                                                    "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                                    "published":  "2026-10-18",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-10-20"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-10-20"
                                                },
                                                {
                                                    "videoId":  "hzqs6wekDvE",
@@ -508,8 +508,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "FC Barcelona",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "264",
-                                               "firstSeen":  "2026-10-20"
+                                                   "durationSec":  "264",
+                                                   "firstSeen":  "2026-10-20"
                                                },
                                                {
                                                    "videoId":  "LsNy5TdYqLA",
@@ -517,8 +517,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barca Nation",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "203",
-                                               "firstSeen":  "2026-10-20"
+                                                   "durationSec":  "203",
+                                                   "firstSeen":  "2026-10-20"
                                                }
                                            ],
                     "sofascore:16540104":  [
@@ -528,8 +528,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barcelona U19 TV",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "99",
-                                               "firstSeen":  "2026-11-03"
+                                                   "durationSec":  "99",
+                                                   "firstSeen":  "2026-11-03"
                                                }
                                            ],
                     "sofascore:16540161":  [
@@ -539,8 +539,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "FC Barcelona",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "125",
-                                               "firstSeen":  "2026-11-10"
+                                                   "durationSec":  "125",
+                                                   "firstSeen":  "2026-11-10"
                                                }
                                            ],
                     "sofascore:16540336":  [
@@ -550,8 +550,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "ArsenKveFCB",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "5790",
-                                               "firstSeen":  "2026-08-21"
+                                                   "durationSec":  "5790",
+                                                   "firstSeen":  "2026-08-21"
                                                },
                                                {
                                                    "videoId":  "Mof7OpemymE",
@@ -559,8 +559,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Mert Carbià",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "452",
-                                               "firstSeen":  "2026-12-06"
+                                                   "durationSec":  "452",
+                                                   "firstSeen":  "2026-12-06"
                                                },
                                                {
                                                    "videoId":  "lwaA-cjr7sA",
@@ -568,8 +568,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "FCB Canteranos",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "5766",
-                                               "firstSeen":  "2026-12-06"
+                                                   "durationSec":  "5766",
+                                                   "firstSeen":  "2026-12-06"
                                                }
                                            ],
                     "sofascore:16540394":  [
@@ -579,8 +579,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "FC Barcelona",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "3468",
-                                               "firstSeen":  "2026-12-14"
+                                                   "durationSec":  "3468",
+                                                   "firstSeen":  "2026-12-14"
                                                }
                                            ],
                     "sofascore:16834498":  [
@@ -590,8 +590,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "BCNBEST",
                                                    "channelId":  "UCHv-uRbzfZd3Ao5JcZS1o0g",
                                                    "published":  "2026-08-16",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-08-21"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-08-21"
                                                },
                                                {
                                                    "videoId":  "w9ESpfJbZk8",
@@ -599,8 +599,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "BCNBEST",
                                                    "channelId":  "UCHv-uRbzfZd3Ao5JcZS1o0g",
                                                    "published":  "2026-08-15",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-08-21"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-08-21"
                                                },
                                                {
                                                    "videoId":  "1034:5337628711780355",
@@ -609,8 +609,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channelId":  "",
                                                    "published":  "2026-08-30",
                                                    "durationSec":  "1:26",
-                                                   "site":  "weibo",
-                                               "firstSeen":  "2026-08-30"
+                                                   "site":  "weibo",
+                                                   "firstSeen":  "2026-08-30"
                                                }
                                            ],
                     "sofascore:16844411":  [
@@ -620,8 +620,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "BCNBEST",
                                                    "channelId":  "UCHv-uRbzfZd3Ao5JcZS1o0g",
                                                    "published":  "2026-08-18",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-08-21"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-08-21"
                                                },
                                                {
                                                    "videoId":  "AP3tTAmA3XM",
@@ -629,8 +629,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "BCNBEST",
                                                    "channelId":  "UCHv-uRbzfZd3Ao5JcZS1o0g",
                                                    "published":  "2026-08-16",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-08-21"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-08-21"
                                                }
                                            ],
                     "sofascore:16990417":  [
@@ -640,8 +640,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "ArsenKveFCB",
                                                    "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                    "published":  "2026-09-10",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-09-13"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-09-13"
                                                }
                                            ],
                     "sofascore:17063030":  [
@@ -651,8 +651,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Youth Football Highlights",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "648",
-                                               "firstSeen":  "2026-11-05"
+                                                   "durationSec":  "648",
+                                                   "firstSeen":  "2026-11-05"
                                                },
                                                {
                                                    "videoId":  "zNkaqGW-Sv0",
@@ -660,8 +660,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barca Nation",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "5879",
-                                               "firstSeen":  "2026-11-05"
+                                                   "durationSec":  "5879",
+                                                   "firstSeen":  "2026-11-05"
                                                },
                                                {
                                                    "videoId":  "vdCMpiPjd5U",
@@ -669,8 +669,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "EliteScholars Football",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "5926",
-                                               "firstSeen":  "2026-11-05"
+                                                   "durationSec":  "5926",
+                                                   "firstSeen":  "2026-11-05"
                                                }
                                            ],
                     "sofascore:17063031":  [
@@ -680,8 +680,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "FC Barcelona",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "178",
-                                               "firstSeen":  "2026-12-09"
+                                                   "durationSec":  "178",
+                                                   "firstSeen":  "2026-12-09"
                                                },
                                                {
                                                    "videoId":  "b14YOpsL0mM",
@@ -689,8 +689,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "政治の光と影",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "396",
-                                               "firstSeen":  "2026-12-09"
+                                                   "durationSec":  "396",
+                                                   "firstSeen":  "2026-12-09"
                                                },
                                                {
                                                    "videoId":  "dmFnG1n3rj4",
@@ -698,8 +698,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "danielbayona88",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "640",
-                                               "firstSeen":  "2026-12-09"
+                                                   "durationSec":  "640",
+                                                   "firstSeen":  "2026-12-09"
                                                }
                                            ],
                     "sofascore:17063040":  [
@@ -709,8 +709,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Cimbom Official",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "93",
-                                               "firstSeen":  "2026-10-16"
+                                                   "durationSec":  "93",
+                                                   "firstSeen":  "2026-10-16"
                                                },
                                                {
                                                    "videoId":  "Ll2swDEa-9k",
@@ -718,8 +718,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Dollar VFX",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "127",
-                                               "firstSeen":  "2026-10-16"
+                                                   "durationSec":  "127",
+                                                   "firstSeen":  "2026-10-16"
                                                },
                                                {
                                                    "videoId":  "qH7r3bsSKFE",
@@ -727,8 +727,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "Barca Nation",
                                                    "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                                    "published":  "2026-10-14",
-                                                   "durationSec":  "",
-                                               "firstSeen":  "2026-10-16"
+                                                   "durationSec":  "",
+                                                   "firstSeen":  "2026-10-16"
                                                }
                                            ],
                     "sofascore:17068318":  [
@@ -738,8 +738,8 @@ window.DQD_VIDEOS_CACHE = {
                                                    "channel":  "ArsenKveFCB",
                                                    "channelId":  "",
                                                    "published":  "",
-                                                   "durationSec":  "110",
-                                               "firstSeen":  "2026-11-26"
+                                                   "durationSec":  "110",
+                                                   "firstSeen":  "2026-11-26"
                                                }
                                            ]
                 },
@@ -752,8 +752,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                 "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                 "published":  "2026-10-17",
                                                                 "durationSec":  "",
-                                                                "matchKey":  "sfb:16742273",
-                                                            "firstSeen":  "2026-10-20"
+                                                                "matchKey":  "sfb:16742273",
+                                                                "firstSeen":  "2026-10-20"
                                                             }
                                                         ],
                     "sf:b:1457200":  [
@@ -764,8 +764,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                              "published":  "2026-08-19",
                                              "durationSec":  "",
-                                             "matchKey":  "sfb:16866862",
-                                         "firstSeen":  "2026-08-20"
+                                             "matchKey":  "sfb:16866862",
+                                             "firstSeen":  "2026-08-20"
                                          },
                                          {
                                              "videoId":  "kBDUejW-poI",
@@ -774,8 +774,8 @@ window.DQD_VIDEOS_CACHE = {
                                              "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                              "published":  "2026-08-20",
                                              "durationSec":  "",
-                                             "matchKey":  "sfb:16866862",
-                                         "firstSeen":  "2026-08-22"
+                                             "matchKey":  "sfb:16866862",
+                                             "firstSeen":  "2026-08-22"
                                          }
                                      ]
                 },
@@ -796,8 +796,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "published":  "2026-12-14",
                                                                                           "durationSec":  "314",
                                                                                           "site":  "bili",
-                                                                                          "pic":  "https://i2.hdslb.com/bfs/archive/b405d23fbc1f5bd15d3ac2c59a489e2aaef3a0a6.jpg",
-                                                                                      "firstSeen":  "2026-12-15"
+                                                                                          "pic":  "https://i2.hdslb.com/bfs/archive/b405d23fbc1f5bd15d3ac2c59a489e2aaef3a0a6.jpg",
+                                                                                          "firstSeen":  "2026-12-15"
                                                                                       }
                                                                                   ]
                                                                    },
@@ -815,8 +815,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "published":  "2026-11-27",
                                                                                           "durationSec":  "109",
                                                                                           "site":  "bili",
-                                                                                          "pic":  "https://i0.hdslb.com/bfs/archive/c085cbd5a175d0ac8c27f0c633a88e252c63ef44.jpg",
-                                                                                      "firstSeen":  "2026-11-27"
+                                                                                          "pic":  "https://i0.hdslb.com/bfs/archive/c085cbd5a175d0ac8c27f0c633a88e252c63ef44.jpg",
+                                                                                          "firstSeen":  "2026-11-27"
                                                                                       }
                                                                                   ]
                                                                    }
@@ -836,8 +836,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "published":  "2026-12-09",
                                                                                           "durationSec":  "384",
                                                                                           "site":  "bili",
-                                                                                          "pic":  "https://i1.hdslb.com/bfs/archive/54bcb5c6b605ca0311d120286d74468f84c63ccb.jpg",
-                                                                                      "firstSeen":  "2026-12-10"
+                                                                                          "pic":  "https://i1.hdslb.com/bfs/archive/54bcb5c6b605ca0311d120286d74468f84c63ccb.jpg",
+                                                                                          "firstSeen":  "2026-12-10"
                                                                                       }
                                                                                   ]
                                                                    },
@@ -855,8 +855,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "published":  "2026-11-29",
                                                                                           "durationSec":  "397",
                                                                                           "site":  "bili",
-                                                                                          "pic":  "https://i2.hdslb.com/bfs/archive/d0958fc059b0a7f0606388242966ff125e586c10.jpg",
-                                                                                      "firstSeen":  "2026-11-29"
+                                                                                          "pic":  "https://i2.hdslb.com/bfs/archive/d0958fc059b0a7f0606388242966ff125e586c10.jpg",
+                                                                                          "firstSeen":  "2026-11-29"
                                                                                       }
                                                                                   ]
                                                                    },
@@ -872,8 +872,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "channel":  "ArsenKveFCB",
                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                           "published":  "2026-11-27",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-11-28"
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-11-28"
                                                                                       }
                                                                                   ]
                                                                    }
@@ -891,8 +891,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "channel":  "ArsenKveFCB",
                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                             "published":  "2026-12-24",
-                                                                                            "durationSec":  "",
-                                                                                        "firstSeen":  "2026-12-25"
+                                                                                            "durationSec":  "",
+                                                                                            "firstSeen":  "2026-12-25"
                                                                                         }
                                                                                     ]
                                                                      }
@@ -910,8 +910,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "channel":  "ArsenKveFCB",
                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                           "published":  "2026-12-14",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-12-15"
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-12-15"
                                                                                       }
                                                                                   ]
                                                                    }
@@ -931,8 +931,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-12-23",
                                                                                             "durationSec":  "312",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/d2bd309c614360a038b1e0ac4a55d84a635c91be.jpg",
-                                                                                        "firstSeen":  "2026-12-24"
+                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/d2bd309c614360a038b1e0ac4a55d84a635c91be.jpg",
+                                                                                            "firstSeen":  "2026-12-24"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -948,8 +948,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "channel":  "ArsenKveFCB",
                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                             "published":  "2026-12-21",
-                                                                                            "durationSec":  "",
-                                                                                        "firstSeen":  "2026-12-22"
+                                                                                            "durationSec":  "",
+                                                                                            "firstSeen":  "2026-12-22"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -967,8 +967,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-12-09",
                                                                                             "durationSec":  "231",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/cf8df8970a499b0b6c82474e7e25d5e59b319dd6.jpg",
-                                                                                        "firstSeen":  "2026-12-10"
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/cf8df8970a499b0b6c82474e7e25d5e59b319dd6.jpg",
+                                                                                            "firstSeen":  "2026-12-10"
                                                                                         }
                                                                                     ]
                                                                      }
@@ -986,8 +986,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "channel":  "ArsenKveFCB",
                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                            "published":  "2026-11-18",
-                                                                                           "durationSec":  "",
-                                                                                       "firstSeen":  "2026-11-19"
+                                                                                           "durationSec":  "",
+                                                                                           "firstSeen":  "2026-11-19"
                                                                                        },
                                                                                        {
                                                                                            "videoId":  "BV1nHsQ6jEmc",
@@ -997,8 +997,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-11-18",
                                                                                            "durationSec":  "944",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/b35c6537cd256e41cb22bd47d60c4fd07d617d3c.jpg",
-                                                                                       "firstSeen":  "2026-11-19"
+                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/b35c6537cd256e41cb22bd47d60c4fd07d617d3c.jpg",
+                                                                                           "firstSeen":  "2026-11-19"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -1016,8 +1016,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "channel":  "ArsenKveFCB",
                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                           "published":  "2026-12-17",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-12-18"
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-12-18"
                                                                                       }
                                                                                   ]
                                                                    }
@@ -1037,8 +1037,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-12-09",
                                                                                            "durationSec":  "263",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/1b58d65158a315dbb7954dd6e5e99958371690dd.jpg",
-                                                                                       "firstSeen":  "2026-12-10"
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/1b58d65158a315dbb7954dd6e5e99958371690dd.jpg",
+                                                                                           "firstSeen":  "2026-12-10"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1054,8 +1054,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "channel":  "ArsenKveFCB",
                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                            "published":  "2026-12-07",
-                                                                                           "durationSec":  "",
-                                                                                       "firstSeen":  "2026-12-08"
+                                                                                           "durationSec":  "",
+                                                                                           "firstSeen":  "2026-12-08"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -1073,8 +1073,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channel":  "ArsenKveFCB",
                                                                                         "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                         "published":  "2026-12-11",
-                                                                                        "durationSec":  "",
-                                                                                    "firstSeen":  "2026-12-12"
+                                                                                        "durationSec":  "",
+                                                                                        "firstSeen":  "2026-12-12"
                                                                                     }
                                                                                 ]
                                                                  }
@@ -1094,8 +1094,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "published":  "2026-12-19",
                                                                                         "durationSec":  "92",
                                                                                         "site":  "bili",
-                                                                                        "pic":  "https://i1.hdslb.com/bfs/archive/de40ed945cd6808501e4e7de850ff88c535b946e.jpg",
-                                                                                    "firstSeen":  "2026-12-19"
+                                                                                        "pic":  "https://i1.hdslb.com/bfs/archive/de40ed945cd6808501e4e7de850ff88c535b946e.jpg",
+                                                                                        "firstSeen":  "2026-12-19"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1113,8 +1113,26 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "published":  "2026-11-26",
                                                                                         "durationSec":  "29",
                                                                                         "site":  "bili",
-                                                                                        "pic":  "https://i1.hdslb.com/bfs/archive/3dcf23efaadeb23fa132871e28d1c7eafb4c0cd6.jpg",
-                                                                                    "firstSeen":  "2026-11-26"
+                                                                                        "pic":  "https://i1.hdslb.com/bfs/archive/3dcf23efaadeb23fa132871e28d1c7eafb4c0cd6.jpg",
+                                                                                        "firstSeen":  "2026-11-26"
+                                                                                    }
+                                                                                ]
+                                                                 },
+                                                                 {
+                                                                     "date":  "2026-11-14",
+                                                                     "opp":  "",
+                                                                     "label":  "11-14 · 个人集锦",
+                                                                     "matchKey":  "",
+                                                                     "videos":  [
+                                                                                    {
+                                                                                        "videoId":  "1034:5365253890834466",
+                                                                                        "title":  "昊炎一条龙破门！本赛季个人第5粒进球来了！巴萨上半场1:0领先！ 董路的微博视频",
+                                                                                        "channel":  "董路微博",
+                                                                                        "channelId":  "",
+                                                                                        "published":  "2026-11-14",
+                                                                                        "durationSec":  "0:40",
+                                                                                        "site":  "weibo",
+                                                                                        "firstSeen":  "2026-11-14"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1132,26 +1150,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "published":  "2026-11-14",
                                                                                         "durationSec":  "26",
                                                                                         "site":  "bili",
-                                                                                        "pic":  "https://i2.hdslb.com/bfs/archive/a193c695b620da1c179369acc686df66423a887a.jpg",
-                                                                                    "firstSeen":  "2026-11-14"
-                                                                                    }
-                                                                                ]
-                                                                 },
-                                                                 {
-                                                                     "date":  "2026-11-14",
-                                                                     "opp":  "",
-                                                                     "label":  "11-14 · 个人集锦",
-                                                                     "matchKey":  "",
-                                                                     "videos":  [
-                                                                                    {
-                                                                                        "videoId":  "1034:5365253890834466",
-                                                                                        "title":  "昊炎一条龙破门！本赛季个人第5粒进球来了！巴萨上半场1:0领先！ 董路的微博视频",
-                                                                                        "channel":  "董路微博",
-                                                                                        "channelId":  "",
-                                                                                        "published":  "2026-11-14",
-                                                                                        "durationSec":  "0:40",
-                                                                                        "site":  "weibo",
-                                                                                    "firstSeen":  "2026-11-14"
+                                                                                        "pic":  "https://i2.hdslb.com/bfs/archive/a193c695b620da1c179369acc686df66423a887a.jpg",
+                                                                                        "firstSeen":  "2026-11-14"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1168,8 +1168,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channelId":  "",
                                                                                         "published":  "2026-10-28",
                                                                                         "durationSec":  "1:06",
-                                                                                        "site":  "weibo",
-                                                                                    "firstSeen":  "2026-10-28"
+                                                                                        "site":  "weibo",
+                                                                                        "firstSeen":  "2026-10-28"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1186,8 +1186,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channelId":  "",
                                                                                         "published":  "2026-10-27",
                                                                                         "durationSec":  "1:53",
-                                                                                        "site":  "weibo",
-                                                                                    "firstSeen":  "2026-10-28"
+                                                                                        "site":  "weibo",
+                                                                                        "firstSeen":  "2026-10-28"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1204,8 +1204,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channelId":  "",
                                                                                         "published":  "2026-10-26",
                                                                                         "durationSec":  "1:10",
-                                                                                        "site":  "weibo",
-                                                                                    "firstSeen":  "2026-10-27"
+                                                                                        "site":  "weibo",
+                                                                                        "firstSeen":  "2026-10-27"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1222,8 +1222,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channelId":  "",
                                                                                         "published":  "2026-10-24",
                                                                                         "durationSec":  "0:26",
-                                                                                        "site":  "weibo",
-                                                                                    "firstSeen":  "2026-10-24"
+                                                                                        "site":  "weibo",
+                                                                                        "firstSeen":  "2026-10-24"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1240,8 +1240,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channelId":  "",
                                                                                         "published":  "2026-10-19",
                                                                                         "durationSec":  "0:18",
-                                                                                        "site":  "weibo",
-                                                                                    "firstSeen":  "2026-10-20"
+                                                                                        "site":  "weibo",
+                                                                                        "firstSeen":  "2026-10-20"
                                                                                     }
                                                                                 ]
                                                                  },
@@ -1259,8 +1259,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "published":  "2026-10-17",
                                                                                         "durationSec":  "44",
                                                                                         "site":  "bili",
-                                                                                        "pic":  "https://i0.hdslb.com/bfs/archive/c3ce40f24d9d73b5b69c02e5ac0692b4214438d3.jpg",
-                                                                                    "firstSeen":  "2026-10-20"
+                                                                                        "pic":  "https://i0.hdslb.com/bfs/archive/c3ce40f24d9d73b5b69c02e5ac0692b4214438d3.jpg",
+                                                                                        "firstSeen":  "2026-10-20"
                                                                                     }
                                                                                 ]
                                                                  }
@@ -1278,8 +1278,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                       "channel":  "ArsenKveFCB",
                                                                                       "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                       "published":  "2026-12-09",
-                                                                                      "durationSec":  "",
-                                                                                  "firstSeen":  "2026-12-10"
+                                                                                      "durationSec":  "",
+                                                                                      "firstSeen":  "2026-12-10"
                                                                                   },
                                                                                   {
                                                                                       "videoId":  "BV1ZYCqz4EuP",
@@ -1289,8 +1289,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                       "published":  "2026-12-09",
                                                                                       "durationSec":  "205",
                                                                                       "site":  "bili",
-                                                                                      "pic":  "https://i0.hdslb.com/bfs/archive/f1f71e4436c351de1b6d8e79878acb4de7102de4.jpg",
-                                                                                  "firstSeen":  "2026-12-10"
+                                                                                      "pic":  "https://i0.hdslb.com/bfs/archive/f1f71e4436c351de1b6d8e79878acb4de7102de4.jpg",
+                                                                                      "firstSeen":  "2026-12-10"
                                                                                   }
                                                                               ]
                                                                }
@@ -1310,8 +1310,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "published":  "2026-12-09",
                                                                                               "durationSec":  "230",
                                                                                               "site":  "bili",
-                                                                                              "pic":  "https://i1.hdslb.com/bfs/archive/c711bdece25803cd0e6dee36a51180ffce7ec6c4.jpg",
-                                                                                          "firstSeen":  "2026-12-10"
+                                                                                              "pic":  "https://i1.hdslb.com/bfs/archive/c711bdece25803cd0e6dee36a51180ffce7ec6c4.jpg",
+                                                                                              "firstSeen":  "2026-12-10"
                                                                                           }
                                                                                       ]
                                                                        },
@@ -1327,8 +1327,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "channel":  "ArsenKveFCB",
                                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                               "published":  "2026-12-04",
-                                                                                              "durationSec":  "",
-                                                                                          "firstSeen":  "2026-12-05"
+                                                                                              "durationSec":  "",
+                                                                                              "firstSeen":  "2026-12-05"
                                                                                           }
                                                                                       ]
                                                                        }
@@ -1348,25 +1348,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-12-14",
                                                                                             "durationSec":  "84",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/de67f591c7a336ffafba1487fa0fa232ca39faec.jpg",
-                                                                                        "firstSeen":  "2026-12-14"
-                                                                                        }
-                                                                                    ]
-                                                                     },
-                                                                     {
-                                                                         "date":  "2026-12-13",
-                                                                         "opp":  "Reus FC",
-                                                                         "label":  "vs Reus FC · 12-13",
-                                                                         "matchKey":  "sfb:16742177",
-                                                                         "videos":  [
-                                                                                        {
-                                                                                            "videoId":  "pTV_cTaMDxY",
-                                                                                            "title":  "Ajay Tavares Barca Atletic Debut vs Reus FC",
-                                                                                            "channel":  "ArsenKveFCB",
-                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                            "published":  "2026-12-13",
-                                                                                            "durationSec":  "",
-                                                                                        "firstSeen":  "2026-12-15"
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/de67f591c7a336ffafba1487fa0fa232ca39faec.jpg",
+                                                                                            "firstSeen":  "2026-12-14"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -1384,8 +1367,25 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-12-13",
                                                                                             "durationSec":  "31",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg",
-                                                                                        "firstSeen":  "2026-12-14"
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg",
+                                                                                            "firstSeen":  "2026-12-14"
+                                                                                        }
+                                                                                    ]
+                                                                     },
+                                                                     {
+                                                                         "date":  "2026-12-13",
+                                                                         "opp":  "Reus FC",
+                                                                         "label":  "vs Reus FC · 12-13",
+                                                                         "matchKey":  "sfb:16742177",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "pTV_cTaMDxY",
+                                                                                            "title":  "Ajay Tavares Barca Atletic Debut vs Reus FC",
+                                                                                            "channel":  "ArsenKveFCB",
+                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                            "published":  "2026-12-13",
+                                                                                            "durationSec":  "",
+                                                                                            "firstSeen":  "2026-12-15"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -1401,32 +1401,13 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "channel":  "ArsenKveFCB",
                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                             "published":  "2026-12-08",
-                                                                                            "durationSec":  "",
-                                                                                        "firstSeen":  "2026-12-09"
+                                                                                            "durationSec":  "",
+                                                                                            "firstSeen":  "2026-12-09"
                                                                                         }
                                                                                     ]
                                                                      }
                                                                  ],
                                  "local:juvenil-a:babakourouma":  [
-                                                                      {
-                                                                          "date":  "2026-11-24",
-                                                                          "opp":  "",
-                                                                          "label":  "11-24 · 个人集锦",
-                                                                          "matchKey":  "",
-                                                                          "videos":  [
-                                                                                         {
-                                                                                             "videoId":  "BV1tvyZz6EbX",
-                                                                                             "title":  "巴巴库鲁马对阵斐济U17个人集锦",
-                                                                                             "channel":  "Leo-Sana",
-                                                                                             "channelId":  "",
-                                                                                             "published":  "2026-11-24",
-                                                                                             "durationSec":  "147",
-                                                                                             "site":  "bili",
-                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/86ea55bae629f2451ddd98c0319b2c382bb21782.jpg",
-                                                                                         "firstSeen":  "2026-11-24"
-                                                                                         }
-                                                                                     ]
-                                                                      },
                                                                       {
                                                                           "date":  "2026-11-24",
                                                                           "opp":  "斐济u17",
@@ -1441,25 +1422,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "published":  "2026-11-24",
                                                                                              "durationSec":  "147",
                                                                                              "site":  "bili",
-                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/d083f0ce2f30ccb08e6dfeefe7762c24c73be1d1.jpg",
-                                                                                         "firstSeen":  "2026-11-24"
+                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/d083f0ce2f30ccb08e6dfeefe7762c24c73be1d1.jpg",
+                                                                                             "firstSeen":  "2026-11-24"
                                                                                          }
                                                                                      ]
                                                                       },
                                                                       {
-                                                                          "date":  "2026-11-03",
-                                                                          "opp":  "Aston Villa U19",
-                                                                          "label":  "vs Aston Villa U19 · 11-03",
-                                                                          "matchKey":  "sofascore:17063030",
+                                                                          "date":  "2026-11-24",
+                                                                          "opp":  "",
+                                                                          "label":  "11-24 · 个人集锦",
+                                                                          "matchKey":  "",
                                                                           "videos":  [
                                                                                          {
-                                                                                             "videoId":  "NkPSPWf5dyE",
-                                                                                             "title":  "Baba Kourouma vs Aston Villa U19",
-                                                                                             "channel":  "ArsenKveFCB",
-                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                             "published":  "2026-11-03",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-11-04"
+                                                                                             "videoId":  "BV1tvyZz6EbX",
+                                                                                             "title":  "巴巴库鲁马对阵斐济U17个人集锦",
+                                                                                             "channel":  "Leo-Sana",
+                                                                                             "channelId":  "",
+                                                                                             "published":  "2026-11-24",
+                                                                                             "durationSec":  "147",
+                                                                                             "site":  "bili",
+                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/86ea55bae629f2451ddd98c0319b2c382bb21782.jpg",
+                                                                                             "firstSeen":  "2026-11-24"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1477,8 +1460,42 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "published":  "2026-11-03",
                                                                                              "durationSec":  "273",
                                                                                              "site":  "bili",
-                                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/39b7e052662e4e4d97367256134993dcfa03c6da.jpg",
-                                                                                         "firstSeen":  "2026-11-04"
+                                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/39b7e052662e4e4d97367256134993dcfa03c6da.jpg",
+                                                                                             "firstSeen":  "2026-11-04"
+                                                                                         }
+                                                                                     ]
+                                                                      },
+                                                                      {
+                                                                          "date":  "2026-11-03",
+                                                                          "opp":  "Aston Villa U19",
+                                                                          "label":  "vs Aston Villa U19 · 11-03",
+                                                                          "matchKey":  "sofascore:17063030",
+                                                                          "videos":  [
+                                                                                         {
+                                                                                             "videoId":  "NkPSPWf5dyE",
+                                                                                             "title":  "Baba Kourouma vs Aston Villa U19",
+                                                                                             "channel":  "ArsenKveFCB",
+                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                             "published":  "2026-11-03",
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-11-04"
+                                                                                         }
+                                                                                     ]
+                                                                      },
+                                                                      {
+                                                                          "date":  "2026-10-11",
+                                                                          "opp":  "Racing Club Zaragoza",
+                                                                          "label":  "vs Racing Club Zaragoza · 10-11",
+                                                                          "matchKey":  "sofascore:16539917",
+                                                                          "videos":  [
+                                                                                         {
+                                                                                             "videoId":  "5y9EcbDUetY",
+                                                                                             "title":  "Baba Kourouma vs Racing Club Zaragoza",
+                                                                                             "channel":  "ArsenKveFCB",
+                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                             "published":  "2026-10-11",
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-10-12"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1496,25 +1513,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "published":  "2026-10-11",
                                                                                              "durationSec":  "154",
                                                                                              "site":  "bili",
-                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/fb4c0969cc812ba5b7149e150036c1d0cbaa6f23.jpg",
-                                                                                         "firstSeen":  "2026-10-12"
-                                                                                         }
-                                                                                     ]
-                                                                      },
-                                                                      {
-                                                                          "date":  "2026-10-11",
-                                                                          "opp":  "Racing Club Zaragoza",
-                                                                          "label":  "vs Racing Club Zaragoza · 10-11",
-                                                                          "matchKey":  "sofascore:16539917",
-                                                                          "videos":  [
-                                                                                         {
-                                                                                             "videoId":  "5y9EcbDUetY",
-                                                                                             "title":  "Baba Kourouma vs Racing Club Zaragoza",
-                                                                                             "channel":  "ArsenKveFCB",
-                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                             "published":  "2026-10-11",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-10-12"
+                                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/fb4c0969cc812ba5b7149e150036c1d0cbaa6f23.jpg",
+                                                                                             "firstSeen":  "2026-10-12"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1530,8 +1530,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "channel":  "ArsenKveFCB",
                                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                              "published":  "2026-09-20",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-09-21"
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-09-21"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -1547,8 +1547,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "channel":  "ArsenKveFCB",
                                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                              "published":  "2026-09-10",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-09-13"
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-09-13"
                                                                                          }
                                                                                      ]
                                                                       }
@@ -1568,8 +1568,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-12-16",
                                                                                            "durationSec":  "179",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/9ccd031d89fac406bb9b2f7edd9959c671c77b5c.jpg",
-                                                                                       "firstSeen":  "2026-12-16"
+                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/9ccd031d89fac406bb9b2f7edd9959c671c77b5c.jpg",
+                                                                                           "firstSeen":  "2026-12-16"
                                                                                        },
                                                                                        {
                                                                                            "videoId":  "BV1rEU3zzEa8",
@@ -1579,8 +1579,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-12-16",
                                                                                            "durationSec":  "79",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i2.hdslb.com/bfs/archive/7006a3c6313b41446ea050694173376a217bdb5b.jpg",
-                                                                                       "firstSeen":  "2026-12-16"
+                                                                                           "pic":  "https://i2.hdslb.com/bfs/archive/7006a3c6313b41446ea050694173376a217bdb5b.jpg",
+                                                                                           "firstSeen":  "2026-12-16"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -1600,27 +1600,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-12-10",
                                                                                            "durationSec":  "174",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/00099918a1436e32fb2d23cdcb97f8b57227d914.jpg",
-                                                                                       "firstSeen":  "2026-12-11"
-                                                                                       }
-                                                                                   ]
-                                                                    },
-                                                                    {
-                                                                        "date":  "2026-12-03",
-                                                                        "opp":  "",
-                                                                        "label":  "12-03 · 集锦",
-                                                                        "matchKey":  "",
-                                                                        "videos":  [
-                                                                                       {
-                                                                                           "videoId":  "BV1E5k1zUECQ",
-                                                                                           "title":  "伊乌传中 通卡拉火箭头槌",
-                                                                                           "channel":  "口菐",
-                                                                                           "channelId":  "",
-                                                                                           "published":  "2026-12-03",
-                                                                                           "durationSec":  "61",
-                                                                                           "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/0278fe2797c43c6ffc0588f37a6a586093181707.jpg",
-                                                                                       "firstSeen":  "2026-12-04"
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/00099918a1436e32fb2d23cdcb97f8b57227d914.jpg",
+                                                                                           "firstSeen":  "2026-12-11"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1638,8 +1619,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-12-03",
                                                                                            "durationSec":  "151",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/1ab9902592f294ad46b8a61bcc9f730070bf0c29.jpg",
-                                                                                       "firstSeen":  "2026-12-03"
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/1ab9902592f294ad46b8a61bcc9f730070bf0c29.jpg",
+                                                                                           "firstSeen":  "2026-12-03"
+                                                                                       }
+                                                                                   ]
+                                                                    },
+                                                                    {
+                                                                        "date":  "2026-12-03",
+                                                                        "opp":  "",
+                                                                        "label":  "12-03 · 集锦",
+                                                                        "matchKey":  "",
+                                                                        "videos":  [
+                                                                                       {
+                                                                                           "videoId":  "BV1E5k1zUECQ",
+                                                                                           "title":  "伊乌传中 通卡拉火箭头槌",
+                                                                                           "channel":  "口菐",
+                                                                                           "channelId":  "",
+                                                                                           "published":  "2026-12-03",
+                                                                                           "durationSec":  "61",
+                                                                                           "site":  "bili",
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/0278fe2797c43c6ffc0588f37a6a586093181707.jpg",
+                                                                                           "firstSeen":  "2026-12-04"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1657,8 +1657,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-12-02",
                                                                                            "durationSec":  "151",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/6ba4d1afbbc4353a032b80799b9526881fa3d2e1.jpg",
-                                                                                       "firstSeen":  "2026-12-02"
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/6ba4d1afbbc4353a032b80799b9526881fa3d2e1.jpg",
+                                                                                           "firstSeen":  "2026-12-02"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1676,8 +1676,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-11-30",
                                                                                            "durationSec":  "17",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/c4b58f5ded3950e8176dff61e8434063e1cbc9dd.jpg",
-                                                                                       "firstSeen":  "2026-12-01"
+                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/c4b58f5ded3950e8176dff61e8434063e1cbc9dd.jpg",
+                                                                                           "firstSeen":  "2026-12-01"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1695,8 +1695,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-11-28",
                                                                                            "durationSec":  "229",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/f54f79c237e2e49bee63a7db16e9d97ad64f6bbc.jpg",
-                                                                                       "firstSeen":  "2026-11-28"
+                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/f54f79c237e2e49bee63a7db16e9d97ad64f6bbc.jpg",
+                                                                                           "firstSeen":  "2026-11-28"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1714,8 +1714,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-11-24",
                                                                                            "durationSec":  "229",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i2.hdslb.com/bfs/archive/8c36ad97a3ecf476b491bf8a760ceac2f898e7d2.jpg",
-                                                                                       "firstSeen":  "2026-11-24"
+                                                                                           "pic":  "https://i2.hdslb.com/bfs/archive/8c36ad97a3ecf476b491bf8a760ceac2f898e7d2.jpg",
+                                                                                           "firstSeen":  "2026-11-24"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1733,8 +1733,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-09-14",
                                                                                            "durationSec":  "94",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/e06e64614c0666aa0f2ce71170f0f681a910cc7b.jpg",
-                                                                                       "firstSeen":  "2026-09-14"
+                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/e06e64614c0666aa0f2ce71170f0f681a910cc7b.jpg",
+                                                                                           "firstSeen":  "2026-09-14"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -1752,8 +1752,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-09-03",
                                                                                            "durationSec":  "627",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i2.hdslb.com/bfs/archive/7631435e122d152ef71bd6b3c03a08c688a853b7.jpg",
-                                                                                       "firstSeen":  "2026-09-04"
+                                                                                           "pic":  "https://i2.hdslb.com/bfs/archive/7631435e122d152ef71bd6b3c03a08c688a853b7.jpg",
+                                                                                           "firstSeen":  "2026-09-04"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -1773,8 +1773,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                          "published":  "2026-12-08",
                                                                                          "durationSec":  "128",
                                                                                          "site":  "bili",
-                                                                                         "pic":  "https://i2.hdslb.com/bfs/archive/f8f3a46a58d4c4a65829336e863b2030bc864c59.jpg",
-                                                                                     "firstSeen":  "2026-12-09"
+                                                                                         "pic":  "https://i2.hdslb.com/bfs/archive/f8f3a46a58d4c4a65829336e863b2030bc864c59.jpg",
+                                                                                         "firstSeen":  "2026-12-09"
                                                                                      }
                                                                                  ]
                                                                   },
@@ -1792,8 +1792,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                          "published":  "2026-09-07",
                                                                                          "durationSec":  "14",
                                                                                          "site":  "bili",
-                                                                                         "pic":  "https://i0.hdslb.com/bfs/archive/d9d5b161f91c0ba780b1c0925ac9c7ca2a973d70.jpg",
-                                                                                     "firstSeen":  "2026-11-20"
+                                                                                         "pic":  "https://i0.hdslb.com/bfs/archive/d9d5b161f91c0ba780b1c0925ac9c7ca2a973d70.jpg",
+                                                                                         "firstSeen":  "2026-11-20"
                                                                                      }
                                                                                  ]
                                                                   }
@@ -1811,8 +1811,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "channel":  "Barca Nation",
                                                                                              "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                                                                              "published":  "2026-10-20",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-10-21"
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-10-21"
                                                                                          }
                                                                                      ]
                                                                       }
@@ -1832,8 +1832,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-10-17",
                                                                                            "durationSec":  "81",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/ffdfe8829f185c6cd4bc4307bca311c62dd42491.jpg",
-                                                                                       "firstSeen":  "2026-10-20"
+                                                                                           "pic":  "https://i0.hdslb.com/bfs/archive/ffdfe8829f185c6cd4bc4307bca311c62dd42491.jpg",
+                                                                                           "firstSeen":  "2026-10-20"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -1851,8 +1851,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "channel":  "ArsenKveFCB",
                                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                               "published":  "2026-12-08",
-                                                                                              "durationSec":  "",
-                                                                                          "firstSeen":  "2026-12-09"
+                                                                                              "durationSec":  "",
+                                                                                              "firstSeen":  "2026-12-09"
                                                                                           }
                                                                                       ]
                                                                        }
@@ -1872,27 +1872,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-12-21",
                                                                                             "durationSec":  "206",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/dc8bd56c67e94b545e842b5e6c37e0e6d193f006.jpg",
-                                                                                        "firstSeen":  "2026-12-21"
-                                                                                        }
-                                                                                    ]
-                                                                     },
-                                                                     {
-                                                                         "date":  "2026-12-20",
-                                                                         "opp":  "卡拉莫查",
-                                                                         "label":  "vs 卡拉莫查 · 12-20",
-                                                                         "matchKey":  "",
-                                                                         "videos":  [
-                                                                                        {
-                                                                                            "videoId":  "BV1dmU9zSEoM",
-                                                                                            "title":  "马扬斯VS卡拉莫查",
-                                                                                            "channel":  "口菐",
-                                                                                            "channelId":  "",
-                                                                                            "published":  "2026-12-20",
-                                                                                            "durationSec":  "206",
-                                                                                            "site":  "bili",
-                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/6fb73356b9e0d60a3c18740e8bb777cd2a474cef.jpg",
-                                                                                        "firstSeen":  "2026-12-21"
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/dc8bd56c67e94b545e842b5e6c37e0e6d193f006.jpg",
+                                                                                            "firstSeen":  "2026-12-21"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -1910,27 +1891,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-12-20",
                                                                                             "durationSec":  "225",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/6c4af6d54d0c453823421648d74e676ecee3e290.jpg",
-                                                                                        "firstSeen":  "2026-12-21"
+                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/6c4af6d54d0c453823421648d74e676ecee3e290.jpg",
+                                                                                            "firstSeen":  "2026-12-21"
                                                                                         }
                                                                                     ]
                                                                      },
                                                                      {
-                                                                         "date":  "2026-11-27",
-                                                                         "opp":  "",
-                                                                         "label":  "11-27 · 个人集锦",
+                                                                         "date":  "2026-12-20",
+                                                                         "opp":  "卡拉莫查",
+                                                                         "label":  "vs 卡拉莫查 · 12-20",
                                                                          "matchKey":  "",
                                                                          "videos":  [
                                                                                         {
-                                                                                            "videoId":  "BV1Ev1HzZEoX",
-                                                                                            "title":  "马扬斯对阵摩洛哥U17个人集锦",
-                                                                                            "channel":  "Leo-Sana",
+                                                                                            "videoId":  "BV1dmU9zSEoM",
+                                                                                            "title":  "马扬斯VS卡拉莫查",
+                                                                                            "channel":  "口菐",
                                                                                             "channelId":  "",
-                                                                                            "published":  "2026-11-27",
-                                                                                            "durationSec":  "159",
+                                                                                            "published":  "2026-12-20",
+                                                                                            "durationSec":  "206",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/8465e5585fa501b8457aed9271d00581a2ea812f.jpg",
-                                                                                        "firstSeen":  "2026-11-27"
+                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/6fb73356b9e0d60a3c18740e8bb777cd2a474cef.jpg",
+                                                                                            "firstSeen":  "2026-12-21"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -1948,27 +1929,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-11-27",
                                                                                             "durationSec":  "159",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/89501eb908950b3f929f6e92bb3047b8796d2be4.jpg",
-                                                                                        "firstSeen":  "2026-11-27"
+                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/89501eb908950b3f929f6e92bb3047b8796d2be4.jpg",
+                                                                                            "firstSeen":  "2026-11-27"
                                                                                         }
                                                                                     ]
                                                                      },
                                                                      {
-                                                                         "date":  "2026-11-26",
+                                                                         "date":  "2026-11-27",
                                                                          "opp":  "",
-                                                                         "label":  "11-26 · 集锦",
+                                                                         "label":  "11-27 · 个人集锦",
                                                                          "matchKey":  "",
                                                                          "videos":  [
                                                                                         {
-                                                                                            "videoId":  "BV1MV1JzNEZy",
-                                                                                            "title":  "巴萨连线 马扬斯助攻通卡拉破门",
-                                                                                            "channel":  "口菐",
+                                                                                            "videoId":  "BV1Ev1HzZEoX",
+                                                                                            "title":  "马扬斯对阵摩洛哥U17个人集锦",
+                                                                                            "channel":  "Leo-Sana",
                                                                                             "channelId":  "",
-                                                                                            "published":  "2026-11-26",
-                                                                                            "durationSec":  "25",
+                                                                                            "published":  "2026-11-27",
+                                                                                            "durationSec":  "159",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/a7c2bc2ecabaea316874ef185d84976609f50c8f.jpg",
-                                                                                        "firstSeen":  "2026-11-27"
+                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/8465e5585fa501b8457aed9271d00581a2ea812f.jpg",
+                                                                                            "firstSeen":  "2026-11-27"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -1986,8 +1967,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-11-26",
                                                                                             "durationSec":  "159",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/ec51099e00d3670ebdf85902e498b49a320507d6.jpg",
-                                                                                        "firstSeen":  "2026-11-27"
+                                                                                            "pic":  "https://i2.hdslb.com/bfs/archive/ec51099e00d3670ebdf85902e498b49a320507d6.jpg",
+                                                                                            "firstSeen":  "2026-11-27"
+                                                                                        }
+                                                                                    ]
+                                                                     },
+                                                                     {
+                                                                         "date":  "2026-11-26",
+                                                                         "opp":  "",
+                                                                         "label":  "11-26 · 集锦",
+                                                                         "matchKey":  "",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "BV1MV1JzNEZy",
+                                                                                            "title":  "巴萨连线 马扬斯助攻通卡拉破门",
+                                                                                            "channel":  "口菐",
+                                                                                            "channelId":  "",
+                                                                                            "published":  "2026-11-26",
+                                                                                            "durationSec":  "25",
+                                                                                            "site":  "bili",
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/a7c2bc2ecabaea316874ef185d84976609f50c8f.jpg",
+                                                                                            "firstSeen":  "2026-11-27"
                                                                                         }
                                                                                     ]
                                                                      }
@@ -2007,8 +2007,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "published":  "2026-09-12",
                                                                                               "durationSec":  "222",
                                                                                               "site":  "bili",
-                                                                                              "pic":  "https://i0.hdslb.com/bfs/archive/90204a579d78de8a3737fa52d59dac9300c127e1.jpg",
-                                                                                          "firstSeen":  "2026-09-13"
+                                                                                              "pic":  "https://i0.hdslb.com/bfs/archive/90204a579d78de8a3737fa52d59dac9300c127e1.jpg",
+                                                                                              "firstSeen":  "2026-09-13"
                                                                                           }
                                                                                       ]
                                                                        },
@@ -2024,8 +2024,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "channel":  "ArsenKveFCB",
                                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                               "published":  "2026-09-11",
-                                                                                              "durationSec":  "",
-                                                                                          "firstSeen":  "2026-09-13"
+                                                                                              "durationSec":  "",
+                                                                                              "firstSeen":  "2026-09-13"
                                                                                           }
                                                                                       ]
                                                                        }
@@ -2043,8 +2043,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "channel":  "ArsenKveFCB",
                                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                              "published":  "2026-10-03",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-10-04"
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-10-04"
                                                                                          }
                                                                                      ]
                                                                       },
@@ -2062,8 +2062,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "published":  "2026-09-18",
                                                                                              "durationSec":  "278",
                                                                                              "site":  "bili",
-                                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/6fe0e2f4da9b7fffbc9154870c2be27393f2a6d6.jpg",
-                                                                                         "firstSeen":  "2026-09-18"
+                                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/6fe0e2f4da9b7fffbc9154870c2be27393f2a6d6.jpg",
+                                                                                             "firstSeen":  "2026-09-18"
                                                                                          },
                                                                                          {
                                                                                              "videoId":  "xRc-8SlE48c",
@@ -2071,8 +2071,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                              "channel":  "ArsenKveFCB",
                                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                              "published":  "2026-09-18",
-                                                                                             "durationSec":  "",
-                                                                                         "firstSeen":  "2026-09-19"
+                                                                                             "durationSec":  "",
+                                                                                             "firstSeen":  "2026-09-19"
                                                                                          }
                                                                                      ]
                                                                       }
@@ -2092,8 +2092,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-08-28",
                                                                                            "durationSec":  "13",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/11adb38a4fb7d71bec4761243e2b15d036ec83b7.jpg",
-                                                                                       "firstSeen":  "2026-09-23"
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/11adb38a4fb7d71bec4761243e2b15d036ec83b7.jpg",
+                                                                                           "firstSeen":  "2026-09-23"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -2111,8 +2111,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "channel":  "ArsenKveFCB",
                                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                               "published":  "2026-10-18",
-                                                                                              "durationSec":  "",
-                                                                                          "firstSeen":  "2026-10-20"
+                                                                                              "durationSec":  "",
+                                                                                              "firstSeen":  "2026-10-20"
                                                                                           }
                                                                                       ]
                                                                        },
@@ -2128,8 +2128,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                               "channel":  "ArsenKveFCB",
                                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                               "published":  "2026-10-03",
-                                                                                              "durationSec":  "",
-                                                                                          "firstSeen":  "2026-10-04"
+                                                                                              "durationSec":  "",
+                                                                                              "firstSeen":  "2026-10-04"
                                                                                           }
                                                                                       ]
                                                                        }
@@ -2147,36 +2147,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "channel":  "ArsenKveFCB",
                                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                             "published":  "2026-10-17",
-                                                                                            "durationSec":  "",
-                                                                                        "firstSeen":  "2026-10-20"
-                                                                                        }
-                                                                                    ]
-                                                                     },
-                                                                     {
-                                                                         "date":  "2026-09-08",
-                                                                         "opp":  "",
-                                                                         "label":  "09-08 · 集锦",
-                                                                         "matchKey":  "",
-                                                                         "videos":  [
-                                                                                        {
-                                                                                            "videoId":  "BV1Q8YJ6FEtG",
-                                                                                            "title":  "拉玛西亚摩洛哥裔中锋 伊斯梅尔·齐亚尼 Cadet A 赛季集锦",
-                                                                                            "channel":  "13站一直吞我評論",
-                                                                                            "channelId":  "",
-                                                                                            "published":  "2026-09-08",
-                                                                                            "durationSec":  "355",
-                                                                                            "site":  "bili",
-                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/37b22e2bd3401cbdcf64179207d86b45daa6da75.jpg",
-                                                                                        "firstSeen":  "2026-09-09"
-                                                                                        },
-                                                                                        {
-                                                                                            "videoId":  "nJACDs7J5Ao",
-                                                                                            "title":  "Ismael Ziani - La Masia\u0027s Promising Striker",
-                                                                                            "channel":  "ArsenKveFCB",
-                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                            "published":  "2026-09-08",
-                                                                                            "durationSec":  "",
-                                                                                        "firstSeen":  "2026-09-13"
+                                                                                            "durationSec":  "",
+                                                                                            "firstSeen":  "2026-10-20"
                                                                                         }
                                                                                     ]
                                                                      },
@@ -2194,8 +2166,36 @@ window.DQD_VIDEOS_CACHE = {
                                                                                             "published":  "2026-09-08",
                                                                                             "durationSec":  "355",
                                                                                             "site":  "bili",
-                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/dcaf4254764cce405cd6a15c7df694f6d76bec4b.jpg",
-                                                                                        "firstSeen":  "2026-09-09"
+                                                                                            "pic":  "https://i1.hdslb.com/bfs/archive/dcaf4254764cce405cd6a15c7df694f6d76bec4b.jpg",
+                                                                                            "firstSeen":  "2026-09-09"
+                                                                                        }
+                                                                                    ]
+                                                                     },
+                                                                     {
+                                                                         "date":  "2026-09-08",
+                                                                         "opp":  "",
+                                                                         "label":  "09-08 · 集锦",
+                                                                         "matchKey":  "",
+                                                                         "videos":  [
+                                                                                        {
+                                                                                            "videoId":  "BV1Q8YJ6FEtG",
+                                                                                            "title":  "拉玛西亚摩洛哥裔中锋 伊斯梅尔·齐亚尼 Cadet A 赛季集锦",
+                                                                                            "channel":  "13站一直吞我評論",
+                                                                                            "channelId":  "",
+                                                                                            "published":  "2026-09-08",
+                                                                                            "durationSec":  "355",
+                                                                                            "site":  "bili",
+                                                                                            "pic":  "https://i0.hdslb.com/bfs/archive/37b22e2bd3401cbdcf64179207d86b45daa6da75.jpg",
+                                                                                            "firstSeen":  "2026-09-09"
+                                                                                        },
+                                                                                        {
+                                                                                            "videoId":  "nJACDs7J5Ao",
+                                                                                            "title":  "Ismael Ziani - La Masia\u0027s Promising Striker",
+                                                                                            "channel":  "ArsenKveFCB",
+                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                            "published":  "2026-09-08",
+                                                                                            "durationSec":  "",
+                                                                                            "firstSeen":  "2026-09-13"
                                                                                         }
                                                                                     ]
                                                                      }
@@ -2215,8 +2215,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                                 "published":  "2026-08-31",
                                                                                                 "durationSec":  "160",
                                                                                                 "site":  "bili",
-                                                                                                "pic":  "https://i2.hdslb.com/bfs/archive/12da6a42b50c0817e77d8a8cfe6b475e44531061.jpg",
-                                                                                            "firstSeen":  "2026-09-23"
+                                                                                                "pic":  "https://i2.hdslb.com/bfs/archive/12da6a42b50c0817e77d8a8cfe6b475e44531061.jpg",
+                                                                                                "firstSeen":  "2026-09-23"
                                                                                             }
                                                                                         ]
                                                                          }
@@ -2234,25 +2234,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "channel":  "ArsenKveFCB",
                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                            "published":  "2026-10-18",
-                                                                                           "durationSec":  "",
-                                                                                       "firstSeen":  "2026-10-20"
-                                                                                       }
-                                                                                   ]
-                                                                    },
-                                                                    {
-                                                                        "date":  "2026-10-03",
-                                                                        "opp":  "UE Olot",
-                                                                        "label":  "vs UE Olot · 10-03",
-                                                                        "matchKey":  "",
-                                                                        "videos":  [
-                                                                                       {
-                                                                                           "videoId":  "7muT5baINFU",
-                                                                                           "title":  "Noah Garcia vs UE Olot",
-                                                                                           "channel":  "ArsenKveFCB",
-                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                           "published":  "2026-10-03",
-                                                                                           "durationSec":  "",
-                                                                                       "firstSeen":  "2026-10-04"
+                                                                                           "durationSec":  "",
+                                                                                           "firstSeen":  "2026-10-20"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -2270,8 +2253,25 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "published":  "2026-10-03",
                                                                                            "durationSec":  "151",
                                                                                            "site":  "bili",
-                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/e9cee9dc83bfe9faec28653ebea4ec9879389a6b.jpg",
-                                                                                       "firstSeen":  "2026-10-04"
+                                                                                           "pic":  "https://i1.hdslb.com/bfs/archive/e9cee9dc83bfe9faec28653ebea4ec9879389a6b.jpg",
+                                                                                           "firstSeen":  "2026-10-04"
+                                                                                       }
+                                                                                   ]
+                                                                    },
+                                                                    {
+                                                                        "date":  "2026-10-03",
+                                                                        "opp":  "UE Olot",
+                                                                        "label":  "vs UE Olot · 10-03",
+                                                                        "matchKey":  "",
+                                                                        "videos":  [
+                                                                                       {
+                                                                                           "videoId":  "7muT5baINFU",
+                                                                                           "title":  "Noah Garcia vs UE Olot",
+                                                                                           "channel":  "ArsenKveFCB",
+                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                           "published":  "2026-10-03",
+                                                                                           "durationSec":  "",
+                                                                                           "firstSeen":  "2026-10-04"
                                                                                        }
                                                                                    ]
                                                                     },
@@ -2287,8 +2287,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                            "channel":  "ArsenKveFCB",
                                                                                            "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                            "published":  "2026-09-27",
-                                                                                           "durationSec":  "",
-                                                                                       "firstSeen":  "2026-09-28"
+                                                                                           "durationSec":  "",
+                                                                                           "firstSeen":  "2026-09-28"
                                                                                        }
                                                                                    ]
                                                                     }
@@ -2306,8 +2306,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "channel":  "ArsenKveFCB",
                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                           "published":  "2026-09-26",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-09-27"
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-09-27"
                                                                                       },
                                                                                       {
                                                                                           "videoId":  "2qwb9JWEt6c",
@@ -2315,8 +2315,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "channel":  "Barca Nation",
                                                                                           "channelId":  "UCvg-GHlxcwO5RATWPdhHGIA",
                                                                                           "published":  "2026-09-26",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-09-27"
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-09-27"
                                                                                       }
                                                                                   ]
                                                                    }
@@ -2334,8 +2334,25 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "channel":  "ArsenKveFCB",
                                                                                           "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                           "published":  "2026-10-23",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-10-24"
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-10-24"
+                                                                                      }
+                                                                                  ]
+                                                                   },
+                                                                   {
+                                                                       "date":  "2026-09-27",
+                                                                       "opp":  "Ff Reus",
+                                                                       "label":  "vs Ff Reus · 09-27",
+                                                                       "matchKey":  "",
+                                                                       "videos":  [
+                                                                                      {
+                                                                                          "videoId":  "Ci-nblE4MLY",
+                                                                                          "title":  "Pau Berges vs FF Reus",
+                                                                                          "channel":  "ArsenKveFCB",
+                                                                                          "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                                          "published":  "2026-09-27",
+                                                                                          "durationSec":  "",
+                                                                                          "firstSeen":  "2026-09-28"
                                                                                       }
                                                                                   ]
                                                                    },
@@ -2353,25 +2370,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                           "published":  "2026-09-27",
                                                                                           "durationSec":  "152",
                                                                                           "site":  "bili",
-                                                                                          "pic":  "https://i0.hdslb.com/bfs/archive/b456960a5beb637e9c318faa9ac0ed730cd32791.jpg",
-                                                                                      "firstSeen":  "2026-09-28"
-                                                                                      }
-                                                                                  ]
-                                                                   },
-                                                                   {
-                                                                       "date":  "2026-09-27",
-                                                                       "opp":  "Ff Reus",
-                                                                       "label":  "vs Ff Reus · 09-27",
-                                                                       "matchKey":  "",
-                                                                       "videos":  [
-                                                                                      {
-                                                                                          "videoId":  "Ci-nblE4MLY",
-                                                                                          "title":  "Pau Berges vs FF Reus",
-                                                                                          "channel":  "ArsenKveFCB",
-                                                                                          "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                                          "published":  "2026-09-27",
-                                                                                          "durationSec":  "",
-                                                                                      "firstSeen":  "2026-09-28"
+                                                                                          "pic":  "https://i0.hdslb.com/bfs/archive/b456960a5beb637e9c318faa9ac0ed730cd32791.jpg",
+                                                                                          "firstSeen":  "2026-09-28"
                                                                                       }
                                                                                   ]
                                                                    }
@@ -2389,8 +2389,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                         "channel":  "ArsenKveFCB",
                                                                                         "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                         "published":  "2026-09-23",
-                                                                                        "durationSec":  "",
-                                                                                    "firstSeen":  "2026-09-24"
+                                                                                        "durationSec":  "",
+                                                                                        "firstSeen":  "2026-09-24"
                                                                                     }
                                                                                 ]
                                                                  }
@@ -2410,25 +2410,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-13",
                                                                              "durationSec":  "113",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/80053d67d42151d1a29b7b3204e6431c248f26e3.jpg",
-                                                                         "firstSeen":  "2026-12-14"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-05",
-                                                          "opp":  "CD Ebro",
-                                                          "label":  "vs CD Ebro · 12-05",
-                                                          "matchKey":  "sfb:16741918",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "evwvMNQ0jtg",
-                                                                             "title":  "Aziz vs CD Ebro",
-                                                                             "channel":  "ArsenKveFCB",
-                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                             "published":  "2026-12-05",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-12-06"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/80053d67d42151d1a29b7b3204e6431c248f26e3.jpg",
+                                                                             "firstSeen":  "2026-12-14"
                                                                          }
                                                                      ]
                                                       },
@@ -2446,27 +2429,25 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-05",
                                                                              "durationSec":  "149",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/52190e6ed4b5180d74f36eefc047529e0a451dfd.jpg",
-                                                                         "firstSeen":  "2026-12-06"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/52190e6ed4b5180d74f36eefc047529e0a451dfd.jpg",
+                                                                             "firstSeen":  "2026-12-06"
                                                                          }
                                                                      ]
                                                       },
                                                       {
-                                                          "date":  "2026-11-28",
-                                                          "opp":  "",
-                                                          "label":  "11-28 · 集锦",
-                                                          "matchKey":  "",
+                                                          "date":  "2026-12-05",
+                                                          "opp":  "CD Ebro",
+                                                          "label":  "vs CD Ebro · 12-05",
+                                                          "matchKey":  "sfb:16741918",
                                                           "videos":  [
                                                                          {
-                                                                             "videoId":  "BV1cV13zAEDx",
-                                                                             "title":  "阿齐兹内切一条龙+希斯陶单刀破门",
-                                                                             "channel":  "口菐",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-28",
-                                                                             "durationSec":  "51",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/c3095d3553d0adf3aa3d3577d868997337c4dfb6.jpg",
-                                                                         "firstSeen":  "2026-11-29"
+                                                                             "videoId":  "evwvMNQ0jtg",
+                                                                             "title":  "Aziz vs CD Ebro",
+                                                                             "channel":  "ArsenKveFCB",
+                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                             "published":  "2026-12-05",
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-12-06"
                                                                          }
                                                                      ]
                                                       },
@@ -2484,8 +2465,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-28",
                                                                              "durationSec":  "196",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/1b7ff858e41c0c7b0fbab7ea825ddd792086f068.jpg",
-                                                                         "firstSeen":  "2026-11-29"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/1b7ff858e41c0c7b0fbab7ea825ddd792086f068.jpg",
+                                                                             "firstSeen":  "2026-11-29"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-28",
+                                                          "opp":  "",
+                                                          "label":  "11-28 · 集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1cV13zAEDx",
+                                                                             "title":  "阿齐兹内切一条龙+希斯陶单刀破门",
+                                                                             "channel":  "口菐",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-28",
+                                                                             "durationSec":  "51",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/c3095d3553d0adf3aa3d3577d868997337c4dfb6.jpg",
+                                                                             "firstSeen":  "2026-11-29"
                                                                          }
                                                                      ]
                                                       },
@@ -2503,8 +2503,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-22",
                                                                              "durationSec":  "177",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/7f4848001e7146d1913a3ab786b5a355cf7b4995.jpg",
-                                                                         "firstSeen":  "2026-11-23"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/7f4848001e7146d1913a3ab786b5a355cf7b4995.jpg",
+                                                                             "firstSeen":  "2026-11-23"
                                                                          }
                                                                      ]
                                                       },
@@ -2522,8 +2522,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-07",
                                                                              "durationSec":  "126",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/810f7a720255da99176ffc7f3334e06923ed6390.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/810f7a720255da99176ffc7f3334e06923ed6390.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       },
@@ -2539,8 +2539,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-09-06",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-09-13"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-09-13"
                                                                          }
                                                                      ]
                                                       },
@@ -2558,13 +2558,30 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-08-21",
                                                                              "durationSec":  "222",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/a13cea8d1bbeacaafd1182ff9918e6e278138351.jpg",
-                                                                         "firstSeen":  "2026-08-23"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/a13cea8d1bbeacaafd1182ff9918e6e278138351.jpg",
+                                                                             "firstSeen":  "2026-08-23"
                                                                          }
                                                                      ]
                                                       }
                                                   ],
                                  "sf:b:1506988":  [
+                                                      {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "Calamocha",
+                                                          "label":  "vs Calamocha · 12-20",
+                                                          "matchKey":  "sfb:16845000",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "yXIdJgP2g-Q",
+                                                                             "title":  "Jesse Bisiwu Assist vs Calamocha",
+                                                                             "channel":  "ArsenKveFCB",
+                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-12-21"
+                                                                         }
+                                                                     ]
+                                                      },
                                                       {
                                                           "date":  "2026-12-20",
                                                           "opp":  "",
@@ -2579,25 +2596,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-20",
                                                                              "durationSec":  "230",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/344c023342c31e02da34f49de2327ffa56beae33.jpg",
-                                                                         "firstSeen":  "2026-12-21"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-20",
-                                                          "opp":  "Calamocha",
-                                                          "label":  "vs Calamocha · 12-20",
-                                                          "matchKey":  "sfb:16845000",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "yXIdJgP2g-Q",
-                                                                             "title":  "Jesse Bisiwu Assist vs Calamocha",
-                                                                             "channel":  "ArsenKveFCB",
-                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                             "published":  "2026-12-20",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-12-21"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/344c023342c31e02da34f49de2327ffa56beae33.jpg",
+                                                                             "firstSeen":  "2026-12-21"
                                                                          }
                                                                      ]
                                                       },
@@ -2615,8 +2615,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-06",
                                                                              "durationSec":  "237",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/3e147280ac57aa48681da856ebec3ca221632d3f.jpg",
-                                                                         "firstSeen":  "2026-12-06"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/3e147280ac57aa48681da856ebec3ca221632d3f.jpg",
+                                                                             "firstSeen":  "2026-12-06"
                                                                          }
                                                                      ]
                                                       },
@@ -2632,8 +2632,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-08",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-11"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-11"
                                                                          }
                                                                      ]
                                                       }
@@ -2651,8 +2651,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-28",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-29"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-29"
                                                                          }
                                                                      ]
                                                       }
@@ -2670,8 +2670,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-09-26",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-09-28"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-09-28"
                                                                          }
                                                                      ]
                                                       },
@@ -2689,8 +2689,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-08-15",
                                                                              "durationSec":  "308",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e24edf8ef209732b5a8047a854f936221b636ccc.jpg",
-                                                                         "firstSeen":  "2026-08-22"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e24edf8ef209732b5a8047a854f936221b636ccc.jpg",
+                                                                             "firstSeen":  "2026-08-22"
                                                                          }
                                                                      ]
                                                       }
@@ -2710,8 +2710,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-29",
                                                                              "durationSec":  "130",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/506a7abcba8cdb435979b5839bac8e16990af66e.jpg",
-                                                                         "firstSeen":  "2026-11-29"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/506a7abcba8cdb435979b5839bac8e16990af66e.jpg",
+                                                                             "firstSeen":  "2026-11-29"
                                                                          }
                                                                      ]
                                                       }
@@ -2731,8 +2731,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-22",
                                                                              "durationSec":  "253",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/fa66cd59574a5af4af0b9de0015bc91b7f2ab6f6.jpg",
-                                                                         "firstSeen":  "2026-11-23"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/fa66cd59574a5af4af0b9de0015bc91b7f2ab6f6.jpg",
+                                                                             "firstSeen":  "2026-11-23"
                                                                          }
                                                                      ]
                                                       },
@@ -2748,8 +2748,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-21",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-22"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-22"
                                                                          }
                                                                      ]
                                                       }
@@ -2767,8 +2767,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-04",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-10-05"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-10-05"
                                                                          }
                                                                      ]
                                                       },
@@ -2784,8 +2784,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-09-26",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-09-28"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-09-28"
                                                                          }
                                                                      ]
                                                       },
@@ -2801,8 +2801,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-09-13",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-09-14"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-09-14"
                                                                          }
                                                                      ]
                                                       },
@@ -2820,32 +2820,13 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-07",
                                                                              "durationSec":  "372",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/740422f8ede26952fafe74ab91fd2ade6d8a3ca8.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/740422f8ede26952fafe74ab91fd2ade6d8a3ca8.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       }
                                                   ],
                                  "sf:b:1798716":  [
-                                                      {
-                                                          "date":  "2026-11-15",
-                                                          "opp":  "",
-                                                          "label":  "11-15 · 集锦",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV1Bnss6AEiB",
-                                                                             "title":  "昂斯坦在巴萨竞技的首秀",
-                                                                             "channel":  "Leo-Sana",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-15",
-                                                                             "durationSec":  "209",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/770c4c94aa3dcee3d82b8b58807387942d62b612.jpg",
-                                                                         "firstSeen":  "2026-11-23"
-                                                                         }
-                                                                     ]
-                                                      },
                                                       {
                                                           "date":  "2026-11-15",
                                                           "opp":  "赫罗纳b队",
@@ -2860,8 +2841,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-15",
                                                                              "durationSec":  "209",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/ca608bfc8eef6ab7a4a1abc134dd46c01fba1868.jpg",
-                                                                         "firstSeen":  "2026-11-16"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/ca608bfc8eef6ab7a4a1abc134dd46c01fba1868.jpg",
+                                                                             "firstSeen":  "2026-11-16"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-15",
+                                                          "opp":  "",
+                                                          "label":  "11-15 · 集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1Bnss6AEiB",
+                                                                             "title":  "昂斯坦在巴萨竞技的首秀",
+                                                                             "channel":  "Leo-Sana",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-15",
+                                                                             "durationSec":  "209",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/770c4c94aa3dcee3d82b8b58807387942d62b612.jpg",
+                                                                             "firstSeen":  "2026-11-23"
                                                                          }
                                                                      ]
                                                       }
@@ -2881,27 +2881,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-25",
                                                                              "durationSec":  "68",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/35af454311f021b8eeadd525999774cf16feeaa8.jpg",
-                                                                         "firstSeen":  "2026-11-26"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-11-22",
-                                                          "opp":  "",
-                                                          "label":  "11-22 · 季前赛/友谊赛",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV1SXyVzJEPR",
-                                                                             "title":  "巴萨 B 队中卫 坎波斯 本场集锦",
-                                                                             "channel":  "13站一直吞我評論",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-22",
-                                                                             "durationSec":  "284",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/05ded53712badfa517468f48862b6862381ec954.jpg",
-                                                                         "firstSeen":  "2026-11-22"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/35af454311f021b8eeadd525999774cf16feeaa8.jpg",
+                                                                             "firstSeen":  "2026-11-26"
                                                                          }
                                                                      ]
                                                       },
@@ -2919,8 +2900,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-22",
                                                                              "durationSec":  "284",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/2b0b9b2e7b824364c024adab8e08690851f24d22.jpg",
-                                                                         "firstSeen":  "2026-11-23"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/2b0b9b2e7b824364c024adab8e08690851f24d22.jpg",
+                                                                             "firstSeen":  "2026-11-23"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-22",
+                                                          "opp":  "",
+                                                          "label":  "11-22 · 季前赛/友谊赛",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1SXyVzJEPR",
+                                                                             "title":  "巴萨 B 队中卫 坎波斯 本场集锦",
+                                                                             "channel":  "13站一直吞我評論",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-22",
+                                                                             "durationSec":  "284",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/05ded53712badfa517468f48862b6862381ec954.jpg",
+                                                                             "firstSeen":  "2026-11-22"
                                                                          }
                                                                      ]
                                                       },
@@ -2936,8 +2936,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-21",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-22"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-22"
                                                                          }
                                                                      ]
                                                       },
@@ -2955,8 +2955,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-10-27",
                                                                              "durationSec":  "436",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/ee3c446e429be566c762aef4ad05418d06277397.jpg",
-                                                                         "firstSeen":  "2026-11-11"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/ee3c446e429be566c762aef4ad05418d06277397.jpg",
+                                                                             "firstSeen":  "2026-11-11"
                                                                          }
                                                                      ]
                                                       }
@@ -2976,8 +2976,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-15",
                                                                              "durationSec":  "187",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/b76e1efb4384af5c4da9443972a191c009a4a9bb.jpg",
-                                                                         "firstSeen":  "2026-11-23"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/b76e1efb4384af5c4da9443972a191c009a4a9bb.jpg",
+                                                                             "firstSeen":  "2026-11-23"
                                                                          }
                                                                      ]
                                                       },
@@ -2993,8 +2993,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-14",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-15"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-15"
                                                                          }
                                                                      ]
                                                       },
@@ -3010,8 +3010,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-08",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-11"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-11"
                                                                          }
                                                                      ]
                                                       },
@@ -3027,8 +3027,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-31",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-03"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-03"
                                                                          }
                                                                      ]
                                                       },
@@ -3044,8 +3044,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-17",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-10-20"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-10-20"
                                                                          }
                                                                      ]
                                                       },
@@ -3061,8 +3061,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-10",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-10-11"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-10-11"
                                                                          }
                                                                      ]
                                                       },
@@ -3078,8 +3078,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-09-13",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-09-14"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-09-14"
                                                                          }
                                                                      ]
                                                       },
@@ -3097,8 +3097,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-01",
                                                                              "durationSec":  "581",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/2e919acf563c6243ad04b42eb812ea8a3b4a1bec.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/2e919acf563c6243ad04b42eb812ea8a3b4a1bec.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       },
@@ -3116,13 +3116,30 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-08-31",
                                                                              "durationSec":  "236",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/cccdb4215b6af493b4300b9d43af63e059b59d1a.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/cccdb4215b6af493b4300b9d43af63e059b59d1a.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       }
                                                   ],
                                  "sf:b:1973312":  [
+                                                      {
+                                                          "date":  "2026-12-20",
+                                                          "opp":  "Calamocha",
+                                                          "label":  "vs Calamocha · 12-20",
+                                                          "matchKey":  "sfb:16845000",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "qHzDbX6DZBQ",
+                                                                             "title":  "Orian Goren vs Calamocha",
+                                                                             "channel":  "ArsenKveFCB",
+                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                             "published":  "2026-12-20",
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-12-21"
+                                                                         }
+                                                                     ]
+                                                      },
                                                       {
                                                           "date":  "2026-12-20",
                                                           "opp":  "",
@@ -3137,25 +3154,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-20",
                                                                              "durationSec":  "182",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/b939054c7ba5d5e1063eb47f0110b5bbfe238929.jpg",
-                                                                         "firstSeen":  "2026-12-21"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-20",
-                                                          "opp":  "Calamocha",
-                                                          "label":  "vs Calamocha · 12-20",
-                                                          "matchKey":  "sfb:16845000",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "qHzDbX6DZBQ",
-                                                                             "title":  "Orian Goren vs Calamocha",
-                                                                             "channel":  "ArsenKveFCB",
-                                                                             "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                             "published":  "2026-12-20",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-12-21"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/b939054c7ba5d5e1063eb47f0110b5bbfe238929.jpg",
+                                                                             "firstSeen":  "2026-12-21"
                                                                          }
                                                                      ]
                                                       },
@@ -3173,8 +3173,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-14",
                                                                              "durationSec":  "146",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/b92923b07cb4e9375be4dc6959000b48b2158b64.jpg",
-                                                                         "firstSeen":  "2026-12-15"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/b92923b07cb4e9375be4dc6959000b48b2158b64.jpg",
+                                                                             "firstSeen":  "2026-12-15"
                                                                          }
                                                                      ]
                                                       },
@@ -3190,8 +3190,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-12-13",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-12-15"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-12-15"
                                                                          }
                                                                      ]
                                                       },
@@ -3209,8 +3209,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-22",
                                                                              "durationSec":  "185",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/16d53994ef894adafc7f997d3ad27930be99e8fa.jpg",
-                                                                         "firstSeen":  "2026-11-23"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/16d53994ef894adafc7f997d3ad27930be99e8fa.jpg",
+                                                                             "firstSeen":  "2026-11-23"
                                                                          }
                                                                      ]
                                                       },
@@ -3226,8 +3226,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-21",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-22"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-22"
                                                                          }
                                                                      ]
                                                       },
@@ -3243,8 +3243,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-08",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-09"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-09"
                                                                          }
                                                                      ]
                                                       }
@@ -3264,32 +3264,13 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-07",
                                                                              "durationSec":  "351",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/49ec96d5ea7911adbb0cbdf49da7d36378123b59.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/49ec96d5ea7911adbb0cbdf49da7d36378123b59.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       }
                                                   ],
                                  "sf:b:2076869":  [
-                                                      {
-                                                          "date":  "2026-11-15",
-                                                          "opp":  "",
-                                                          "label":  "11-15 · 个人集锦",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV1fEss6YEn5",
-                                                                             "title":  "又是一场个人表现非常好的比赛，加里巴对阵赫罗纳个人集锦",
-                                                                             "channel":  "Leo-Sana",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-11-15",
-                                                                             "durationSec":  "293",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/1312abe814a31265962d0edee9cae07f6de6d95c.jpg",
-                                                                         "firstSeen":  "2026-11-23"
-                                                                         }
-                                                                     ]
-                                                      },
                                                       {
                                                           "date":  "2026-11-15",
                                                           "opp":  "赫罗纳b队",
@@ -3304,8 +3285,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-15",
                                                                              "durationSec":  "293",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/bd72c6e233cf3a9d11f2d5b997772834bb09589c.jpg",
-                                                                         "firstSeen":  "2026-11-16"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/bd72c6e233cf3a9d11f2d5b997772834bb09589c.jpg",
+                                                                             "firstSeen":  "2026-11-16"
                                                                          },
                                                                          {
                                                                              "videoId":  "3g-SIfz6UiA",
@@ -3313,8 +3294,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-15",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-16"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-16"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-15",
+                                                          "opp":  "",
+                                                          "label":  "11-15 · 个人集锦",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1fEss6YEn5",
+                                                                             "title":  "又是一场个人表现非常好的比赛，加里巴对阵赫罗纳个人集锦",
+                                                                             "channel":  "Leo-Sana",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-15",
+                                                                             "durationSec":  "293",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/1312abe814a31265962d0edee9cae07f6de6d95c.jpg",
+                                                                             "firstSeen":  "2026-11-23"
                                                                          }
                                                                      ]
                                                       },
@@ -3332,8 +3332,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-10-18",
                                                                              "durationSec":  "335",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/4406e792a1af7afba048e78ba9853e9efcd71470.jpg",
-                                                                         "firstSeen":  "2026-10-20"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/4406e792a1af7afba048e78ba9853e9efcd71470.jpg",
+                                                                             "firstSeen":  "2026-10-20"
                                                                          }
                                                                      ]
                                                       },
@@ -3351,8 +3351,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-10-11",
                                                                              "durationSec":  "336",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/c078ed7dca7ce36d9dbfb1f80a4d0e02e3f5f0f2.jpg",
-                                                                         "firstSeen":  "2026-10-12"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/c078ed7dca7ce36d9dbfb1f80a4d0e02e3f5f0f2.jpg",
+                                                                             "firstSeen":  "2026-10-12"
                                                                          }
                                                                      ]
                                                       },
@@ -3370,8 +3370,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-27",
                                                                              "durationSec":  "346",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/df9d608a113b4c68f0fc05fe3c1673ce981bd410.jpg",
-                                                                         "firstSeen":  "2026-09-28"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/df9d608a113b4c68f0fc05fe3c1673ce981bd410.jpg",
+                                                                             "firstSeen":  "2026-09-28"
                                                                          }
                                                                      ]
                                                       },
@@ -3389,8 +3389,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-24",
                                                                              "durationSec":  "225",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/6f0673da1e4ef0f0420dba59fc884c090c1e2dd5.jpg",
-                                                                         "firstSeen":  "2026-09-24"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/6f0673da1e4ef0f0420dba59fc884c090c1e2dd5.jpg",
+                                                                             "firstSeen":  "2026-09-24"
                                                                          }
                                                                      ]
                                                       },
@@ -3408,8 +3408,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-21",
                                                                              "durationSec":  "223",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/3ed65bf5ec4fb7899e84094fb7edab8594124792.jpg",
-                                                                         "firstSeen":  "2026-09-21"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/3ed65bf5ec4fb7899e84094fb7edab8594124792.jpg",
+                                                                             "firstSeen":  "2026-09-21"
                                                                          }
                                                                      ]
                                                       },
@@ -3427,8 +3427,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-07",
                                                                              "durationSec":  "295",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/0352b5797fce8ecf8dd408f1303474c658228930.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/0352b5797fce8ecf8dd408f1303474c658228930.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          },
                                                                          {
                                                                              "videoId":  "BV1gbbw6AE9p",
@@ -3438,8 +3438,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-07",
                                                                              "durationSec":  "295",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/a476ac04feace603f85bd1ca69adc74254af027c.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/a476ac04feace603f85bd1ca69adc74254af027c.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       },
@@ -3457,8 +3457,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-04",
                                                                              "durationSec":  "477",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/638931137f1c1ccd7327d8e6c8617fc5bffccd0c.jpg",
-                                                                         "firstSeen":  "2026-09-04"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/638931137f1c1ccd7327d8e6c8617fc5bffccd0c.jpg",
+                                                                             "firstSeen":  "2026-09-04"
                                                                          }
                                                                      ]
                                                       },
@@ -3476,8 +3476,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-03",
                                                                              "durationSec":  "225",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/450995a103f5bf8ebc0eae4258e27e99de7774d1.jpg",
-                                                                         "firstSeen":  "2026-09-03"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/450995a103f5bf8ebc0eae4258e27e99de7774d1.jpg",
+                                                                             "firstSeen":  "2026-09-03"
                                                                          }
                                                                      ]
                                                       }
@@ -3495,8 +3495,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-10",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-10-11"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-10-11"
                                                                          }
                                                                      ]
                                                       },
@@ -3512,8 +3512,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-09-26",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-09-28"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-09-28"
                                                                          }
                                                                      ]
                                                       }
@@ -3533,8 +3533,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-08",
                                                                              "durationSec":  "124",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/c8f0fb37036c80ca17b5680de66db6716c5103e6.jpg",
-                                                                         "firstSeen":  "2026-12-22"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/c8f0fb37036c80ca17b5680de66db6716c5103e6.jpg",
+                                                                             "firstSeen":  "2026-12-22"
                                                                          }
                                                                      ]
                                                       },
@@ -3552,8 +3552,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-30",
                                                                              "durationSec":  "147",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/54ca684fded1b539bdb858fdc2244737e294678d.jpg",
-                                                                         "firstSeen":  "2026-12-01"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/54ca684fded1b539bdb858fdc2244737e294678d.jpg",
+                                                                             "firstSeen":  "2026-12-01"
                                                                          }
                                                                      ]
                                                       },
@@ -3571,8 +3571,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-26",
                                                                              "durationSec":  "156",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/d65f9c8f7e67e07d238847f07b156def8c047363.jpg",
-                                                                         "firstSeen":  "2026-11-27"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/d65f9c8f7e67e07d238847f07b156def8c047363.jpg",
+                                                                             "firstSeen":  "2026-11-27"
                                                                          }
                                                                      ]
                                                       },
@@ -3588,8 +3588,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-03",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-04"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-04"
                                                                          }
                                                                      ]
                                                       }
@@ -3609,8 +3609,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-14",
                                                                              "durationSec":  "297",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/91a438c668697844fc18ef4f1e00e98601b958cd.jpg",
-                                                                         "firstSeen":  "2026-12-22"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/91a438c668697844fc18ef4f1e00e98601b958cd.jpg",
+                                                                             "firstSeen":  "2026-12-22"
                                                                          }
                                                                      ]
                                                       },
@@ -3628,8 +3628,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-11",
                                                                              "durationSec":  "291",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e3a071d04a94b60c2cc4dc9dadbd8ef236e537b6.jpg",
-                                                                         "firstSeen":  "2026-12-12"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e3a071d04a94b60c2cc4dc9dadbd8ef236e537b6.jpg",
+                                                                             "firstSeen":  "2026-12-12"
                                                                          }
                                                                      ]
                                                       },
@@ -3647,8 +3647,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-08",
                                                                              "durationSec":  "252",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/a96612711cb9621ef75fbb47b04bebe71bef3b01.jpg",
-                                                                         "firstSeen":  "2026-12-22"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/a96612711cb9621ef75fbb47b04bebe71bef3b01.jpg",
+                                                                             "firstSeen":  "2026-12-22"
                                                                          }
                                                                      ]
                                                       },
@@ -3666,8 +3666,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-03",
                                                                              "durationSec":  "297",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/ff77608f6520213764d3aeb15ce47b6510d1925e.jpg",
-                                                                         "firstSeen":  "2026-12-03"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/ff77608f6520213764d3aeb15ce47b6510d1925e.jpg",
+                                                                             "firstSeen":  "2026-12-03"
                                                                          }
                                                                      ]
                                                       },
@@ -3685,8 +3685,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-27",
                                                                              "durationSec":  "133",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/a144b0e71ef80c2361c3d0d45b866c0608ba5ed0.jpg",
-                                                                         "firstSeen":  "2026-11-27"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/a144b0e71ef80c2361c3d0d45b866c0608ba5ed0.jpg",
+                                                                             "firstSeen":  "2026-11-27"
                                                                          }
                                                                      ]
                                                       },
@@ -3702,8 +3702,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-03",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-04"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-04"
                                                                          }
                                                                      ]
                                                       },
@@ -3719,8 +3719,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-20",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-10-21"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-10-21"
                                                                          }
                                                                      ]
                                                       },
@@ -3736,8 +3736,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-10-11",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-10-12"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-10-12"
                                                                          }
                                                                      ]
                                                       },
@@ -3755,8 +3755,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-09-07",
                                                                              "durationSec":  "132",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/d8b228ccec9f228ea03be0cbccfb82cce6520aad.jpg",
-                                                                         "firstSeen":  "2026-09-09"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/d8b228ccec9f228ea03be0cbccfb82cce6520aad.jpg",
+                                                                             "firstSeen":  "2026-09-09"
                                                                          }
                                                                      ]
                                                       }
@@ -3776,8 +3776,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-18",
                                                                              "durationSec":  "251",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/ddbd3fab64694cb83bde5d9002a80d5f26814bcb.jpg",
-                                                                         "firstSeen":  "2026-11-19"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/ddbd3fab64694cb83bde5d9002a80d5f26814bcb.jpg",
+                                                                             "firstSeen":  "2026-11-19"
                                                                          }
                                                                      ]
                                                       },
@@ -3795,8 +3795,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-08",
                                                                              "durationSec":  "188",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/8f79869332c22aaae8c8d1c6d11a754eb486cb3c.jpg",
-                                                                         "firstSeen":  "2026-11-09"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/8f79869332c22aaae8c8d1c6d11a754eb486cb3c.jpg",
+                                                                             "firstSeen":  "2026-11-09"
                                                                          },
                                                                          {
                                                                              "videoId":  "K-25s4vy3Cc",
@@ -3804,8 +3804,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "channel":  "ArsenKveFCB",
                                                                              "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                              "published":  "2026-11-08",
-                                                                             "durationSec":  "",
-                                                                         "firstSeen":  "2026-11-11"
+                                                                             "durationSec":  "",
+                                                                             "firstSeen":  "2026-11-11"
                                                                          }
                                                                      ]
                                                       }
@@ -3825,27 +3825,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-20",
                                                                              "durationSec":  "109",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/bdcd84399de06bc47f16ddc9783588ad3618e1d3.jpg",
-                                                                         "firstSeen":  "2026-12-21"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-14",
-                                                          "opp":  "雷乌斯",
-                                                          "label":  "vs 雷乌斯 · 12-14",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV13bCQz4EmR",
-                                                                             "title":  "冈萨雷斯VS雷乌斯",
-                                                                             "channel":  "口菐",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-12-14",
-                                                                             "durationSec":  "158",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/04dd4a4cab8d63e5aad66a956e553b4c598f5092.jpg",
-                                                                         "firstSeen":  "2026-12-14"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/bdcd84399de06bc47f16ddc9783588ad3618e1d3.jpg",
+                                                                             "firstSeen":  "2026-12-21"
                                                                          }
                                                                      ]
                                                       },
@@ -3863,8 +3844,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-14",
                                                                              "durationSec":  "158",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/1a1b6efd43a37e21bbb21c6308f35514fd028e73.jpg",
-                                                                         "firstSeen":  "2026-12-14"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/1a1b6efd43a37e21bbb21c6308f35514fd028e73.jpg",
+                                                                             "firstSeen":  "2026-12-14"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-12-14",
+                                                          "opp":  "雷乌斯",
+                                                          "label":  "vs 雷乌斯 · 12-14",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV13bCQz4EmR",
+                                                                             "title":  "冈萨雷斯VS雷乌斯",
+                                                                             "channel":  "口菐",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-12-14",
+                                                                             "durationSec":  "158",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/04dd4a4cab8d63e5aad66a956e553b4c598f5092.jpg",
+                                                                             "firstSeen":  "2026-12-14"
                                                                          }
                                                                      ]
                                                       },
@@ -3882,8 +3882,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-13",
                                                                              "durationSec":  "32",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/942d42f0499aa35bc0947ff374518439232c6926.jpg",
-                                                                         "firstSeen":  "2026-12-14"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/942d42f0499aa35bc0947ff374518439232c6926.jpg",
+                                                                             "firstSeen":  "2026-12-14"
                                                                          },
                                                                          {
                                                                              "videoId":  "BV1FmCmzZET3",
@@ -3893,27 +3893,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-13",
                                                                              "durationSec":  "31",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg",
-                                                                         "firstSeen":  "2026-12-14"
-                                                                         }
-                                                                     ]
-                                                      },
-                                                      {
-                                                          "date":  "2026-12-06",
-                                                          "opp":  "",
-                                                          "label":  "12-06 · 季前赛/友谊赛",
-                                                          "matchKey":  "",
-                                                          "videos":  [
-                                                                         {
-                                                                             "videoId":  "BV12ZCTzZEtH",
-                                                                             "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
-                                                                             "channel":  "13站一直吞我評論",
-                                                                             "channelId":  "",
-                                                                             "published":  "2026-12-06",
-                                                                             "durationSec":  "145",
-                                                                             "site":  "bili",
-                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/15262eda87b41b314201e140e667261f9c5e3bb4.jpg",
-                                                                         "firstSeen":  "2026-12-06"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg",
+                                                                             "firstSeen":  "2026-12-14"
                                                                          }
                                                                      ]
                                                       },
@@ -3931,27 +3912,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-12-06",
                                                                              "durationSec":  "145",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg",
-                                                                         "firstSeen":  "2026-12-06"
+                                                                             "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg",
+                                                                             "firstSeen":  "2026-12-06"
                                                                          }
                                                                      ]
                                                       },
                                                       {
-                                                          "date":  "2026-11-29",
+                                                          "date":  "2026-12-06",
                                                           "opp":  "",
-                                                          "label":  "11-29 · 季前赛/友谊赛",
+                                                          "label":  "12-06 · 季前赛/友谊赛",
                                                           "matchKey":  "",
                                                           "videos":  [
                                                                          {
-                                                                             "videoId":  "BV1zw15zTEKr",
+                                                                             "videoId":  "BV12ZCTzZEtH",
                                                                              "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
                                                                              "channel":  "13站一直吞我評論",
                                                                              "channelId":  "",
-                                                                             "published":  "2026-11-29",
-                                                                             "durationSec":  "165",
+                                                                             "published":  "2026-12-06",
+                                                                             "durationSec":  "145",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/5e968e8708cb50789f2417299bb9284dc45ce934.jpg",
-                                                                         "firstSeen":  "2026-11-29"
+                                                                             "pic":  "https://i1.hdslb.com/bfs/archive/15262eda87b41b314201e140e667261f9c5e3bb4.jpg",
+                                                                             "firstSeen":  "2026-12-06"
                                                                          }
                                                                      ]
                                                       },
@@ -3969,8 +3950,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-29",
                                                                              "durationSec":  "165",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/d3b9d9d514c44b35555817ee91dc7a6cdd15fb07.jpg",
-                                                                         "firstSeen":  "2026-11-29"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/d3b9d9d514c44b35555817ee91dc7a6cdd15fb07.jpg",
+                                                                             "firstSeen":  "2026-11-29"
+                                                                         }
+                                                                     ]
+                                                      },
+                                                      {
+                                                          "date":  "2026-11-29",
+                                                          "opp":  "",
+                                                          "label":  "11-29 · 季前赛/友谊赛",
+                                                          "matchKey":  "",
+                                                          "videos":  [
+                                                                         {
+                                                                             "videoId":  "BV1zw15zTEKr",
+                                                                             "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
+                                                                             "channel":  "13站一直吞我評論",
+                                                                             "channelId":  "",
+                                                                             "published":  "2026-11-29",
+                                                                             "durationSec":  "165",
+                                                                             "site":  "bili",
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/5e968e8708cb50789f2417299bb9284dc45ce934.jpg",
+                                                                             "firstSeen":  "2026-11-29"
                                                                          }
                                                                      ]
                                                       },
@@ -3988,8 +3988,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                              "published":  "2026-11-15",
                                                                              "durationSec":  "260",
                                                                              "site":  "bili",
-                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/bd5fc58c5a4eaade1f212e5a1e62c064780db8b0.jpg",
-                                                                         "firstSeen":  "2026-11-22"
+                                                                             "pic":  "https://i2.hdslb.com/bfs/archive/bd5fc58c5a4eaade1f212e5a1e62c064780db8b0.jpg",
+                                                                             "firstSeen":  "2026-11-22"
                                                                          }
                                                                      ]
                                                       }
@@ -4007,8 +4007,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-18",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-20"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-20"
                                                                            }
                                                                        ]
                                                         }
@@ -4026,8 +4026,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-16",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-17"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-17"
                                                                            }
                                                                        ]
                                                         }
@@ -4047,8 +4047,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-09-12",
                                                                                "durationSec":  "222",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/90204a579d78de8a3737fa52d59dac9300c127e1.jpg",
-                                                                           "firstSeen":  "2026-09-13"
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/90204a579d78de8a3737fa52d59dac9300c127e1.jpg",
+                                                                               "firstSeen":  "2026-09-13"
                                                                            }
                                                                        ]
                                                         }
@@ -4066,8 +4066,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-03",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-04"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-04"
                                                                            }
                                                                        ]
                                                         }
@@ -4087,8 +4087,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-09-07",
                                                                                "durationSec":  "372",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/740422f8ede26952fafe74ab91fd2ade6d8a3ca8.jpg",
-                                                                           "firstSeen":  "2026-09-09"
+                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/740422f8ede26952fafe74ab91fd2ade6d8a3ca8.jpg",
+                                                                               "firstSeen":  "2026-09-09"
                                                                            }
                                                                        ]
                                                         }
@@ -4106,8 +4106,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-08-14",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-08-20"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-08-20"
                                                                            }
                                                                        ]
                                                         }
@@ -4127,8 +4127,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-08",
                                                                                "durationSec":  "124",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/c8f0fb37036c80ca17b5680de66db6716c5103e6.jpg",
-                                                                           "firstSeen":  "2026-12-22"
+                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/c8f0fb37036c80ca17b5680de66db6716c5103e6.jpg",
+                                                                               "firstSeen":  "2026-12-22"
                                                                            }
                                                                        ]
                                                         },
@@ -4146,8 +4146,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-11-30",
                                                                                "durationSec":  "147",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/54ca684fded1b539bdb858fdc2244737e294678d.jpg",
-                                                                           "firstSeen":  "2026-12-01"
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/54ca684fded1b539bdb858fdc2244737e294678d.jpg",
+                                                                               "firstSeen":  "2026-12-01"
                                                                            }
                                                                        ]
                                                         },
@@ -4165,8 +4165,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-11-26",
                                                                                "durationSec":  "156",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/d65f9c8f7e67e07d238847f07b156def8c047363.jpg",
-                                                                           "firstSeen":  "2026-11-27"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/d65f9c8f7e67e07d238847f07b156def8c047363.jpg",
+                                                                               "firstSeen":  "2026-11-27"
                                                                            }
                                                                        ]
                                                         }
@@ -4186,8 +4186,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-14",
                                                                                "durationSec":  "297",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/91a438c668697844fc18ef4f1e00e98601b958cd.jpg",
-                                                                           "firstSeen":  "2026-12-22"
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/91a438c668697844fc18ef4f1e00e98601b958cd.jpg",
+                                                                               "firstSeen":  "2026-12-22"
                                                                            }
                                                                        ]
                                                         },
@@ -4205,8 +4205,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-11",
                                                                                "durationSec":  "291",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/e3a071d04a94b60c2cc4dc9dadbd8ef236e537b6.jpg",
-                                                                           "firstSeen":  "2026-12-12"
+                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/e3a071d04a94b60c2cc4dc9dadbd8ef236e537b6.jpg",
+                                                                               "firstSeen":  "2026-12-12"
                                                                            }
                                                                        ]
                                                         },
@@ -4224,8 +4224,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-08",
                                                                                "durationSec":  "252",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/a96612711cb9621ef75fbb47b04bebe71bef3b01.jpg",
-                                                                           "firstSeen":  "2026-12-22"
+                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/a96612711cb9621ef75fbb47b04bebe71bef3b01.jpg",
+                                                                               "firstSeen":  "2026-12-22"
                                                                            }
                                                                        ]
                                                         },
@@ -4243,8 +4243,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-03",
                                                                                "durationSec":  "297",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/ff77608f6520213764d3aeb15ce47b6510d1925e.jpg",
-                                                                           "firstSeen":  "2026-12-03"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/ff77608f6520213764d3aeb15ce47b6510d1925e.jpg",
+                                                                               "firstSeen":  "2026-12-03"
                                                                            }
                                                                        ]
                                                         },
@@ -4262,8 +4262,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-11-27",
                                                                                "durationSec":  "133",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/a144b0e71ef80c2361c3d0d45b866c0608ba5ed0.jpg",
-                                                                           "firstSeen":  "2026-11-27"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/a144b0e71ef80c2361c3d0d45b866c0608ba5ed0.jpg",
+                                                                               "firstSeen":  "2026-11-27"
                                                                            }
                                                                        ]
                                                         },
@@ -4281,8 +4281,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-09-07",
                                                                                "durationSec":  "132",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/d8b228ccec9f228ea03be0cbccfb82cce6520aad.jpg",
-                                                                           "firstSeen":  "2026-09-09"
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/d8b228ccec9f228ea03be0cbccfb82cce6520aad.jpg",
+                                                                               "firstSeen":  "2026-09-09"
                                                                            }
                                                                        ]
                                                         }
@@ -4300,8 +4300,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-09-15",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-09-16"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-09-16"
                                                                            }
                                                                        ]
                                                         }
@@ -4319,8 +4319,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-09-22",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-09-23"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-09-23"
                                                                            }
                                                                        ]
                                                         }
@@ -4338,8 +4338,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-31",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-11-01"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-11-01"
                                                                            }
                                                                        ]
                                                         },
@@ -4355,8 +4355,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-17",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-20"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-20"
                                                                            }
                                                                        ]
                                                         },
@@ -4372,8 +4372,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-09-13",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-09-14"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-09-14"
                                                                            }
                                                                        ]
                                                         }
@@ -4391,8 +4391,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-31",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-11-01"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-11-01"
                                                                            }
                                                                        ]
                                                         },
@@ -4408,8 +4408,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-08-12",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-08-20"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-08-20"
                                                                            }
                                                                        ]
                                                         }
@@ -4427,8 +4427,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-03",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-04"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-04"
                                                                            }
                                                                        ]
                                                         }
@@ -4446,8 +4446,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-31",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-11-01"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-11-01"
                                                                            }
                                                                        ]
                                                         },
@@ -4463,8 +4463,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-20",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-21"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-21"
                                                                            }
                                                                        ]
                                                         },
@@ -4480,8 +4480,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-17",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-20"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-20"
                                                                            }
                                                                        ]
                                                         },
@@ -4497,8 +4497,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-09-13",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-09-14"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-09-14"
                                                                            }
                                                                        ]
                                                         },
@@ -4514,8 +4514,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-09-10",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-09-13"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-09-13"
                                                                            }
                                                                        ]
                                                         },
@@ -4531,8 +4531,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-09-03",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-09-13"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-09-13"
                                                                            }
                                                                        ]
                                                         }
@@ -4550,8 +4550,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-12-20",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-12-21"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-12-21"
                                                                            },
                                                                            {
                                                                                "videoId":  "BV1aoU9zCEwh",
@@ -4561,27 +4561,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-20",
                                                                                "durationSec":  "109",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/bdcd84399de06bc47f16ddc9783588ad3618e1d3.jpg",
-                                                                           "firstSeen":  "2026-12-21"
-                                                                           }
-                                                                       ]
-                                                        },
-                                                        {
-                                                            "date":  "2026-12-14",
-                                                            "opp":  "雷乌斯",
-                                                            "label":  "vs 雷乌斯 · 12-14",
-                                                            "matchKey":  "",
-                                                            "videos":  [
-                                                                           {
-                                                                               "videoId":  "BV13bCQz4EmR",
-                                                                               "title":  "冈萨雷斯VS雷乌斯",
-                                                                               "channel":  "口菐",
-                                                                               "channelId":  "",
-                                                                               "published":  "2026-12-14",
-                                                                               "durationSec":  "158",
-                                                                               "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/04dd4a4cab8d63e5aad66a956e553b4c598f5092.jpg",
-                                                                           "firstSeen":  "2026-12-14"
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/bdcd84399de06bc47f16ddc9783588ad3618e1d3.jpg",
+                                                                               "firstSeen":  "2026-12-21"
                                                                            }
                                                                        ]
                                                         },
@@ -4599,8 +4580,44 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-14",
                                                                                "durationSec":  "158",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/1a1b6efd43a37e21bbb21c6308f35514fd028e73.jpg",
-                                                                           "firstSeen":  "2026-12-14"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/1a1b6efd43a37e21bbb21c6308f35514fd028e73.jpg",
+                                                                               "firstSeen":  "2026-12-14"
+                                                                           }
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "date":  "2026-12-14",
+                                                            "opp":  "雷乌斯",
+                                                            "label":  "vs 雷乌斯 · 12-14",
+                                                            "matchKey":  "",
+                                                            "videos":  [
+                                                                           {
+                                                                               "videoId":  "BV13bCQz4EmR",
+                                                                               "title":  "冈萨雷斯VS雷乌斯",
+                                                                               "channel":  "口菐",
+                                                                               "channelId":  "",
+                                                                               "published":  "2026-12-14",
+                                                                               "durationSec":  "158",
+                                                                               "site":  "bili",
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/04dd4a4cab8d63e5aad66a956e553b4c598f5092.jpg",
+                                                                               "firstSeen":  "2026-12-14"
+                                                                           }
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "date":  "2026-12-13",
+                                                            "opp":  "Reus",
+                                                            "label":  "vs Reus · 12-13",
+                                                            "matchKey":  "sfb:16742177",
+                                                            "videos":  [
+                                                                           {
+                                                                               "videoId":  "A5sk6hzYefA",
+                                                                               "title":  "Alex Gonzalez vs Reus",
+                                                                               "channel":  "ArsenKveFCB",
+                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
+                                                                               "published":  "2026-12-13",
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-12-15"
                                                                            }
                                                                        ]
                                                         },
@@ -4618,8 +4635,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-13",
                                                                                "durationSec":  "32",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/942d42f0499aa35bc0947ff374518439232c6926.jpg",
-                                                                           "firstSeen":  "2026-12-14"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/942d42f0499aa35bc0947ff374518439232c6926.jpg",
+                                                                               "firstSeen":  "2026-12-14"
                                                                            },
                                                                            {
                                                                                "videoId":  "BV1FmCmzZET3",
@@ -4629,44 +4646,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-13",
                                                                                "durationSec":  "31",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg",
-                                                                           "firstSeen":  "2026-12-14"
-                                                                           }
-                                                                       ]
-                                                        },
-                                                        {
-                                                            "date":  "2026-12-13",
-                                                            "opp":  "Reus",
-                                                            "label":  "vs Reus · 12-13",
-                                                            "matchKey":  "sfb:16742177",
-                                                            "videos":  [
-                                                                           {
-                                                                               "videoId":  "A5sk6hzYefA",
-                                                                               "title":  "Alex Gonzalez vs Reus",
-                                                                               "channel":  "ArsenKveFCB",
-                                                                               "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
-                                                                               "published":  "2026-12-13",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-12-15"
-                                                                           }
-                                                                       ]
-                                                        },
-                                                        {
-                                                            "date":  "2026-12-06",
-                                                            "opp":  "埃布罗",
-                                                            "label":  "vs 埃布罗 · 12-06",
-                                                            "matchKey":  "",
-                                                            "videos":  [
-                                                                           {
-                                                                               "videoId":  "BV15CCTzuEoS",
-                                                                               "title":  "冈萨雷斯VS埃布罗",
-                                                                               "channel":  "口菐",
-                                                                               "channelId":  "",
-                                                                               "published":  "2026-12-06",
-                                                                               "durationSec":  "145",
-                                                                               "site":  "bili",
-                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg",
-                                                                           "firstSeen":  "2026-12-06"
+                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/e6e287c8f32361bf031ea2ce0c20ff1fe60415be.jpg",
+                                                                               "firstSeen":  "2026-12-14"
                                                                            }
                                                                        ]
                                                         },
@@ -4684,8 +4665,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-12-06",
                                                                                "durationSec":  "145",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/15262eda87b41b314201e140e667261f9c5e3bb4.jpg",
-                                                                           "firstSeen":  "2026-12-06"
+                                                                               "pic":  "https://i1.hdslb.com/bfs/archive/15262eda87b41b314201e140e667261f9c5e3bb4.jpg",
+                                                                               "firstSeen":  "2026-12-06"
+                                                                           }
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "date":  "2026-12-06",
+                                                            "opp":  "埃布罗",
+                                                            "label":  "vs 埃布罗 · 12-06",
+                                                            "matchKey":  "",
+                                                            "videos":  [
+                                                                           {
+                                                                               "videoId":  "BV15CCTzuEoS",
+                                                                               "title":  "冈萨雷斯VS埃布罗",
+                                                                               "channel":  "口菐",
+                                                                               "channelId":  "",
+                                                                               "published":  "2026-12-06",
+                                                                               "durationSec":  "145",
+                                                                               "site":  "bili",
+                                                                               "pic":  "https://i0.hdslb.com/bfs/archive/42228d30e49d0a91ee1a90e680f0640e605bcc55.jpg",
+                                                                               "firstSeen":  "2026-12-06"
                                                                            }
                                                                        ]
                                                         },
@@ -4701,27 +4701,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-12-05",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-12-06"
-                                                                           }
-                                                                       ]
-                                                        },
-                                                        {
-                                                            "date":  "2026-11-29",
-                                                            "opp":  "",
-                                                            "label":  "11-29 · 季前赛/友谊赛",
-                                                            "matchKey":  "",
-                                                            "videos":  [
-                                                                           {
-                                                                               "videoId":  "BV1zw15zTEKr",
-                                                                               "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
-                                                                               "channel":  "13站一直吞我評論",
-                                                                               "channelId":  "",
-                                                                               "published":  "2026-11-29",
-                                                                               "durationSec":  "165",
-                                                                               "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/5e968e8708cb50789f2417299bb9284dc45ce934.jpg",
-                                                                           "firstSeen":  "2026-11-29"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-12-06"
                                                                            }
                                                                        ]
                                                         },
@@ -4739,8 +4720,27 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "published":  "2026-11-29",
                                                                                "durationSec":  "165",
                                                                                "site":  "bili",
-                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/d3b9d9d514c44b35555817ee91dc7a6cdd15fb07.jpg",
-                                                                           "firstSeen":  "2026-11-29"
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/d3b9d9d514c44b35555817ee91dc7a6cdd15fb07.jpg",
+                                                                               "firstSeen":  "2026-11-29"
+                                                                           }
+                                                                       ]
+                                                        },
+                                                        {
+                                                            "date":  "2026-11-29",
+                                                            "opp":  "",
+                                                            "label":  "11-29 · 季前赛/友谊赛",
+                                                            "matchKey":  "",
+                                                            "videos":  [
+                                                                           {
+                                                                               "videoId":  "BV1zw15zTEKr",
+                                                                               "title":  "巴萨 B 队 冈萨雷斯 本场集锦",
+                                                                               "channel":  "13站一直吞我評論",
+                                                                               "channelId":  "",
+                                                                               "published":  "2026-11-29",
+                                                                               "durationSec":  "165",
+                                                                               "site":  "bili",
+                                                                               "pic":  "https://i2.hdslb.com/bfs/archive/5e968e8708cb50789f2417299bb9284dc45ce934.jpg",
+                                                                               "firstSeen":  "2026-11-29"
                                                                            }
                                                                        ]
                                                         }
@@ -4758,8 +4758,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-12-08",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-12-09"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-12-09"
                                                                            }
                                                                        ]
                                                         }
@@ -4777,8 +4777,8 @@ window.DQD_VIDEOS_CACHE = {
                                                                                "channel":  "ArsenKveFCB",
                                                                                "channelId":  "UCr2uNP7zoEGQmiOaQ-ebNXQ",
                                                                                "published":  "2026-10-06",
-                                                                               "durationSec":  "",
-                                                                           "firstSeen":  "2026-10-07"
+                                                                               "durationSec":  "",
+                                                                               "firstSeen":  "2026-10-07"
                                                                            }
                                                                        ]
                                                         }

@@ -1,13 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-26 10:05:13 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-26 21:04:05 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-26 10:05:13",
+    "updated":  "2026-12-26 21:04:05",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137827972", "title":  "El Barça pone rumbo a Gran Canaria para volver a soñar con LaLiga FC Futures",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-pone-rumbo-gran-canaria-137827972", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9fb1fc05-d216-46f8-b67e-fd70e6c0eae3_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137719921", "title":  "¿Qué le pasa al Juvenil A del Barça? Las respuestas a una situación extraña",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/le-pasa-juvenil-barca-respuestas-137719921", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b10d040f-fb4b-42cf-b251-a1ed3d2023ae_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b10d040f-fb4b-42cf-b251-a1ed3d2023ae_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137719894", "title":  "Héctor Asumu, la bestia de La Masia que sigue dando que hablar",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hector-asumu-bestia-masia-sigue-137719894", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136828254", "title":  "Así ha sido el Sabah - FC Barcelona de la jornada 5 de la fase de liga de la Youth League",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-directo-youth-136828254", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/7f47f7b3-c45e-45d6-b0bb-d3689c19ee77_16-9-discover-aspect-ratio_640w_0_x715y171.webp" },
-        {
-            "id":  "136825963", "title":  "Dónde ver el Sabah - FC Barcelona de la Youth League por TV y en directo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ver-sabah-fc-barcelona-youth-136825963", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4dc53a0c-3284-42c8-ab1c-210832c00cc8_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/7f47f7b3-c45e-45d6-b0bb-d3689c19ee77_16-9-discover-aspect-ratio_640w_0_x715y171.webp" }
     ]
 };

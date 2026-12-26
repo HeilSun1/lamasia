@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-26 10:05:14 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-26 21:04:09 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-26 10:05:14",
+    "updated":  "2026-12-26 21:04:09",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266891/promesas-barca-seguir-2027.html", "title":  "Las promesas del Barça a seguir en este 2027",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261226/1004266891/promesas-barca-seguir-2027.html", "time":  "2026-12-26 18:19",
+            "tag":  "Año memorable", "img":  "https://imagenes2.mundodeportivo.com/files/article_main_microformat/uploads/2026/12/26/6b2f935fa8ea6.png" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266292/xavi-espart-navidad-familia-barca-cuna.html", "title":  "Xavi Espart: la Navidad, la familia y el Barça desde antes de la cuna",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261224/1004266292/xavi-espart-navidad-familia-barca-cuna.html", "time":  "2026-12-24 14:00",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255004/juvenil-barca-juega-youth-league-sabah.html", "title":  "El Juvenil A del Barça se la juega en Youth League ante el Sabah",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261125/1004255004/juvenil-barca-juega-youth-league-sabah.html", "time":  "2026-11-25 14:00",
-            "tag":  "Previo decisivo", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b05c8c7d357a.r_d.876-1173-8000.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004255028/albert-peris-nuevo-entrenador-juvenil-ojos-microscopicos.html", "title":  "Albert Peris, el nuevo entrenador del Juvenil A que tiene \"ojos microscópicos\"",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261124/1004255028/albert-peris-nuevo-entrenador-juvenil-ojos-microscopicos.html", "time":  "2026-11-25 03:01",
-            "tag":  "Nuevo entrenador", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/24/6b05cac816da8.jpeg" }
+            "tag":  "Previo decisivo", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/24/6b05c8c7d357a.r_d.876-1173-8000.jpeg" }
     ]
 };
