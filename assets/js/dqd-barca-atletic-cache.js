@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-26 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-26 20:12 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-26 21:00:31",
+    "updated":  "2026-12-26 20:12:32",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -1949,7 +1949,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7B/ChOxM1xC2N6AEWYMAAABPByVIVM465.png",
                                                                   "nationality_name":  "荷兰",
                                                                   "other_logo":  [
-
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
                                                                                  ],
                                                                   "person_en_name":  "Shane Kluivert",
                                                                   "person_id":  "50924320",
@@ -2567,7 +2567,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/75/ChOxM1xC2FSADy_DAAALaURezqo279.png",
                                                                   "nationality_name":  "厄瓜多尔",
                                                                   "other_logo":  [
-
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
                                                                                  ],
                                                                   "person_en_name":  "Josué Caicedo",
                                                                   "person_id":  "51234912",
@@ -3035,13 +3035,13 @@ window.DQD_BARCA_ATLETIC = {
                                ]
                },
     "injuries_map":  {
-                         "50924320":  {
-                                          "date_until":  "2026.12.24",
-                                          "date_from":  "2026.10.25",
-                                          "injury":  "腘绳肌损伤",
-                                          "days":  "62",
+                         "50991083":  {
+                                          "date_until":  "2026.12.21",
+                                          "date_from":  "2026.12.19",
+                                          "injury":  "腹股沟损伤",
+                                          "days":  "4",
                                           "status":  "ok",
-                                          "games_missed":  "9"
+                                          "games_missed":  ""
                                       },
                          "51009730":  {
                                           "date_until":  "2026.04.19",
@@ -3107,14 +3107,6 @@ window.DQD_BARCA_ATLETIC = {
                                           "status":  "ok",
                                           "games_missed":  ""
                                       },
-                         "50991083":  {
-                                          "date_until":  "2026.12.21",
-                                          "date_from":  "2026.12.19",
-                                          "injury":  "腹股沟损伤",
-                                          "days":  "4",
-                                          "status":  "ok",
-                                          "games_missed":  ""
-                                      },
                          "51038135":  {
                                           "date_until":  "2026.11.23",
                                           "date_from":  "2026.09.27",
@@ -3164,10 +3156,10 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "10"
                                       },
                          "51234912":  {
-                                          "date_until":  "2026.12.18",
-                                          "date_from":  "2026.11.21",
-                                          "injury":  "腘绳肌损伤",
-                                          "days":  "29",
+                                          "date_until":  "2026.10.07",
+                                          "date_from":  "2026.09.08",
+                                          "injury":  "肌肉损伤",
+                                          "days":  "31",
                                           "status":  "ok",
                                           "games_missed":  "4"
                                       },

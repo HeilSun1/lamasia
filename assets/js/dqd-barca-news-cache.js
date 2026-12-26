@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-26 21:01:17 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-26 20:12:35 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-26 21:01:17",
+    "updated":  "2026-12-26 20:12:35",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6785140", "title":  "每体：巴萨竞技中卫加里巴伤愈复出，预计可为贝莱蒂出战",
+            "url":  "https://www.dongqiudi.com/articles/6785140.html", "time":  "2026-12-26 21:22",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F3/83/280x210/crop/-/rBUC6Gsvv2qAO9vYAALK1ww7oPA448.jpg" },
         {
             "id":  "6781089", "title":  "罗马诺：埃弗顿4500万欧报价苏亚雷斯遭拒，曼联仍在追马特塔",
             "url":  "https://www.dongqiudi.com/articles/6781089.html", "time":  "2026-12-24 17:39",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6692006", "title":  "每体：恩里克15年后与巴萨B队昔日弟子重聚，并回忆执教时光",
             "url":  "https://www.dongqiudi.com/articles/6692006.html", "time":  "2026-11-24 23:36",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/C2/280x210/crop/-/rBXRDGsFdq-AQL2aAADnMCBbq0k555.jpg" },
-        {
-            "id":  "6690308", "title":  "马斯切拉诺：在巴萨改踢中卫是最好的决定，否则我待不了多久",
-            "url":  "https://www.dongqiudi.com/articles/6690308.html", "time":  "2026-11-24 15:13",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0B/88/280x210/crop/-/rBXRDGsEqbmAJQm7AAEFA_PTDIk551.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/C2/280x210/crop/-/rBXRDGsFdq-AQL2aAADnMCBbq0k555.jpg" }
     ]
 };
