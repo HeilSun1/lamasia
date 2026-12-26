@@ -454,7 +454,7 @@ if (-not $SelfTest) {
   $trans = Join-Path $PSScriptRoot 'translate_news_titles.ps1'
   if (Test-Path $trans) {
     try {
-      $trOut = & $trans -RepoRoot $Root 2>&1
+      $trOut = & $trans -RepoRoot $Root -Prune 2>&1
       $trLine = @($trOut | Where-Object { "$_" -match '^完成：' } | Select-Object -Last 1)
       if ($trLine.Count) { Log-Line ("  标题翻译 " + $trLine[0]) } else { Log-Line "  标题翻译 已执行" }
     } catch { Log-Line ("  ! 标题翻译失败：" + $_.Exception.Message) }

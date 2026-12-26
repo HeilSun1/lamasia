@@ -39,7 +39,7 @@ const norm = (s) => String(s || '').toLowerCase()
   .normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
 
 const CACHE_FILES = [
-  'data.js', 'name-zh.js', 'scout-cards-data.js', 'manual-photos.js',
+  'people.js', 'teams.js', 'data.js', 'name-zh.js', 'scout-cards-data.js', 'manual-photos.js',
   'dqd-u19-cache.js', 'dqd-u18-cache.js', 'dqd-u16-cache.js', 'dqd-barca-atletic-cache.js',
   'dqd-barca-atletic-sf-cache.js',
   'dqd-barca-news-cache.js', 'dqd-u19-news-cache.js', 'dqd-u18-news-cache.js', 'dqd-u16-news-cache.js',
@@ -136,7 +136,11 @@ function countTitles(f) {
   const raw = fs.existsSync(path.join(JS, f)) ? fs.readFileSync(path.join(JS, f), 'utf8') : '';
   const re = /"title"\s*:\s*"((?:[^"\\]|\\.)*)"/g;
   let m, n = 0;
-  while ((m = re.exec(raw))) { titles.push(m[1]); n++; }
+  while ((m = re.exec(raw))) {
+    let t = m[1];
+    try { t = JSON.parse('"' + t + '"'); } catch (e) { /* 保持原样 */ }
+    titles.push(t); n++;
+  }
   return n;
 }
 const zhCount = Object.keys(zhMap).length;

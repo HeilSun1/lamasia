@@ -132,6 +132,23 @@ function Get-Html([string]$url) {
   }
 }
 
+# 站点级维护检查：elfutbol.co 进维护页时返回 503 + 约 1KB 的「Estamos haciendo mejoras técnicas」。
+# 逐梯队抓都会失败、日志刷屏，这里先看一眼首页，维护中整轮跳过（退出码 0，不影响每日更新）。
+$elfRootTmp = Join-Path $env:TEMP ("elfutbol-root-" + [guid]::NewGuid().ToString("N") + ".html")
+try {
+  & $CurlExe -s -L -m 30 -A $Ua -o $elfRootTmp "https://elfutbol.co/en" 2>$null
+  if ((Test-Path $elfRootTmp) -and (Get-Item $elfRootTmp).Length -gt 0) {
+    $elfRootHtml = [System.IO.File]::ReadAllText($elfRootTmp, $Utf8)
+    if ($elfRootHtml -match 'mantenimiento|mejoras t' -or $elfRootHtml -match 'temporarily unavailable') {
+      Log "  · elfutbol.co 官网维护中（503 / Estamos haciendo mejoras técnicas），本轮跳过 $TierKey 详情与队徽更新"
+      Remove-Item $elfRootTmp -ErrorAction SilentlyContinue
+      exit 0
+    }
+  }
+} finally {
+  Remove-Item $elfRootTmp -ErrorAction SilentlyContinue
+}
+
 # ── 解析器 ──────────────────────────────────────────────────────
 # 阵容卡里每个球员：<li class="..."><span ...>号码</span><a href="/en/player/...">姓名</a></li>
 $RxPlayer = [regex]'<li class="[^"]*"><span[^>]*>(\d+)</span><a[^>]*href="(/en/player/[^"]*)"[^>]*>([^<]+)</a></li>'
