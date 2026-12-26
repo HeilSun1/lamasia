@@ -15,3 +15,4 @@ desktop-backup/
 tools/
 # 本地一次性脚本与备份，不入库
 work/
+*.bak

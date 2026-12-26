@@ -1,4 +1,4 @@
-97298 scripts/update_youtube.ps1
+99016 scripts/update_youtube.ps1
 93816 assets/css/style.css
 58229 assets/js/match-detail.js
 56726 assets/js/data.js
@@ -7,8 +7,8 @@
 36014 assets/js/formation.js
 32585 scripts/dqd_sched.json
 31837 docs/decisions.md
-31305 scripts/update_elfutbol_details.ps1
-32299 scripts/run_daily_update.ps1
+32919 scripts/update_elfutbol_details.ps1
+32306 scripts/run_daily_update.ps1
 26728 assets/js/dqd-u18.js
 24976 assets/js/dqd-barca-atletic.js
 26265 assets/js/highlights.js
