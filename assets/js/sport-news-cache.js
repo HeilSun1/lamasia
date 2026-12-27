@@ -1,13 +1,25 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-26 20:13:04 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-27 21:02:58 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-26 20:13:04",
+    "updated":  "2026-12-27 21:02:58",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: fechas del torneo y dónde ver los partidos hoy en directo y por TV",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horarios-resultados-laliga-futures-internacional-fechas-donde-ver-directo-137847425", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0e23050b-afda-437f-b0b0-4484b44c7155_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137848005", "title":  "¿A qué hora juega el Barcelona hoy en LaLiga FC Futures Internacional sub-13? Horario de los partidos y dónde ver por TV y en directo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-hoy-laliga-futures-internacional-horario-donde-ver-directo-137848005", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/18dad679-339b-46d9-be07-a827c3f1f7bc_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "136335499", "title":  "Informe La Masia: el sueño del Barça sigue vivo, el trampolín para ser profesional cada vez funciona mejor",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/informe-masia-sueno-barca-sigue-136335499", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9317ab6d-1bc4-48e8-9e0b-d87d526e1986_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
             "id":  "137827972", "title":  "El Barça pone rumbo a Gran Canaria para volver a soñar con LaLiga FC Futures",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-pone-rumbo-gran-canaria-137827972", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/9fb1fc05-d216-46f8-b67e-fd70e6c0eae3_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/fe3a65c0-9eb2-4477-86b1-86b0e81c1f57_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "137719921", "title":  "¿Qué le pasa al Juvenil A del Barça? Las respuestas a una situación extraña",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/le-pasa-juvenil-barca-respuestas-137719921", "time":  "",
@@ -191,18 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136850108", "title":  "La elección de Ahmed Abarkane, el lateral izquierdo más moderno de La Masia",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/eleccion-ahmed-abarkane-lateral-izquierdo-136850108", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48a8c254-ae5b-437b-89b7-6d447d3556d5_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136727278", "title":  "¿Quién es Àlex Campos? El doble rol de un central que encandila a Belletti y convence a Flick",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/alex-campos-doble-rol-central-136727278", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f4c90a69-33c8-4298-a528-6f2a1fa8c0fb_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136839319", "title":  "El Barça pasa del atasco al festival",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-pasa-atasco-festival-baku-136839319", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4114ec36-73f4-400c-9bcc-2c431f4db69d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136828254", "title":  "Así ha sido el Sabah - FC Barcelona de la jornada 5 de la fase de liga de la Youth League",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/sabah-fc-barcelona-directo-youth-136828254", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/7f47f7b3-c45e-45d6-b0bb-d3689c19ee77_16-9-discover-aspect-ratio_640w_0_x715y171.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48a8c254-ae5b-437b-89b7-6d447d3556d5_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

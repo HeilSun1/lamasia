@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-26 20:13:03 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-27 21:02:44 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-26 20:13:03",
+    "updated":  "2026-12-27 21:02:44",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4627583", "title":  "Win over Man City voted best moment of December",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg" },
+            {
                 "id":  "4627723", "title":  "Football the Patri and Rodri way",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627723/football-the-patri-and-rodri-way", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/acd69fa4-9294-4d78-ad12-495b91021035/rodri-patri1.jpg" },
@@ -283,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad", "time":  "",
                 "tag":  "", "img":  "" },
             {
-                "id":  "4624736", "title":  "Another debut under Flick",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624736/another-la-masia-graduate-debuts-under-flick", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/fd05aaef-7293-4ddd-9b6d-2be3ecc61397/_MGA7864.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4624736", "title":  "Another debut under Flick",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624736/another-la-masia-graduate-debuts-under-flick", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/16/fd05aaef-7293-4ddd-9b6d-2be3ecc61397/_MGA7864.jpg" },
             {
                 "id":  "4624690", "title":  "João Cancelo and his three assist record",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624690/joao-cancelo-and-his-three-assist-record", "time":  "",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4621023", "title":  "Fermín hits ten goals",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621023/fermin-hits-ten-goals", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5b08d6a2-2a27-487c-9b80-9355efb561c8/_MGA8929.jpg" },
-            {
-                "id":  "4620786", "title":  "Hansi Flick: 'I am proud of the team'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4620786/hansi-flick-i-am-proud-of-the-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/4ab7b0a6-9e98-4a07-9627-7e381bac7662/_MGA5191.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5b08d6a2-2a27-487c-9b80-9355efb561c8/_MGA8929.jpg" }
         ]
     }
 };
