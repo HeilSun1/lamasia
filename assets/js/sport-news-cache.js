@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-27 21:02:58 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-27 20:48:02 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-27 21:02:58",
+    "updated":  "2026-12-27 20:48:02",
     "source":  "sport",
     "count":  50,
     "news":  [
@@ -11,7 +11,15 @@ window.SPORT_NEWS = {
         {
             "id":  "137848005", "title":  "¿A qué hora juega el Barcelona hoy en LaLiga FC Futures Internacional sub-13? Horario de los partidos y dónde ver por TV y en directo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-hoy-laliga-futures-internacional-horario-donde-ver-directo-137848005", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/18dad679-339b-46d9-be07-a827c3f1f7bc_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5e5d7701-f74b-4138-978b-84891e0fa597_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
+            "id":  "137856039", "title":  "El inicio 'loco' de la Futures: el Dortmund pierde las equipaciones",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/inicio-loco-laliga-fc-futures-137856039", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/90d9948f-3a78-434d-9ce8-18112e9dd21a_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
+        {
+            "id":  "137857389", "title":  "El Barça enamora en su debut en la Futures",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-enamora-debut-futures-137857389", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/b7627475-97a9-4351-a6ad-e8935dfcbfdb_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "136335499", "title":  "Informe La Masia: el sueño del Barça sigue vivo, el trampolín para ser profesional cada vez funciona mejor",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/informe-masia-sueno-barca-sigue-136335499", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136963995", "title":  "Aziz y Gistau cocinan el triunfo de un Barça Atlètic que sigue líder y se reivindica pese a las bajas",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aziz-gistau-cocinan-triunfo-barca-136963995", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/47fcdca8-f340-4d1a-832e-2a1ea44cc44f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136961619", "title":  "Barça Atlètic - Terrassa, en directo: partido de la Segunda RFEF, en vivo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-atletic-terrassa-directo-partido-136961619", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/51fbeacc-4f63-4bcd-8cae-a867f7f5c4d2_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136850108", "title":  "La elección de Ahmed Abarkane, el lateral izquierdo más moderno de La Masia",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/eleccion-ahmed-abarkane-lateral-izquierdo-136850108", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/48a8c254-ae5b-437b-89b7-6d447d3556d5_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/47fcdca8-f340-4d1a-832e-2a1ea44cc44f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-27 21:00:59 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-27 20:47:37 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-27 21:00:59",
+    "updated":  "2026-12-27 20:47:37",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6788948", "title":  "巴塞罗那竞技边卫凯塞多：我梦想留在巴萨，相信会买断我",
+            "url":  "https://www.dongqiudi.com/articles/6788948.html", "time":  "2026-12-28 04:37",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F4/20/280x210/crop/-/rBUC6Gsxdt6ARa43AAMR4sFWo90571.jpg" },
         {
             "id":  "6785140", "title":  "每体：巴萨竞技中卫加里巴伤愈复出，预计可为贝莱蒂出战",
             "url":  "https://www.dongqiudi.com/articles/6785140.html", "time":  "2026-12-26 21:22",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6695187", "title":  "巴萨官方：B队中场恰托维奇成功接受手术，将缺阵约4个月",
             "url":  "https://www.dongqiudi.com/articles/6695187.html", "time":  "2026-11-25 18:27",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/95/280x210/crop/-/rBXRn2sGt6qAdOQUAAMge4_pHnA717.jpg" },
-        {
-            "id":  "6692006", "title":  "每体：恩里克15年后与巴萨B队昔日弟子重聚，并回忆执教时光",
-            "url":  "https://www.dongqiudi.com/articles/6692006.html", "time":  "2026-11-24 23:36",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0C/C2/280x210/crop/-/rBXRDGsFdq-AQL2aAADnMCBbq0k555.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/95/280x210/crop/-/rBXRn2sGt6qAdOQUAAMge4_pHnA717.jpg" }
     ]
 };
