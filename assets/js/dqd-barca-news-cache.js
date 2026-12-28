@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-27 20:47:37 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-28 18:39:04 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-27 20:47:37",
+    "updated":  "2026-12-28 18:39:04",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6789286", "title":  "通卡拉与巴巴-库鲁马。",
+            "url":  "https://www.dongqiudi.com/articles/6789286.html", "time":  "2026-12-28 08:41",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F4/2D/280x210/crop/-/rBUC6GsxsDiAZa7UAAM680hoxow310.jpg" },
         {
             "id":  "6788948", "title":  "巴塞罗那竞技边卫凯塞多：我梦想留在巴萨，相信会买断我",
             "url":  "https://www.dongqiudi.com/articles/6788948.html", "time":  "2026-12-28 04:37",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6695492", "title":  "西班牙U17主帅：或许第一场比赛是最艰难的，对阵中国有难度",
             "url":  "https://www.dongqiudi.com/articles/6695492.html", "time":  "2026-11-25 19:56",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/AC/280x210/crop/-/rBXRn2sGxsmAJ4n9AACQONJ0GLI417.jpg" },
-        {
-            "id":  "6695187", "title":  "巴萨官方：B队中场恰托维奇成功接受手术，将缺阵约4个月",
-            "url":  "https://www.dongqiudi.com/articles/6695187.html", "time":  "2026-11-25 18:27",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/95/280x210/crop/-/rBXRn2sGt6qAdOQUAAMge4_pHnA717.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/AC/280x210/crop/-/rBXRn2sGxsmAJ4n9AACQONJ0GLI417.jpg" }
     ]
 };

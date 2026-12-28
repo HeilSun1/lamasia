@@ -1,13 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-27 20:48:02 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-28 18:40:33 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-27 20:48:02",
+    "updated":  "2026-12-28 18:40:33",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137865016", "title":  "¿A qué hora juega el Barcelona hoy contra el Espanyol en LaLiga FC Futures Internacional sub-13? Horario y dónde ver por TV y en directo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-hoy-espanyol-laliga-futures-internacional-horario-donde-ver-directo-137865016", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/11136266-f071-4fee-b751-52b68e062d20_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: fechas del torneo y dónde ver los partidos hoy en directo y por TV",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horarios-resultados-laliga-futures-internacional-fechas-donde-ver-directo-137847425", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0e23050b-afda-437f-b0b0-4484b44c7155_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137864140", "title":  "El Barça arrasa: pase a cuartos, media docena de goles y la primera plaza en juego contra el Espanyol",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-arrasa-pase-cuartos-media-137864140", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/61be02f8-16ee-4a16-ae28-30ee02f3cd4a_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "137848005", "title":  "¿A qué hora juega el Barcelona hoy en LaLiga FC Futures Internacional sub-13? Horario de los partidos y dónde ver por TV y en directo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-hoy-laliga-futures-internacional-horario-donde-ver-directo-137848005", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "136990702", "title":  "El gran '9' de La Masia vuelve a rugir",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/semana-magica-oscar-gistau-gran-136990702", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/23f20f43-4a57-4501-92ca-ac00db3df60d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136988050", "title":  "Ajay Tavares vuelve a sobresalir en una remontada épica del Juvenil A",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/ajay-tavares-vuelve-sobresalir-remontada-136988050", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccb7f9d6-11fa-4049-8794-c35141a512ca_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136963995", "title":  "Aziz y Gistau cocinan el triunfo de un Barça Atlètic que sigue líder y se reivindica pese a las bajas",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aziz-gistau-cocinan-triunfo-barca-136963995", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/47fcdca8-f340-4d1a-832e-2a1ea44cc44f_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/23f20f43-4a57-4501-92ca-ac00db3df60d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

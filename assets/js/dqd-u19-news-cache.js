@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-27 20:47:57 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-28 18:39:29 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-27 20:47:57",
+    "updated":  "2026-12-28 18:39:29",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6789286", "title":  "通卡拉与巴巴-库鲁马。",
+            "url":  "https://www.dongqiudi.com/articles/6789286.html", "time":  "2026-12-28 08:41",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F4/2D/280x210/crop/-/rBUC6GsxsDiAZa7UAAM680hoxow310.jpg" },
         {
             "id":  "6772298", "title":  "巴萨竞技战报 20261221",
             "url":  "https://www.dongqiudi.com/articles/6772298.html", "time":  "2026-12-21 01:36",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6192089", "title":  "费尔明：小蜘蛛适合巴萨但他还是马竞球员；我一直很喜欢7号",
             "url":  "https://www.dongqiudi.com/articles/6192089.html", "time":  "2026-08-18 14:22",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/12/BD/280x210/crop/-/rBXRn2qD-eSAe_INAAC2F6sCh1o587.jpg" },
-        {
-            "id":  "6188074", "title":  "世体：很多欧洲顶级俱乐部有意通卡拉，他决心在巴萨取得成功",
-            "url":  "https://www.dongqiudi.com/articles/6188074.html", "time":  "2026-08-17 18:10",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/F0/280x210/crop/-/rBXRDGqC3hiAFLSPAAEH-XEpVyc799.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/12/BD/280x210/crop/-/rBXRn2qD-eSAe_INAAC2F6sCh1o587.jpg" }
     ]
 };
