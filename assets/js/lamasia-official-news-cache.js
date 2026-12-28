@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-28 18:40:29 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-28 21:02:36 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-28 18:40:29",
+    "updated":  "2026-12-28 21:02:36",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4628750", "title":  "History of derby dominance",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/28/0082c959-aff6-4f29-81c3-825dd70eb452/_MGA6780.jpg" },
+            {
                 "id":  "4627583", "title":  "Win over Man City voted best moment of December",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627583/win-over-manchester-city-voted-best-moment-of-december", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/62fa99c1-0ce4-4c58-8913-276306b7fafe/_MGA8939.jpg" },
@@ -283,16 +287,16 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/007cd5b6-e488-4b1e-a974-9b3e982280ff/_MGA3663.jpg" },
             {
-                "id":  "4624896", "title":  "When and where to watch Barça v Real Sociedad",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad", "time":  "",
-                "tag":  "", "img":  "" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
             {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4624896", "title":  "When and where to watch Barça v Real Sociedad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4624736", "title":  "Another debut under Flick",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4621074", "title":  "Recovery session in high spirits",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621074/recovery-session-in-high-spirits-after-victory", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg" },
-            {
-                "id":  "4621023", "title":  "Fermín hits ten goals",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621023/fermin-hits-ten-goals", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/08/5b08d6a2-2a27-487c-9b80-9355efb561c8/_MGA8929.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg" }
         ]
     }
 };
