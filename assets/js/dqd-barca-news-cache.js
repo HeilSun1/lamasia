@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-28 21:01:04 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-29 00:40:30 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-28 21:01:04",
+    "updated":  "2026-12-29 00:40:30",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6791420", "title":  "每体：比西武拒多队租借邀约，2027年力争在巴萨迎来突破",
+            "url":  "https://www.dongqiudi.com/articles/6791420.html", "time":  "2026-12-29 04:14",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/61/4F/280x210/crop/-/rBUBsmsywzKALK49AAK77GQKnN0881.jpg" },
         {
             "id":  "6789286", "title":  "通卡拉与巴巴-库鲁马。",
             "url":  "https://www.dongqiudi.com/articles/6789286.html", "time":  "2026-12-28 08:41",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6695542", "title":  "布斯克茨：现代足球更机械化，很多球队只想着不输球",
             "url":  "https://www.dongqiudi.com/articles/6695542.html", "time":  "2026-11-25 20:12",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/B9/280x210/crop/-/rBXRn2sG0LCAcjCiAAHJmrW7yIw446.jpg" },
-        {
-            "id":  "6695492", "title":  "西班牙U17主帅：或许第一场比赛是最艰难的，对阵中国有难度",
-            "url":  "https://www.dongqiudi.com/articles/6695492.html", "time":  "2026-11-25 19:56",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/AC/280x210/crop/-/rBXRn2sGxsmAJ4n9AACQONJ0GLI417.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/B9/280x210/crop/-/rBXRn2sG0LCAcjCiAAHJmrW7yIw446.jpg" }
     ]
 };

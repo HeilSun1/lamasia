@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-28 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-29 00:40 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-28 21:00:37",
+    "updated":  "2026-12-29 00:40:28",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -3156,12 +3156,12 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "10"
                                       },
                          "51234912":  {
-                                          "date_until":  "2026.10.07",
-                                          "date_from":  "2026.09.08",
-                                          "injury":  "肌肉损伤",
-                                          "days":  "31",
+                                          "date_until":  "2026.12.28",
+                                          "date_from":  "2026.11.21",
+                                          "injury":  "腘绳肌损伤",
+                                          "days":  "39",
                                           "status":  "ok",
-                                          "games_missed":  "4"
+                                          "games_missed":  "5"
                                       },
                          "50818134":  {
                                           "date_until":  "2026.03.01",

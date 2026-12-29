@@ -1,17 +1,29 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-28 21:02:46 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-29 00:40:53 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-28 21:02:46",
+    "updated":  "2026-12-29 00:40:53",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
-            "id":  "137865016", "title":  "¿A qué hora juega el Barcelona hoy contra el Espanyol en LaLiga FC Futures Internacional sub-13? Horario y dónde ver por TV y en directo",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-hoy-espanyol-laliga-futures-internacional-horario-donde-ver-directo-137865016", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/11136266-f071-4fee-b751-52b68e062d20_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "id":  "137889231", "title":  "Un PSG muy físico tumba al Barça",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/psg-fisico-deja-barca-sueno-137889231", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5150a8b4-4be5-437b-8808-19b9374f95c0_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
         {
             "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: fechas del torneo y dónde ver los partidos hoy en directo y por TV",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horarios-resultados-laliga-futures-internacional-fechas-donde-ver-directo-137847425", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0e23050b-afda-437f-b0b0-4484b44c7155_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137881221", "title":  "¿A qué hora juega el Barcelona contra el PSG hoy en LaLiga FC Futures internacional Sub-13? Horario y dónde ver los cuartos de final por TV y en directo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-psg-hoy-laliga-futures-internacional-horario-donde-ver-directo-137881221", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/c8bf23b3-c620-4bde-ae2c-c62f368a1482_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
+        {
+            "id":  "137876627", "title":  "Sorpresa en la Futures: el Espanyol golea al Barça",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/espanyol-golea-barca-termina-grupo-137876627", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/29c591c0-2c86-4657-99ad-86ced508cbef_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
+        {
+            "id":  "137865016", "title":  "¿A qué hora juega el Barcelona hoy contra el Espanyol en LaLiga FC Futures Internacional sub-13? Horario y dónde ver por TV y en directo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-hoy-espanyol-laliga-futures-internacional-horario-donde-ver-directo-137865016", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/11136266-f071-4fee-b751-52b68e062d20_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137864140", "title":  "El Barça arrasa: pase a cuartos, media docena de goles y la primera plaza en juego contra el Espanyol",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/barca-arrasa-pase-cuartos-media-137864140", "time":  "",
@@ -191,18 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "137158023", "title":  "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4e805052-43b0-43d4-a38f-4b1a2b4f5da1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137036288", "title":  "El lateral izquierdo revelación del Barça: \"Es un portento técnico\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pol-bernabeu-lateral-izquierdo-revelacion-137036288", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ef9a75fe-21c6-4152-99b7-46095dd762b2_16-9-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137026945", "title":  "Pau Sarrià, el fino estilista de La Masia que se fija en Neymar y Fermín",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/pau-sarria-fino-estilista-masia-137026945", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/37dd962b-db54-4bfa-884c-58f99989ddee_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "136990702", "title":  "El gran '9' de La Masia vuelve a rugir",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/semana-magica-oscar-gistau-gran-136990702", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/23f20f43-4a57-4501-92ca-ac00db3df60d_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4e805052-43b0-43d4-a38f-4b1a2b4f5da1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
