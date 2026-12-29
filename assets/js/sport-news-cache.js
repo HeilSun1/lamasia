@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-29 21:03:39 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-29 22:17:32 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-29 21:03:39",
+    "updated":  "2026-12-29 22:17:32",
     "source":  "sport",
     "count":  50,
     "news":  [
@@ -11,7 +11,7 @@ window.SPORT_NEWS = {
         {
             "id":  "137902313", "title":  "El 'show' de Destiny: cuatro goles, detalles de '9' y un líder",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/show-destiny-cuatro-goles-detalles-137902313", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/25f3c038-ff17-4afd-8f75-58424b4e99a7_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/25f3c038-ff17-4afd-8f75-58424b4e99a7_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "137889231", "title":  "Un PSG muy físico tumba al Barça",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/psg-fisico-deja-barca-sueno-137889231", "time":  "",

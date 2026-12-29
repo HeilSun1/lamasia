@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-29 21:03:10 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-29 22:17:30 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-29 21:03:10",
+    "updated":  "2026-12-29 22:17:30",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4629014", "title":  "More than a training session",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/29/71378e33-fa5b-4116-b46a-3001080eadce/_MGA9586.jpg" },
+            {
                 "id":  "4628750", "title":  "History of derby dominance",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4628750/fc-barcelonas-history-of-derby-dominance", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/28/0082c959-aff6-4f29-81c3-825dd70eb452/_MGA6780.jpg" },
@@ -283,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625253/pedri-back-with-the-group", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/cb67ff91-379e-4964-8ff7-871fb2a89553/WhatsApp-Image-2026-12-17-at-12.30.41-5-.jpeg" },
             {
-                "id":  "4625227", "title":  "Objective: end the year with a win",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/007cd5b6-e488-4b1e-a974-9b3e982280ff/_MGA3663.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4625227", "title":  "Objective: end the year with a win",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/05/007cd5b6-e488-4b1e-a974-9b3e982280ff/_MGA3663.jpg" },
             {
                 "id":  "4624896", "title":  "When and where to watch Barça v Real Sociedad",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4624896/when-and-where-to-watch-fc-barcelona-v-real-sociedad", "time":  "",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4621531", "title":  "When and where to watch Málaga v Barça",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621531/when-and-where-to-watch-malaga-cf-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4621074", "title":  "Recovery session in high spirits",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621074/recovery-session-in-high-spirits-after-victory", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/09/3f49b53d-11e0-41f4-9014-a4bb70d01795/image00008.jpeg" }
+                "tag":  "", "img":  "" }
         ]
     }
 };
