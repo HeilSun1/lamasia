@@ -1,17 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-29 10:31:37 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-29 21:03:39 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-29 10:31:37",
+    "updated":  "2026-12-29 21:03:39",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
-            "id":  "137889231", "title":  "Un PSG muy físico tumba al Barça",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/psg-fisico-deja-barca-sueno-137889231", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5150a8b4-4be5-437b-8808-19b9374f95c0_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
-        {
-            "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: fechas del torneo y dónde ver los partidos hoy en directo y por TV",
+            "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: cuadro de semifinales, final y dónde ver hoy en directo y por TV",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horarios-resultados-laliga-futures-internacional-fechas-donde-ver-directo-137847425", "time":  "",
             "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0e23050b-afda-437f-b0b0-4484b44c7155_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
+            "id":  "137902313", "title":  "El 'show' de Destiny: cuatro goles, detalles de '9' y un líder",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/show-destiny-cuatro-goles-detalles-137902313", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/25f3c038-ff17-4afd-8f75-58424b4e99a7_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
+        {
+            "id":  "137889231", "title":  "Un PSG muy físico tumba al Barça",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/psg-fisico-deja-barca-sueno-137889231", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/5150a8b4-4be5-437b-8808-19b9374f95c0_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "137881221", "title":  "¿A qué hora juega el Barcelona contra el PSG hoy en LaLiga FC Futures internacional Sub-13? Horario y dónde ver los cuartos de final por TV y en directo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/hora-juega-barcelona-psg-hoy-laliga-futures-internacional-horario-donde-ver-directo-137881221", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "137161070", "title":  "Las alternativas del Barça para suplir el desequilibrio de Lamine Yamal",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/flick-barca-atletic-desequilibrio-le-137161070", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/050790de-2358-4991-ab1a-b1abc56bbe65_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137158023", "title":  "Ïu Martínez, el otro crack de La Masia que brilla a la sombra del 'boom' de Ebrima Tunkara",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/iu-martinez-crack-masia-brilla-137158023", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/4e805052-43b0-43d4-a38f-4b1a2b4f5da1_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/050790de-2358-4991-ab1a-b1abc56bbe65_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

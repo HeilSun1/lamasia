@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-29 10:28 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2026-12-29 21:00 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2026-12-29 10:28:55",
+    "updated":  "2026-12-29 21:00:36",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -2567,7 +2567,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/75/ChOxM1xC2FSADy_DAAALaURezqo279.png",
                                                                   "nationality_name":  "厄瓜多尔",
                                                                   "other_logo":  [
-
+                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
                                                                                  ],
                                                                   "person_en_name":  "Josué Caicedo",
                                                                   "person_id":  "51234912",
@@ -3156,12 +3156,12 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "10"
                                       },
                          "51234912":  {
-                                          "date_until":  "2026.12.28",
-                                          "date_from":  "2026.11.21",
-                                          "injury":  "腘绳肌损伤",
-                                          "days":  "39",
+                                          "date_until":  "2026.10.07",
+                                          "date_from":  "2026.09.08",
+                                          "injury":  "肌肉损伤",
+                                          "days":  "31",
                                           "status":  "ok",
-                                          "games_missed":  "5"
+                                          "games_missed":  "4"
                                       },
                          "50818134":  {
                                           "date_until":  "2026.03.01",
