@@ -1,9 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-30 21:03:27 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-30 22:14:27 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-30 21:03:27",
+    "updated":  "2026-12-30 22:14:27",
     "source":  "sport",
     "count":  50,
     "news":  [
+        {
+            "id":  "137945167", "title":  "Los aprendizajes del Barça en la Futures",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aprendizajes-barca-futures-contexto-exigente-137945167", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/573bd6b0-8c47-49b3-9e33-5587f10d61f4_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
+        {
+            "id":  "137892558", "title":  "La Masia por dentro: los responsables en la sombra de la mejor cantera del mundo",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/masia-responsables-sombra-mejor-cantera-137892558", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/2a1b1024-4a93-484b-8f33-178e3f05dcbe_16-9-discover-aspect-ratio_640w_0_x836y313.webp" },
         {
             "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: cuadro de semifinales, final y dónde ver hoy en directo y por TV",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horarios-resultados-laliga-futures-internacional-fechas-donde-ver-directo-137847425", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "137165085", "title":  "\"El día que me fui de La Masia es de los momentos más duros de mi vida\"",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/verme-videomarcador-camp-nou-goles-137165085", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f926eec9-a5d9-491a-ba85-ef780d061264_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137194386", "title":  "Así ha evolucionado Orian Goren, el prodigio de La Masia al que los expertos ven preparado para debutar \"Es un jugadorazo con potencial de crack\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/evolucionado-orian-goren-prodigio-masia-137194386", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/1c55c5db-2717-4a76-bcea-9fc5fe8862c7_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137161070", "title":  "Las alternativas del Barça para suplir el desequilibrio de Lamine Yamal",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/flick-barca-atletic-desequilibrio-le-137161070", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/050790de-2358-4991-ab1a-b1abc56bbe65_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f926eec9-a5d9-491a-ba85-ef780d061264_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };
