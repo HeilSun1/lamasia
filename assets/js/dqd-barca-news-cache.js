@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-30 10:06:39 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2026-12-30 21:01:02 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2026-12-30 10:06:39",
+    "updated":  "2026-12-30 21:01:02",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6794481", "title":  "每体：巴萨对于昂斯坦的计划是争取下周初回归训练。...",
+            "url":  "https://www.dongqiudi.com/articles/6794481.html", "time":  "2026-12-30 10:40",
+            "tag":  "", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/61/D5/280x210/crop/-/rBUBsms0bx-Ae-paAALBOFbtSps54.jpeg" },
         {
             "id":  "6791420", "title":  "每体：比西武拒多队租借邀约，2027年力争在巴萨迎来突破",
             "url":  "https://www.dongqiudi.com/articles/6791420.html", "time":  "2026-12-29 04:14",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6696122", "title":  "巴萨U19青年欧冠客场7-0大胜沙巴巴库，末轮赢曼城即可出线",
             "url":  "https://www.dongqiudi.com/articles/6696122.html", "time":  "2026-11-25 23:25",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/DC/280x210/crop/-/rBXRn2sG7HOABnt8AAEv_2DdsXE463.jpg" },
-        {
-            "id":  "6695542", "title":  "布斯克茨：现代足球更机械化，很多球队只想着不输球",
-            "url":  "https://www.dongqiudi.com/articles/6695542.html", "time":  "2026-11-25 20:12",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/B9/280x210/crop/-/rBXRn2sG0LCAcjCiAAHJmrW7yIw446.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0E/DC/280x210/crop/-/rBXRn2sG7HOABnt8AAEv_2DdsXE463.jpg" }
     ]
 };

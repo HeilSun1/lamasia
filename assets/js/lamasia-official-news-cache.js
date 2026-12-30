@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-30 10:08:04 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2026-12-30 21:03:13 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2026-12-30 10:08:04",
+    "updated":  "2026-12-30 21:03:13",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4629432", "title":  "Lamine Yamal trains with the group again",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629432/lamine-yamal-trains-with-the-group-again-as-all-eyes-are-on-the-derby", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/30/34d6fe4d-04e1-4249-ae96-7fbad628fd72/WhatsApp-Image-2026-12-30-at-13.15.11-1-.jpeg" },
+            {
+                "id":  "4627674", "title":  "The best games of 2026",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4627674/the-best-games-of-2026", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/23/73406c76-c71a-4911-9c29-993bbfa96cd2/_MGA6958.jpg" },
+            {
                 "id":  "4629014", "title":  "More than a training session",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629014/more-than-a-training-session-at-estadi-johan-cruyff", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/29/71378e33-fa5b-4116-b46a-3001080eadce/_MGA9586.jpg" },
@@ -279,14 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625410/fond-memories-of-final-games-of-the-year", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2025/08/11/5221faa1-c0c8-4459-82a2-34fb25753815/Estudiantes-FCB1-2MundialdeClubs2009-2010_pic_fcb-estudiantes-finalmundial30.jpg" },
             {
-                "id":  "4625337", "title":  "'I'm proud to make my first team debut'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625337/orian-goren-im-proud-to-make-my-first-team-debut", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/4d4732ea-0475-4866-806b-e5d4b3fb8948/WhatsApp-Image-2026-12-17-at-13.54.59-2-.jpeg" },
-            {
-                "id":  "4625253", "title":  "Pedri back with the group",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625253/pedri-back-with-the-group", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/cb67ff91-379e-4964-8ff7-871fb2a89553/WhatsApp-Image-2026-12-17-at-12.30.41-5-.jpeg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4625337", "title":  "'I'm proud to make my first team debut'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625337/orian-goren-im-proud-to-make-my-first-team-debut", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/4d4732ea-0475-4866-806b-e5d4b3fb8948/WhatsApp-Image-2026-12-17-at-13.54.59-2-.jpeg" },
+            {
+                "id":  "4625253", "title":  "Pedri back with the group",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625253/pedri-back-with-the-group", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/cb67ff91-379e-4964-8ff7-871fb2a89553/WhatsApp-Image-2026-12-17-at-12.30.41-5-.jpeg" },
             {
                 "id":  "4625227", "title":  "Objective: end the year with a win",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625227/aiming-to-end-2026-with-a-win", "time":  "",
@@ -385,15 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4622270", "title":  "Final session before trip to Malaga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622270/final-session-before-trip-to-malaga", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/dce6bcc1-1d3e-49b3-86b4-560d7cc3cf80/WhatsApp-Image-2026-12-11-at-12.49.02-7-.jpeg" },
-            {
-                "id":  "4621625", "title":  "First match in Malaga for eight years",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621625/first-match-in-malaga-for-eight-years", "time":  "",
-                "tag":  "", "img":  "" },
-            {
-                "id":  "4621531", "title":  "When and where to watch Málaga v Barça",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621531/when-and-where-to-watch-malaga-cf-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/dce6bcc1-1d3e-49b3-86b4-560d7cc3cf80/WhatsApp-Image-2026-12-11-at-12.49.02-7-.jpeg" }
         ]
     }
 };

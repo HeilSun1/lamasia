@@ -1,13 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-30 10:08:08 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-30 21:03:27 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-30 10:08:08",
+    "updated":  "2026-12-30 21:03:27",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
             "id":  "137847425", "title":  "Horarios y resultados de LaLiga FC Futures Internacional Sub-13: cuadro de semifinales, final y dónde ver hoy en directo y por TV",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/horarios-resultados-laliga-futures-internacional-fechas-donde-ver-directo-137847425", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0e23050b-afda-437f-b0b0-4484b44c7155_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/0e23050b-afda-437f-b0b0-4484b44c7155_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
         {
             "id":  "137902313", "title":  "El 'show' de Destiny: cuatro goles, detalles de '9' y un líder",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/show-destiny-cuatro-goles-detalles-137902313", "time":  "",
