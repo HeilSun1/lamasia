@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-31 09:02:34 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2026-12-31 21:02:58 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2026-12-31 09:02:34",
+    "updated":  "2026-12-31 21:02:58",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268480/10-grandes-retos-barca-2027.html", "title":  "Los 10 grandes retos del Barça en 2027",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268480/10-grandes-retos-barca-2027.html", "time":  "2026-12-31 14:00",
+            "tag":  "Temporada prometedora", "img":  "https://imagenes2.mundodeportivo.com/files/image_1920_1080/uploads/2026/12/30/6b355f1b5ffb8.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268260/fermin-seguir-2027-campo-le-encanta.html", "title":  "Fermín, a seguir igual en 2027 en un estadio que le encanta",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261230/1004268260/fermin-seguir-2027-campo-le-encanta.html", "time":  "2026-12-30 18:34",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/20261126/1004255882/ebrima-tunkara-desatado-asi-sido-gol-marruecos.html", "title":  "Ebrima Tunkara, desatado: así ha sido su gol a Marruecos",
             "url":  "https://www.mundodeportivo.com/futbol/20261126/1004255882/ebrima-tunkara-desatado-asi-sido-gol-marruecos.html", "time":  "2026-11-26 23:49",
-            "tag":  "Promesa del fútbol", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b085416bf42a.r_d.1105-737-5430.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255745/gerard-lopez-espina-clavada-barca-no-rendi-valencia.html", "title":  "Gerard López y su espina clavada en el Barça: \"No rendí como en Valencia\"",
-            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261126/1004255745/gerard-lopez-espina-clavada-barca-no-rendi-valencia.html", "time":  "2026-11-26 20:08",
-            "tag":  "Fútbol y medios", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/26/6b082110b8928.jpeg" }
+            "tag":  "Promesa del fútbol", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b085416bf42a.r_d.1105-737-5430.jpeg" }
     ]
 };

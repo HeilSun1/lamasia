@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-31 09:01:29 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_u19_news.ps1 每日更新于 2026-12-31 21:01:35 数据源：懂球帝 */
 window.DQD_U19_NEWS = {
-    "updated":  "2026-12-31 09:01:29",
+    "updated":  "2026-12-31 21:01:35",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6797907", "title":  "世体：17岁的塞尔吉-马扬斯深受巴萨体育部门好评...",
+            "url":  "https://www.dongqiudi.com/articles/6797907.html", "time":  "2026-12-31 17:24",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/62/6D/280x210/crop/-/rBUBsms2HyCAOtb4AAFGk3WVQtE915.jpg" },
         {
             "id":  "6789286", "title":  "通卡拉与巴巴-库鲁马。",
             "url":  "https://www.dongqiudi.com/articles/6789286.html", "time":  "2026-12-28 08:41",
@@ -199,10 +203,6 @@ window.DQD_U19_NEWS = {
         {
             "id":  "6281356", "title":  "官方：巴萨签下汉堡16岁后卫米卡埃尔-巴扎；据悉费用50万欧",
             "url":  "https://www.dongqiudi.com/articles/6281356.html", "time":  "2026-09-02 18:58",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/47/C9/280x210/crop/-/rBXRn2qYAVCAD85mAACveSBkHs8929.jpg" },
-        {
-            "id":  "6192089", "title":  "费尔明：小蜘蛛适合巴萨但他还是马竞球员；我一直很喜欢7号",
-            "url":  "https://www.dongqiudi.com/articles/6192089.html", "time":  "2026-08-18 14:22",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/12/BD/280x210/crop/-/rBXRn2qD-eSAe_INAAC2F6sCh1o587.jpg" }
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/47/C9/280x210/crop/-/rBXRn2qYAVCAD85mAACveSBkHs8929.jpg" }
     ]
 };
