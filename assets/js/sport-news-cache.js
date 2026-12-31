@@ -1,13 +1,21 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-31 21:02:56 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2026-12-31 21:58:53 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2026-12-31 21:02:56",
+    "updated":  "2026-12-31 21:58:53",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137948853", "title":  "Los 5 'cracks' del futuro a tener en cuenta",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/destiny-o-bagayoko-futures-deja-137948853", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/506b5258-e0c5-47f5-ad4c-903e94f0ffb4_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
+        {
+            "id":  "137913635", "title":  "Los niños prodigio destinados a reinar en el Camp Nou",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/11-ideal-masia-2026-ninos-137913635", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/282bf0b2-e8e4-46fe-b09b-b9c7dabae5b5_16-9-aspect-ratio_640w_0_x600y225.webp" },
+        {
             "id":  "137945167", "title":  "Los aprendizajes del Barça en la Futures",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/aprendizajes-barca-futures-contexto-exigente-137945167", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/573bd6b0-8c47-49b3-9e33-5587f10d61f4_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/573bd6b0-8c47-49b3-9e33-5587f10d61f4_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "137892558", "title":  "La Masia por dentro: los responsables en la sombra de la mejor cantera del mundo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/masia-responsables-sombra-mejor-cantera-137892558", "time":  "",
@@ -195,14 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "137216353", "title":  "El Juvenil A se estrella ante una Damm que creció con diez",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/juvenil-estrella-damm-crecio-diez-137216353", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccbad8b2-57f2-46c0-ad12-2a75d2d12c5b_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
-        {
-            "id":  "137204658", "title":  "Otra ausencia muy destacada para Belletti",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/complicadisimo-examen-barca-atletic-pedro-rodriguez-ebro-segunda-rfef-137204658", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/d8a1bd1b-5729-475e-860f-7f5b298c0a66_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137165085", "title":  "\"El día que me fui de La Masia es de los momentos más duros de mi vida\"",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/verme-videomarcador-camp-nou-goles-137165085", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/f926eec9-a5d9-491a-ba85-ef780d061264_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccbad8b2-57f2-46c0-ad12-2a75d2d12c5b_16-9-discover-aspect-ratio_640w_0_x960y360.webp" }
     ]
 };
