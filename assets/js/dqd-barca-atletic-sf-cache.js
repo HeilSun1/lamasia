@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-31 21:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2027-01-01 09:55 数据源：Sofascore */
 window.DQD_BARCA_ATLETIC_SF_CACHE = {
-    "updated":  "2026-12-31 21:01:07",
+    "updated":  "2027-01-01 09:55:39",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona Atlètic",
@@ -92,6 +92,21 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "foot":  "右脚",
                         "height":  "177",
                         "value":  "31万",
+                        "injury":  null
+                    },
+                    {
+                        "name":  "Roberto Tomás",
+                        "id":  "2607839",
+                        "pos":  "F",
+                        "shirt":  "",
+                        "team":  "Barcelona Atlètic",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2607839/image",
+                        "age":  "17岁",
+                        "birthday":  "2009-02-20",
+                        "foot":  "右脚",
+                        "height":  "176",
+                        "value":  "",
                         "injury":  null
                     },
                     {
@@ -246,21 +261,6 @@ window.DQD_BARCA_ATLETIC_SF_CACHE = {
                         "birthday":  "2008-01-20",
                         "foot":  "右脚",
                         "height":  "175",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
-                        "name":  "Roberto Tomás",
-                        "id":  "2607839",
-                        "pos":  "M",
-                        "shirt":  "",
-                        "team":  "Barcelona Atlètic",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2607839/image",
-                        "age":  "17岁",
-                        "birthday":  "2009-02-20",
-                        "foot":  "右脚",
-                        "height":  "176",
                         "value":  "",
                         "injury":  null
                     },

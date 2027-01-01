@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2026-12-31 21:01 数据源：Sofascore */
+/* 自动生成，请勿手动编辑 —— 由 update_sofascore.ps1 每日更新于 2027-01-01 09:56 数据源：Sofascore */
 window.DQD_U19_CACHE = {
-    "updated":  "2026-12-31 21:01:35",
+    "updated":  "2027-01-01 09:56:03",
     "source":  "sofascore",
     "team":  {
                  "name":  "Barcelona U19",
@@ -71,21 +71,6 @@ window.DQD_U19_CACHE = {
                         "birthday":  "2008-07-28",
                         "foot":  "双脚",
                         "height":  "184",
-                        "value":  "",
-                        "injury":  null
-                    },
-                    {
-                        "name":  "Ïu Martínez",
-                        "id":  "2405472",
-                        "pos":  "F",
-                        "shirt":  "",
-                        "team":  "FC Barcelona U18",
-                        "nation":  "Spain",
-                        "photo":  "https://img.sofascore.com/api/v1/player/2405472/image",
-                        "age":  "17岁",
-                        "birthday":  "2009-04-27",
-                        "foot":  "右脚",
-                        "height":  "173",
                         "value":  "",
                         "injury":  null
                     },
@@ -210,6 +195,21 @@ window.DQD_U19_CACHE = {
                         "injury":  null
                     },
                     {
+                        "name":  "Ïu Martínez",
+                        "id":  "2405472",
+                        "pos":  "M",
+                        "shirt":  "",
+                        "team":  "FC Barcelona U18",
+                        "nation":  "Spain",
+                        "photo":  "https://img.sofascore.com/api/v1/player/2405472/image",
+                        "age":  "17岁",
+                        "birthday":  "2009-04-27",
+                        "foot":  "右脚",
+                        "height":  "173",
+                        "value":  "",
+                        "injury":  null
+                    },
+                    {
                         "name":  "Michał Żuk",
                         "id":  "2128103",
                         "pos":  "M",
@@ -217,7 +217,7 @@ window.DQD_U19_CACHE = {
                         "team":  "FC Barcelona U18",
                         "nation":  "Spain",
                         "photo":  "https://img.sofascore.com/api/v1/player/2128103/image",
-                        "age":  "17岁",
+                        "age":  "18岁",
                         "birthday":  "2009-01-01",
                         "foot":  "双脚",
                         "height":  "180",
