@@ -1,13 +1,17 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2027-01-01 09:57:06 数据源：Sport.es */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_sport_news.ps1 每日更新于 2027-01-01 21:03:04 数据源：Sport.es */
 window.SPORT_NEWS = {
-    "updated":  "2027-01-01 09:57:06",
+    "updated":  "2027-01-01 21:03:04",
     "source":  "sport",
     "count":  50,
     "news":  [
         {
+            "id":  "137921263", "title":  "El siguiente genio de La Masia vuelve para explotar en 2027",
+            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/siguiente-genio-masia-vuelve-explotar-137921263", "time":  "",
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/407dc087-4ce9-4a10-a9c1-2e07a27fc7f8_16-9-discover-aspect-ratio_default_0_x600y225.webp" },
+        {
             "id":  "137948853", "title":  "Los 5 'cracks' del futuro a tener en cuenta",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/destiny-o-bagayoko-futures-deja-137948853", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/506b5258-e0c5-47f5-ad4c-903e94f0ffb4_16-9-discover-aspect-ratio_default_0_x960y360.webp" },
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/506b5258-e0c5-47f5-ad4c-903e94f0ffb4_16-9-discover-aspect-ratio_640w_0_x960y360.webp" },
         {
             "id":  "137913635", "title":  "Los niños prodigio destinados a reinar en el Camp Nou",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/11-ideal-masia-2026-ninos-137913635", "time":  "",
@@ -199,10 +203,6 @@ window.SPORT_NEWS = {
         {
             "id":  "137217305", "title":  "CD Ebro - Barça Atlètic, en directo: partido de la Segunda RFEF, en vivo",
             "url":  "https://www.sport.es/es/noticias/barca/futbol-base/cd-ebro-barca-atletic-directo-137217305", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/765fb8b1-112a-4292-adf2-a70c347c6462_16-9-discover-aspect-ratio_640w_0_x600y225.webp" },
-        {
-            "id":  "137216353", "title":  "El Juvenil A se estrella ante una Damm que creció con diez",
-            "url":  "https://www.sport.es/es/noticias/barca/futbol-base/juvenil-estrella-damm-crecio-diez-137216353", "time":  "",
-            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/ccbad8b2-57f2-46c0-ad12-2a75d2d12c5b_16-9-discover-aspect-ratio_640w_0_x960y360.webp" }
+            "tag":  "", "img":  "https://estaticos-cdn.prensaiberica.es/clip/765fb8b1-112a-4292-adf2-a70c347c6462_16-9-discover-aspect-ratio_640w_0_x600y225.webp" }
     ]
 };

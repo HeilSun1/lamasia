@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2027-01-01 09:57:08 数据源：Mundo Deportivo */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_md_news.ps1 每日更新于 2027-01-01 21:03:09 数据源：Mundo Deportivo */
 window.MD_NEWS = {
-    "updated":  "2027-01-01 09:57:08",
+    "updated":  "2027-01-01 21:03:09",
     "source":  "md",
     "count":  50,
     "news":  [
+        {
+            "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268606/partidas-ping-pong-tennis-labraron-competitivdad-jordi-pesquer.html", "title":  "La mentalidad competitiva que catapultó a Jordi Pesquer",
+            "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20270101/1004268606/partidas-ping-pong-tennis-labraron-competitivdad-jordi-pesquer.html", "time":  "2027-01-01 12:30",
+            "tag":  "Promesa Azulgrana", "img":  "https://imagenes2.mundodeportivo.com/files/image_1920_1080/files/fp/uploads/2026/12/31/6b3621535af6a.r_d.1394-939-6987.jpeg" },
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268702/motivacion-lamine-fermin-derbi.html", "title":  "La motivación de Lamine y Fermín en el derbi",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261231/1004268702/motivacion-lamine-fermin-derbi.html", "time":  "2026-12-31 22:36",
@@ -199,10 +203,6 @@ window.MD_NEWS = {
         {
             "id":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004255835/alex-campos-central-acunado-belletti-quiere-convertirse-lider.html", "title":  "Àlex Campos, el central acunado por Belletti que quiere convertirse en un líder",
             "url":  "https://www.mundodeportivo.com/futbol/fc-barcelona/20261127/1004255835/alex-campos-central-acunado-belletti-quiere-convertirse-lider.html", "time":  "2026-11-27 13:15",
-            "tag":  "Joven promesa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b0838a8797b3.r_d.1388-842-4236.jpeg" },
-        {
-            "id":  "https://www.mundodeportivo.com/futbol/20261126/1004255924/0-2-espana-pasa-encima-marruecos-gran-tunkara-pasa-primera-grupo.html", "title":  "0-2. España pasa por encima de Marruecos con un gran Tunkara y pasa como primera de grupo",
-            "url":  "https://www.mundodeportivo.com/futbol/20261126/1004255924/0-2-espana-pasa-encima-marruecos-gran-tunkara-pasa-primera-grupo.html", "time":  "2026-11-27 01:02",
-            "tag":  "Victoria decisiva", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/uploads/2026/11/26/6b08660116b24.jpeg" }
+            "tag":  "Joven promesa", "img":  "https://imagenes2.mundodeportivo.com/files/og_thumbnail/files/fp/uploads/2026/11/26/6b0838a8797b3.r_d.1388-842-4236.jpeg" }
     ]
 };

@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2027-01-01 09:57:03 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2027-01-01 21:02:59 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2027-01-01 09:57:03",
+    "updated":  "2027-01-01 21:02:59",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4628752", "title":  "A demanding January ahead",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/dad2af52-e0de-4481-8331-dca221c10b1f/_MGA9086_1.jpg" },
+            {
                 "id":  "4629700", "title":  "A visitor on New Year's Eve",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629700/special-visitor-at-last-training-session-of-2026", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/31/b7ecce19-fe57-4b47-aad0-a09803492d8c/WhatsApp-Image-2026-12-31-at-13.11.21.jpeg" },
@@ -283,10 +287,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/d38f8f59-1794-4076-9e06-c261baf2e11d/_MGA3706.jpg" },
             {
-                "id":  "4625679", "title":  "Sporting Gijón in the Copa del Rey",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/8b9e0e5c-5d17-479a-b96d-39cce1d67deb/_MGA7887.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +294,10 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4625679", "title":  "Sporting Gijón in the Copa del Rey",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/15/8b9e0e5c-5d17-479a-b96d-39cce1d67deb/_MGA7887.jpg" },
             {
                 "id":  "4625765", "title":  "'Pedri and Xavi Espart are available'",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625765/hansi-flick-pedri-and-xavi-espart-are-available", "time":  "",
@@ -389,11 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4622784", "title":  "Málaga 0-6 Barça: Six of the best",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/4766847a-a240-452c-b11c-fbf5a5f7a70d/_MGA9023.jpg" },
-            {
-                "id":  "4621778", "title":  "PREVIEW | Málaga v Barça",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4621778/preview-malaga-v-fc-barcelona", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/c0d35d57-406c-4dbb-9f2e-953050349ea8/WhatsApp-Image-2026-12-11-at-19.27.37.jpeg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/4766847a-a240-452c-b11c-fbf5a5f7a70d/_MGA9023.jpg" }
         ]
     }
 };
