@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2027-01-02 10:53:27 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2027-01-02 21:02:30 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2027-01-02 10:53:27",
+    "updated":  "2027-01-02 21:02:30",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4630115", "title":  "Lamine Yamal back for the derby",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4630115/lamine-yamal-back-for-the-derby", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/5f63297d-89a4-4f11-b42a-0cb7995b22d4/_MGA0117_1.jpg" },
+            {
+                "id":  "4628756", "title":  "PREVIEW | Espanyol v Barça",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4628756/preview-rcd-espanyol-v-fc-barcelona", "time":  "",
+                "tag":  "", "img":  "" },
+            {
                 "id":  "4629977", "title":  "Meeting between Flick and Sarabia",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629977/meeting-between-flick-and-sarabia", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/f22c9f85-fb4a-422c-9632-3057a69e92db/WhatsApp-Image-2027-01-01-at-16.33.36-4-.jpeg" },
@@ -283,20 +291,20 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626254/fc-barcelona-3-0-real-sociedad-winning-end-to-2026", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/19/47c971dc-5874-43d5-b365-bab5469fe6ff/_MGA8832.jpg" },
             {
-                "id":  "4625269", "title":  "Best run of wins in the Flick era",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/19/8a7a3964-d62a-4860-bdbd-4a1dbb4fab00/_MGA9068_1.jpg" },
-            {
-                "id":  "4626306", "title":  "Xavi Espart and Pedri back after injury",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury", "time":  "",
-                "tag":  "", "img":  "" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
             {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
+                "tag":  "", "img":  "" },
+            {
+                "id":  "4625269", "title":  "Best run of wins in the Flick era",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625269/best-run-of-wins-in-the-flick-era", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/19/8a7a3964-d62a-4860-bdbd-4a1dbb4fab00/_MGA9068_1.jpg" },
+            {
+                "id":  "4626306", "title":  "Xavi Espart and Pedri back after injury",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury", "time":  "",
                 "tag":  "", "img":  "" },
             {
                 "id":  "4625710", "title":  "Two new faces in the squad",
@@ -385,15 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4622215", "title":  "Barça face old foe Zaragoza",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622215/barca-face-old-foe-zaragoza", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/946331fd-a129-4488-98fa-07580818d527/WhatsApp-Image-2026-12-11-at-13.24.12.jpeg" },
-            {
-                "id":  "4623047", "title":  "Recovery session",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623047/recovery-session-after-win-at-la-rosaleda-stadium", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/13/d9b58a00-a79d-41e7-a26e-e389a5038f94/WhatsApp-Image-2026-12-13-at-13.15.19-5-.jpeg" },
-            {
-                "id":  "4623014", "title":  "Flick 44 from 44 in the league",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623014/flick-44-from-44-in-the-league", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/13/53b06059-c9bc-45ac-8b4b-cd6362990b3b/_MGA6143.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/11/946331fd-a129-4488-98fa-07580818d527/WhatsApp-Image-2026-12-11-at-13.24.12.jpeg" }
         ]
     }
 };

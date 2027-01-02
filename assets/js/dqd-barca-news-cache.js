@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2027-01-02 10:51:58 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2027-01-02 21:01:01 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2027-01-02 10:51:58",
+    "updated":  "2027-01-02 21:01:01",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6803486", "title":  "巴萨公布德比大名单亚马尔复出，通卡拉入围",
+            "url":  "https://www.dongqiudi.com/articles/6803486.html", "time":  "2027-01-02 20:41",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs7/M00/F5/40/280x210/crop/-/rBUC6Gs09DiAfdUSAAmUXKHgzyg841.jpg" },
         {
             "id":  "6800870", "title":  "弗里克：亚马尔、埃里克和霍安明天能上",
             "url":  "https://www.dongqiudi.com/articles/6800870.html", "time":  "2027-01-01 22:35",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6697890", "title":  "完成一线队首秀的坎波斯在赛后对着镜头发表感言：萨...",
             "url":  "https://www.dongqiudi.com/articles/6697890.html", "time":  "2026-11-26 09:12",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/26/eb952c10398f372340d920100e7126edDqcrXI_smart.mp4?vframe/jpg/offset/1/w/300/h/400" },
-        {
-            "id":  "6697817", "title":  "巴萨U19客场7-0大胜沙巴巴库",
-            "url":  "https://www.dongqiudi.com/articles/6697817.html", "time":  "2026-11-26 08:49",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/26/597100f9cdc7c991c01093a0a3ea65fcyrOouz_smart.mp4?vframe/jpg/offset/1/w/400/h/300" }
+            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/26/eb952c10398f372340d920100e7126edDqcrXI_smart.mp4?vframe/jpg/offset/1/w/300/h/400" }
     ]
 };
