@@ -1,6 +1,6 @@
-/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2027-01-01 21:00 数据源：懂球帝 */
+/* 自动生成，请勿手动编辑 —— 由 update_barca_atletic.ps1 每日更新于 2027-01-02 10:51 数据源：懂球帝 */
 window.DQD_BARCA_ATLETIC = {
-    "updated":  "2027-01-01 21:00:30",
+    "updated":  "2027-01-02 10:51:29",
     "source":  "dongqiudi",
     "teamInfo":  {
                      "base_info":  {
@@ -2081,7 +2081,7 @@ window.DQD_BARCA_ATLETIC = {
                                                                   "nationality_logo":  "https://sd.qunliao.info/fastdfs3/M00/B5/7E/ChOxM1xC2TCAWMemAAAJsy8Pgbg246.png",
                                                                   "nationality_name":  "西班牙/马里",
                                                                   "other_logo":  [
-                                                                                     "https://sd.qunliao.info/fastdfs6/M00/B1/2B/rBUESWKwGj6AXpU0AAAEWGmgflk890.png"
+
                                                                                  ],
                                                                   "person_en_name":  "Sama Nomoko",
                                                                   "person_id":  "50855333",
@@ -3132,12 +3132,12 @@ window.DQD_BARCA_ATLETIC = {
                                           "games_missed":  "1"
                                       },
                          "51126194":  {
-                                          "date_until":  "2026.11.30",
-                                          "date_from":  "2026.11.18",
-                                          "injury":  "拉伤",
-                                          "days":  "14",
+                                          "date_until":  "2027.01.01",
+                                          "date_from":  "2026.12.02",
+                                          "injury":  "肌肉损伤",
+                                          "days":  "32",
                                           "status":  "ok",
-                                          "games_missed":  "3"
+                                          "games_missed":  "6"
                                       },
                          "50919246":  {
                                           "date_until":  "2026.10.31",

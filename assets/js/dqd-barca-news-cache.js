@@ -1,9 +1,13 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2027-01-01 21:01:10 数据源：懂球帝 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_barca_news.ps1 每日更新于 2027-01-02 10:51:58 数据源：懂球帝 */
 window.DQD_BARCA_NEWS = {
-    "updated":  "2027-01-01 21:01:10",
+    "updated":  "2027-01-02 10:51:58",
     "source":  "dongqiudi",
     "count":  50,
     "news":  [
+        {
+            "id":  "6800870", "title":  "弗里克：亚马尔、埃里克和霍安明天能上",
+            "url":  "https://www.dongqiudi.com/articles/6800870.html", "time":  "2027-01-01 22:35",
+            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/5F/87/280x210/crop/-/rBXRDGs3tkWAT9CdAAEGllWeyb0432.jpg" },
         {
             "id":  "6795606", "title":  "每体：巴萨已制定复出计划，胡安-埃尔南德斯预计3月复出",
             "url":  "https://www.dongqiudi.com/articles/6795606.html", "time":  "2026-12-30 21:41",
@@ -199,10 +203,6 @@ window.DQD_BARCA_NEWS = {
         {
             "id":  "6697817", "title":  "巴萨U19客场7-0大胜沙巴巴库",
             "url":  "https://www.dongqiudi.com/articles/6697817.html", "time":  "2026-11-26 08:49",
-            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/26/597100f9cdc7c991c01093a0a3ea65fcyrOouz_smart.mp4?vframe/jpg/offset/1/w/400/h/300" },
-        {
-            "id":  "6697126", "title":  "战沙巴巴库替补登场，阿莱士-坎波斯完成巴萨一线队首秀",
-            "url":  "https://www.dongqiudi.com/articles/6697126.html", "time":  "2026-11-26 04:53",
-            "tag":  "足球", "img":  "https://bdimg7.qunliao.info/fastdfs8/M00/0F/69/280x210/crop/-/rBXRn2sHR56AFWjzAAGTQamr6jY264.jpg" }
+            "tag":  "足球", "img":  "https://img.qunliao.info/2026/11/26/597100f9cdc7c991c01093a0a3ea65fcyrOouz_smart.mp4?vframe/jpg/offset/1/w/400/h/300" }
     ]
 };

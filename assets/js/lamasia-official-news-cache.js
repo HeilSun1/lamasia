@@ -1,6 +1,6 @@
-﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2027-01-01 21:02:59 数据源：FC Barcelona 官方站 */
+﻿/* 自动生成，请勿手动编辑 —— 由 update_fcb_news.ps1 每日更新于 2027-01-02 10:53:27 数据源：FC Barcelona 官方站 */
 window.LAMASIA_OFFICIAL_NEWS = {
-    "updated":  "2027-01-01 21:02:59",
+    "updated":  "2027-01-02 10:53:27",
     "source":  "fcbarcelona",
     "news":  {
         "b":  [
@@ -195,6 +195,18 @@ window.LAMASIA_OFFICIAL_NEWS = {
         ],
         "first":  [
             {
+                "id":  "4629977", "title":  "Meeting between Flick and Sarabia",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629977/meeting-between-flick-and-sarabia", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/f22c9f85-fb4a-422c-9632-3057a69e92db/WhatsApp-Image-2027-01-01-at-16.33.36-4-.jpeg" },
+            {
+                "id":  "4630063", "title":  "'Eric, Joan and Lamine are available'",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4630063/hansi-flick-eric-joan-and-lamine-yamal-are-available-for-the-derby", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/15ec5336-e1b7-410c-bb92-3df8879e268d/_MGA0572.jpg" },
+            {
+                "id":  "4629976", "title":  "First training session of the year",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4629976/first-training-session-of-the-year-with-the-derby-on-the-horizon", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/72361baf-ce2d-4773-aa4e-2965ddbb548d/WhatsApp-Image-2027-01-01-at-13.45.08-3-.jpeg" },
+            {
                 "id":  "4628752", "title":  "A demanding January ahead",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4628752/a-demanding-january-ahead", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2027/01/01/dad2af52-e0de-4481-8331-dca221c10b1f/_MGA9086_1.jpg" },
@@ -279,14 +291,6 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4626306/xavi-espart-and-pedri-back-after-injury", "time":  "",
                 "tag":  "", "img":  "" },
             {
-                "id":  "4625710", "title":  "Two new faces in the squad",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/19/d4b7ab4f-befc-4f22-b72c-ad9723db9caf/_MGA8324.jpg" },
-            {
-                "id":  "4625210", "title":  "PREVIEW | Barça v Real Sociedad",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/d38f8f59-1794-4076-9e06-c261baf2e11d/_MGA3706.jpg" },
-            {
                 "id":  "4561492", "title":  "10 things about Rodri",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4561492/10-things-about-rodri/featured", "time":  "",
                 "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/08/17/085c24c8-a892-461b-aa70-62a034199f8e/Vila-real0-FCBarcelona2MiguelRuiz_pic_2017-12-10villarreal-barcelona22.jpg" },
@@ -294,6 +298,14 @@ window.LAMASIA_OFFICIAL_NEWS = {
                 "id":  "4528913", "title":  "Barça v Athletic to begin LaLiga",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4528913/barca-begin-laliga-2627-against-athletic-club-at-spotify-camp-nou/featured", "time":  "",
                 "tag":  "", "img":  "" },
+            {
+                "id":  "4625710", "title":  "Two new faces in the squad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625710/two-new-faces-in-squad-to-face-real-sociedad", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/19/d4b7ab4f-befc-4f22-b72c-ad9723db9caf/_MGA8324.jpg" },
+            {
+                "id":  "4625210", "title":  "PREVIEW | Barça v Real Sociedad",
+                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625210/preview-fc-barcelona-v-real-sociedad", "time":  "",
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/17/d38f8f59-1794-4076-9e06-c261baf2e11d/_MGA3706.jpg" },
             {
                 "id":  "4625679", "title":  "Sporting Gijón in the Copa del Rey",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4625679/fc-barcelona-to-face-sporting-gijon-in-the-last-16-of-the-copa-del-rey", "time":  "",
@@ -381,19 +393,7 @@ window.LAMASIA_OFFICIAL_NEWS = {
             {
                 "id":  "4623014", "title":  "Flick 44 from 44 in the league",
                 "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4623014/flick-44-from-44-in-the-league", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/13/53b06059-c9bc-45ac-8b4b-cd6362990b3b/_MGA6143.jpg" },
-            {
-                "id":  "4622835", "title":  "'We had to show we are a great team'",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622835/hansi-flick-we-had-to-show-we-are-a-great-team", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/f96fe07a-4ee1-4e18-98df-355ebe20876c/_MGA6147.jpg" },
-            {
-                "id":  "4622836", "title":  "Fermín joins Raphinha and Lamine in making history",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622836/fermin-joins-raphinha-and-lamine-yamal-in-making-barca-history", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/688f5015-e220-4df5-bd02-b344a2a690e2/_MGA6229.jpg" },
-            {
-                "id":  "4622784", "title":  "Málaga 0-6 Barça: Six of the best",
-                "url":  "https://www.fcbarcelona.com/en/football/first-team/news/4622784/malaga-0-6-fc-barcelona-six-of-the-best", "time":  "",
-                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/12/4766847a-a240-452c-b11c-fbf5a5f7a70d/_MGA9023.jpg" }
+                "tag":  "", "img":  "https://www.fcbarcelona.com/photo-resources/2026/12/13/53b06059-c9bc-45ac-8b4b-cd6362990b3b/_MGA6143.jpg" }
         ]
     }
 };
